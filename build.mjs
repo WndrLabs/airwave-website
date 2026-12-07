@@ -134,6 +134,28 @@ write(
     2,
   ),
 );
+// Android App Links: the same /radio/… links open the Android app (its intent filter in
+// airwaves/app.config.ts). The certificate is Play's app signing key (Play Console › App integrity
+// › App signing), so only builds installed from Google Play are verified.
+write(
+  '.well-known/assetlinks.json',
+  JSON.stringify(
+    [
+      {
+        relation: ['delegate_permission/common.handle_all_urls'],
+        target: {
+          namespace: 'android_app',
+          package_name: 'com.wndrlabs.airwaves',
+          sha256_cert_fingerprints: [
+            'CE:08:43:0C:36:B8:59:4A:4F:1E:CB:38:86:BD:8E:8E:0B:B3:00:62:01:BE:19:C4:C9:53:B5:06:6C:B1:3F:DA',
+          ],
+        },
+      },
+    ],
+    null,
+    2,
+  ),
+);
 // GitHub Pages: serve .well-known as is, and the custom domain when there is one.
 write('.nojekyll', '');
 if (SITE.base === '' && !/\.github\.io$|localhost|127\.0\.0\.1/.test(new URL(SITE.origin).hostname)) write('CNAME', `${new URL(SITE.origin).host}\n`);
