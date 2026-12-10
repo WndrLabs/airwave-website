@@ -451,6 +451,8 @@ p { margin: 0; }
 .tracks .song { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
 .tracks .song span { color: var(--dim); font-weight: 500; }
 .tracks .note { color: var(--faint); font-size: 0.85rem; }
+/* One pulsing dot at a time: with a song showing, the status line ("Live") goes without its own. */
+.player:has(.np-now:not([hidden])) .status .dot { display: none; }
 @media (max-width: 560px) { .np-now { justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .np-label i { animation: none; } }
 
