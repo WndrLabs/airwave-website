@@ -286,6 +286,9 @@ export function stationPage(station, { related, byCountry, genrePages, indexed =
   const genreRank = genreList ? genreList.findIndex((r) => r.id === station.id) + 1 : 0;
   const genreCount = genreList?.length ?? 0;
   const quality = [station.codec, station.bitrate > 0 ? `${station.bitrate} ${t.kbps}` : ''].filter(Boolean).join(', ');
+  // Stations whose stream sends titles: the song on air and the last ones, read by the page from
+  // Skywave's API (public, read-only); nothing shows until it answers with a song.
+  const titles = station.trackInfo === 'stream' ? `${SITE.apiUrl}/v1/web/stations/${encodeURIComponent(station.id)}/titles` : null;
   const genreLink = pageGenre
     ? `<a class="more-link" href="${SITE.url(genrePath(station.country, pageGenre))}">${esc(t.genrePage.seeAll(t.genrePage.phrase[pageGenre] ?? pageGenre, genrePages.get(station.country).get(pageGenre).length))} →</a> `
     : '';
@@ -297,7 +300,7 @@ ${nav(lang)}
     data-stream="${esc(station.url)}" data-hls="${station.hls ? 1 : 0}" data-name="${esc(station.name)}"
     data-key="${esc(linkKey(station.id))}" data-country="${esc(station.country)}" data-genre="${esc(station.genres[0] ?? 'none')}"
     data-logo="${esc(station.logo ?? '')}" data-app="${esc(SITE.appLink(station.slug))}" data-store="${SITE.appStore}"
-    data-t-play="${esc(s.play)}" data-t-pause="${esc(s.pause)}" data-t-loading="${esc(s.loading)}" data-t-live="${esc(s.live)}">
+    data-t-play="${esc(s.play)}" data-t-pause="${esc(s.pause)}" data-t-loading="${esc(s.loading)}" data-t-live="${esc(s.live)}"${titles ? ` data-titles="${esc(titles)}" data-lang="${lang}"` : ''}>
     <div class="player-bg" aria-hidden="true">${station.logo ? `<img src="${esc(station.logo)}" alt="">` : ''}</div>
     <div class="player-card">
       <div class="player-logo">${logo(station, 168, { eager: true })}</div>
@@ -313,6 +316,7 @@ ${nav(lang)}
           <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           <p class="status" role="status" aria-live="polite"><span class="dot"></span><span class="status-text">${esc(s.live)}</span></p>
         </div>
+        ${titles ? `<p class="np-now" hidden><span class="np-label"><i></i>${esc(s.onAir)}</span><span class="np-song"></span></p>` : ''}
         <p class="unavailable" hidden>${esc(s.unavailable)}</p>
       </div>
     </div>
@@ -323,6 +327,14 @@ ${nav(lang)}
       ${storeBadge(lang, { height: 48 })}
     </div>
   </section>
+
+  ${titles
+    ? html`<section class="tracks" id="tracks" aria-labelledby="tracks-h" hidden>
+    <h2 id="tracks-h">${esc(s.recent)}</h2>
+    <ol></ol>
+    <p class="note">${esc(s.recentNote)}</p>
+  </section>`
+    : ''}
 
   <section class="about">
     <p>${esc(s.about(station.name, country))}</p>

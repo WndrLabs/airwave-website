@@ -25,6 +25,8 @@ export const SITE = {
   appLink: (slug) => `skywave://radio/${slug}`,
   bundleId: 'com.wndrlabs.airwaves',
   stationsUrl: 'https://cdn.jsdelivr.net/gh/WndrLabs/airwaves-stations@main/stations.json',
+  /** Skywave's API: the station pages read the song on air and the last songs from it. */
+  apiUrl: 'https://api.skywave-radio.app',
   /**
    * Anonymous statistics (Scruter, French, hosted in France, no cookie), with the app's events and
    * properties (src/analytics in the app repo). Only counted on the site's own domain, and not

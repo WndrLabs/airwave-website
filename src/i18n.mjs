@@ -120,6 +120,10 @@ const en = {
     pause: 'Pause',
     loading: 'Connecting…',
     unavailable: 'This stream plays in the Skywave app.',
+    // The song on air and the last songs (stations whose stream sends titles).
+    onAir: 'On air',
+    recent: 'Recently played',
+    recentNote: 'Titles from the station’s own stream, updated every minute.',
     openApp: 'Listen in Skywave',
     getApp: 'Get Skywave, free',
     website: 'Station website',
@@ -258,6 +262,10 @@ const fr = {
     pause: 'Pause',
     loading: 'Connexion…',
     unavailable: 'Ce flux s’écoute dans l’app Skywave.',
+    // The song on air and the last songs (stations whose stream sends titles).
+    onAir: 'En cours',
+    recent: 'Derniers titres',
+    recentNote: 'Titres tirés du flux de la radio, mis à jour chaque minute.',
     openApp: 'Écouter dans Skywave',
     getApp: 'Obtenir Skywave, gratuit',
     website: 'Site de la radio',
@@ -396,6 +404,10 @@ const de = {
     pause: 'Pause',
     loading: 'Verbinde…',
     unavailable: 'Dieser Stream läuft in der Skywave-App.',
+    // The song on air and the last songs (stations whose stream sends titles).
+    onAir: 'Läuft gerade',
+    recent: 'Zuletzt gespielt',
+    recentNote: 'Titel aus dem Stream des Senders, jede Minute aktualisiert.',
     openApp: 'In Skywave hören',
     getApp: 'Skywave laden, kostenlos',
     website: 'Website des Senders',
@@ -540,6 +552,10 @@ const es = {
     pause: 'Pausa',
     loading: 'Conectando…',
     unavailable: 'Este stream se escucha en la app Skywave.',
+    // The song on air and the last songs (stations whose stream sends titles).
+    onAir: 'Suena ahora',
+    recent: 'Últimas canciones',
+    recentNote: 'Títulos del propio stream de la emisora, actualizados cada minuto.',
     openApp: 'Escuchar en Skywave',
     getApp: 'Descarga Skywave gratis',
     website: 'Web de la emisora',

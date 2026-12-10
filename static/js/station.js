@@ -118,3 +118,78 @@
     location.href = d.app;
   });
 })();
+
+// The song on air and the last songs, for stations whose stream sends titles: read every minute
+// from Skywave's API while the page is visible. Any failure leaves the page as it was.
+(() => {
+  const root = document.getElementById('player');
+  const url = root?.dataset.titles;
+  if (!url) return;
+  const lang = root.dataset.lang || document.documentElement.lang || 'en';
+  const now = root.querySelector('.np-now');
+  const nowSong = now?.querySelector('.np-song');
+  const section = document.getElementById('tracks');
+  const list = section?.querySelector('ol');
+  const clock = new Intl.DateTimeFormat(lang, { hour: '2-digit', minute: '2-digit' });
+
+  // "Artist - Title" → artist in bold, then the title.
+  function song(text, el, bold) {
+    el.textContent = '';
+    const at = text.indexOf(' - ');
+    if (at <= 0) {
+      el.append(bold ? Object.assign(document.createElement('strong'), { textContent: text }) : text);
+      return;
+    }
+    const artist = text.slice(0, at);
+    const title = text.slice(at + 3);
+    if (bold) {
+      el.append(Object.assign(document.createElement('strong'), { textContent: artist }), ` — ${title}`);
+    } else {
+      el.append(`${artist} `, Object.assign(document.createElement('span'), { textContent: `— ${title}` }));
+    }
+  }
+
+  function render(data) {
+    const current = data && typeof data.now?.title === 'string' ? data.now.title : null;
+    if (now && nowSong) {
+      if (current) song(current, nowSong, true);
+      now.hidden = !current;
+    }
+    const recent = Array.isArray(data?.recent) ? data.recent.filter((r) => typeof r?.title === 'string').slice(0, 5) : [];
+    if (section && list) {
+      list.textContent = '';
+      for (const r of recent) {
+        const li = document.createElement('li');
+        const time = document.createElement('time');
+        if (Number.isFinite(r.at)) {
+          const date = new Date(r.at * 1000);
+          time.dateTime = date.toISOString();
+          time.textContent = clock.format(date);
+        }
+        const text = document.createElement('span');
+        text.className = 'song';
+        song(r.title, text, false);
+        li.append(time, text);
+        list.append(li);
+      }
+      section.hidden = recent.length === 0;
+    }
+  }
+
+  let timer = null;
+  async function load() {
+    clearTimeout(timer);
+    try {
+      const res = await fetch(url, { mode: 'cors', credentials: 'omit' });
+      if (res.ok) render(await res.json());
+    } catch {
+      // Offline or the API down: keep what shows.
+    }
+    if (!document.hidden) timer = setTimeout(load, 60_000);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) load();
+    else clearTimeout(timer);
+  });
+  load();
+})();
