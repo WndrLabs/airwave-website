@@ -47,12 +47,12 @@ const en = {
   meta: {
     title: 'Skywave Radio – Live radio for iPhone, CarPlay & Mac',
     description:
-      '4,500+ official radio stations from 21 countries, the most listened first. Made for CarPlay, with a home screen widget and a Mac menu bar app. No account, no ads, no tracking.',
+      '4,500+ official radio stations from 24 countries, the most listened first. Made for CarPlay, with a home screen widget and a Mac menu bar app. No account, no ads, no tracking.',
   },
   hero: {
     kicker: 'Live radio for iPhone, CarPlay & Mac',
     title: ['Every station.', 'One tap away.'],
-    text: '4,500+ official radio streams from 21 countries, sorted by genre. In your pocket, on the road, in your menu bar.',
+    text: '4,500+ official radio streams from 24 countries, sorted by genre. In your pocket, on the road, in your menu bar.',
     free: 'Free · No account · No ads',
   },
   stats: [
@@ -81,7 +81,7 @@ const en = {
     world: {
       kicker: 'Browse',
       title: ['4,500+ stations.', 'Most listened first.'],
-      text: '21 countries, sorted by genre and ranked by each country’s real audience. Every stream comes from the broadcaster itself and is checked every week.',
+      text: '24 countries, sorted by genre and ranked by each country’s real audience. Every stream comes from the broadcaster itself and is checked every week.',
       points: ['Official streams, checked weekly', 'Your country first, then the world', 'Search by name, genre or country'],
     },
     mac: {
@@ -105,7 +105,7 @@ const en = {
     title: 'No account. No ads. No tracking.',
     text: 'Your favorites stay on your devices and in your own iCloud. No account, no tracking: only anonymous listening statistics.',
   },
-  countrySection: { title: 'Radio from 21 countries', text: 'Browse the stations of a country.' },
+  countrySection: { title: 'Radio from 24 countries', text: 'Browse the stations of a country.' },
   cta: { title: 'Tune in.', text: 'Skywave is free on the App Store, for iPhone and Mac.' },
   footer: { privacy: 'Privacy', support: 'Support', guides: 'Guides', made: 'Made with care by WndrLabs.' },
   /** Links to the guides (src/guides.mjs) from the landing page. */
@@ -190,12 +190,12 @@ const fr = {
   meta: {
     title: 'Skywave Radio – Écouter la radio en direct sur iPhone, CarPlay et Mac',
     description:
-      'Plus de 4 500 radios officielles dans 21 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et une app dans la barre des menus du Mac. Sans compte, sans pub, sans pistage.',
+      'Plus de 4 500 radios officielles dans 24 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et une app dans la barre des menus du Mac. Sans compte, sans pub, sans pistage.',
   },
   hero: {
     kicker: 'La radio en direct sur iPhone, CarPlay et Mac',
     title: ['Toutes les radios.', 'En un geste.'],
-    text: 'Plus de 4 500 flux officiels dans 21 pays, rangés par genre. Dans la poche, sur la route, dans la barre des menus.',
+    text: 'Plus de 4 500 flux officiels dans 24 pays, rangés par genre. Dans la poche, sur la route, dans la barre des menus.',
     free: 'Gratuit · Sans compte · Sans pub',
   },
   stats: [
@@ -224,7 +224,7 @@ const fr = {
     world: {
       kicker: 'Parcourir',
       title: ['Plus de 4 500 radios.', 'Les plus écoutées d’abord.'],
-      text: '21 pays, triées par genre et classées selon l’audience réelle de chaque pays. Chaque flux vient de la radio elle-même et il est vérifié chaque semaine.',
+      text: '24 pays, triées par genre et classées selon l’audience réelle de chaque pays. Chaque flux vient de la radio elle-même et il est vérifié chaque semaine.',
       points: ['Des flux officiels, vérifiés chaque semaine', 'Votre pays d’abord, puis le monde', 'Recherche par nom, genre ou pays'],
     },
     mac: {
@@ -248,7 +248,7 @@ const fr = {
     title: 'Sans compte. Sans pub. Sans pistage.',
     text: 'Vos favoris restent sur vos appareils et dans votre propre iCloud. Sans compte, sans pistage : seulement des statistiques d’écoute anonymes.',
   },
-  countrySection: { title: 'La radio de 21 pays', text: 'Parcourez les radios d’un pays.' },
+  countrySection: { title: 'La radio de 24 pays', text: 'Parcourez les radios d’un pays.' },
   cta: { title: 'À l’écoute.', text: 'Skywave est gratuite sur l’App Store, pour iPhone et Mac.' },
   footer: { privacy: 'Confidentialité', support: 'Assistance', guides: 'Guides', made: 'Fait avec soin par WndrLabs.' },
   guideLinks: { carplay: 'Le guide CarPlay', mac: 'Le guide de la barre des menus', abroad: 'Écouter la radio française à l’étranger' },
@@ -332,12 +332,12 @@ const de = {
   meta: {
     title: 'Skywave Radio – Radio live hören auf iPhone, CarPlay & Mac',
     description:
-      'Über 4.500 offizielle Radiosender aus 21 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und einer Mac-App in der Menüleiste. Kein Konto, keine Werbung, kein Tracking.',
+      'Über 4.500 offizielle Radiosender aus 24 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und einer Mac-App in der Menüleiste. Kein Konto, keine Werbung, kein Tracking.',
   },
   hero: {
     kicker: 'Live-Radio für iPhone, CarPlay & Mac',
     title: ['Alle Sender.', 'Ein Tipp.'],
-    text: 'Über 4.500 offizielle Streams aus 21 Ländern, nach Genre sortiert. In der Tasche, im Auto, in der Menüleiste.',
+    text: 'Über 4.500 offizielle Streams aus 24 Ländern, nach Genre sortiert. In der Tasche, im Auto, in der Menüleiste.',
     free: 'Kostenlos · Kein Konto · Keine Werbung',
   },
   stats: [
@@ -366,7 +366,7 @@ const de = {
     world: {
       kicker: 'Entdecken',
       title: ['Über 4.500 Sender.', 'Die beliebtesten zuerst.'],
-      text: '21 Länder, nach Genre sortiert und nach der echten Reichweite im jeweiligen Land gereiht. Jeder Stream kommt vom Sender selbst und wird jede Woche geprüft.',
+      text: '24 Länder, nach Genre sortiert und nach der echten Reichweite im jeweiligen Land gereiht. Jeder Stream kommt vom Sender selbst und wird jede Woche geprüft.',
       points: ['Offizielle Streams, jede Woche geprüft', 'Dein Land zuerst, dann die Welt', 'Suche nach Name, Genre oder Land'],
     },
     mac: {
@@ -390,7 +390,7 @@ const de = {
     title: 'Kein Konto. Keine Werbung. Kein Tracking.',
     text: 'Deine Favoriten bleiben auf deinen Geräten und in deiner eigenen iCloud. Kein Konto, kein Tracking – nur anonyme Hörstatistiken.',
   },
-  countrySection: { title: 'Radio aus 21 Ländern', text: 'Entdecke die Sender eines Landes.' },
+  countrySection: { title: 'Radio aus 24 Ländern', text: 'Entdecke die Sender eines Landes.' },
   cta: { title: 'Einschalten.', text: 'Skywave ist kostenlos im App Store, für iPhone und Mac.' },
   footer: { privacy: 'Datenschutz', support: 'Hilfe', guides: 'Ratgeber', made: 'Mit Sorgfalt gemacht von WndrLabs.' },
   guideLinks: { carplay: 'Der CarPlay-Ratgeber', mac: 'Der Ratgeber zur Menüleiste', abroad: 'Deutsches Radio im Ausland hören' },
@@ -480,12 +480,12 @@ const es = {
   meta: {
     title: 'Skywave Radio – Radio en vivo en iPhone, CarPlay y Mac',
     description:
-      'Más de 4500 emisoras oficiales de 21 países, las más escuchadas primero. Pensada para CarPlay, con widget y una app en la barra de menús del Mac. Sin cuenta, sin anuncios, sin rastreo.',
+      'Más de 4500 emisoras oficiales de 24 países, las más escuchadas primero. Pensada para CarPlay, con widget y una app en la barra de menús del Mac. Sin cuenta, sin anuncios, sin rastreo.',
   },
   hero: {
     kicker: 'Radio en vivo en iPhone, CarPlay y Mac',
     title: ['Todas las emisoras.', 'A un toque.'],
-    text: 'Más de 4500 streams oficiales de 21 países, ordenados por género. En el bolsillo, en la carretera y en la barra de menús.',
+    text: 'Más de 4500 streams oficiales de 24 países, ordenados por género. En el bolsillo, en la carretera y en la barra de menús.',
     free: 'Gratis · Sin cuenta · Sin anuncios',
   },
   stats: [
@@ -514,7 +514,7 @@ const es = {
     world: {
       kicker: 'Explorar',
       title: ['Más de 4500 emisoras.', 'Las más escuchadas, primero.'],
-      text: '21 países, ordenados por género y por la audiencia real de cada país. Cada stream viene de la propia emisora y se revisa cada semana.',
+      text: '24 países, ordenados por género y por la audiencia real de cada país. Cada stream viene de la propia emisora y se revisa cada semana.',
       points: ['Streams oficiales, revisados cada semana', 'Tu país primero, después el mundo', 'Busca por nombre, género o país'],
     },
     mac: {
@@ -538,7 +538,7 @@ const es = {
     title: 'Sin cuenta. Sin anuncios. Sin rastreo.',
     text: 'Tus favoritas se quedan en tus dispositivos y en tu propio iCloud. Sin cuenta ni rastreo: solo estadísticas de escucha anónimas.',
   },
-  countrySection: { title: 'Radio de 21 países', text: 'Explora las emisoras de un país.' },
+  countrySection: { title: 'Radio de 24 países', text: 'Explora las emisoras de un país.' },
   cta: { title: 'Sintoniza.', text: 'Skywave es gratis en el App Store, para iPhone y Mac.' },
   footer: { privacy: 'Privacidad', support: 'Soporte', guides: 'Guías', made: 'Hecho con cariño por WndrLabs.' },
   guideLinks: { carplay: 'La guía de CarPlay', mac: 'La guía de la barra de menús', abroad: 'Escuchar la radio desde el extranjero' },
