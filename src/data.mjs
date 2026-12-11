@@ -41,6 +41,8 @@ export const NAMES = {
       "BR": "Brazil",
       "MX": "Mexico",
       "JP": "Japan",
+      "KR": "South Korea",
+      "SG": "Singapore",
       "AU": "Australia",
       "SN": "Senegal",
       "CI": "Côte d’Ivoire",
@@ -89,6 +91,8 @@ export const NAMES = {
       "BR": "Brésil",
       "MX": "Mexique",
       "JP": "Japon",
+      "KR": "Corée du Sud",
+      "SG": "Singapour",
       "AU": "Australie",
       "SN": "Sénégal",
       "CI": "Côte d’Ivoire",
@@ -137,6 +141,8 @@ export const NAMES = {
       "BR": "Brasilien",
       "MX": "Mexiko",
       "JP": "Japan",
+      "KR": "Südkorea",
+      "SG": "Singapur",
       "AU": "Australien",
       "SN": "Senegal",
       "CI": "Elfenbeinküste",
@@ -185,6 +191,8 @@ export const NAMES = {
       "BR": "Brasil",
       "MX": "México",
       "JP": "Japón",
+      "KR": "Corea del Sur",
+      "SG": "Singapur",
       "AU": "Australia",
       "SN": "Senegal",
       "CI": "Costa de Marfil",
@@ -270,6 +278,16 @@ export const COUNTRIES = [
     "code": "JP",
     "name": "Japan",
     "flag": "🇯🇵"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "flag": "🇰🇷"
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "flag": "🇸🇬"
   },
   {
     "code": "AU",
