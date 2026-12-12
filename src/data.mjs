@@ -43,6 +43,11 @@ export const NAMES = {
       "JP": "Japan",
       "KR": "South Korea",
       "PL": "Poland",
+      "SE": "Sweden",
+      "NO": "Norway",
+      "DK": "Denmark",
+      "FI": "Finland",
+      "IS": "Iceland",
       "SG": "Singapore",
       "AU": "Australia",
       "SN": "Senegal",
@@ -94,6 +99,11 @@ export const NAMES = {
       "JP": "Japon",
       "KR": "Corée du Sud",
       "PL": "Pologne",
+      "SE": "Suède",
+      "NO": "Norvège",
+      "DK": "Danemark",
+      "FI": "Finlande",
+      "IS": "Islande",
       "SG": "Singapour",
       "AU": "Australie",
       "SN": "Sénégal",
@@ -145,6 +155,11 @@ export const NAMES = {
       "JP": "Japan",
       "KR": "Südkorea",
       "PL": "Polen",
+      "SE": "Schweden",
+      "NO": "Norwegen",
+      "DK": "Dänemark",
+      "FI": "Finnland",
+      "IS": "Island",
       "SG": "Singapur",
       "AU": "Australien",
       "SN": "Senegal",
@@ -196,6 +211,11 @@ export const NAMES = {
       "JP": "Japón",
       "KR": "Corea del Sur",
       "PL": "Polonia",
+      "SE": "Suecia",
+      "NO": "Noruega",
+      "DK": "Dinamarca",
+      "FI": "Finlandia",
+      "IS": "Islandia",
       "SG": "Singapur",
       "AU": "Australia",
       "SN": "Senegal",
@@ -272,6 +292,31 @@ export const COUNTRIES = [
     "code": "PL",
     "name": "Poland",
     "flag": "🇵🇱"
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "flag": "🇸🇪"
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "flag": "🇳🇴"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "flag": "🇩🇰"
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "flag": "🇫🇮"
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "flag": "🇮🇸"
   },
   {
     "code": "BR",
