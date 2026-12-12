@@ -22,7 +22,7 @@ const GUIDES = {
     carplay: ({ n, total, a }) => ({
       title: 'How to listen to live radio on CarPlay',
       meta: `Listen to live radio on CarPlay: ${total} official stations with Skywave, your last station back when you start the car, and how much data it uses.`,
-      lead: `On the CarPlay screen, radio comes through an iPhone app and the internet, not the car’s FM. With Skywave you get ${total} official stations from 29 countries on your car’s screen, including ${n('US')} from the United States and ${n('GB')} from the UK, sorted by genre, with your favorites and recent stations.`,
+      lead: `On the CarPlay screen, radio comes through an iPhone app and the internet, not the car’s FM. With Skywave you get ${total} official stations from 38 countries on your car’s screen, including ${n('US')} from the United States and ${n('GB')} from the UK, sorted by genre, with your favorites and recent stations.`,
       sections: [
         { h2: 'Step by step', ol: [
           'Install Skywave on your iPhone: it’s free and needs iOS 17 or later.',
@@ -41,7 +41,7 @@ const GUIDES = {
       ],
       faq: [
         ['Do I need a subscription?', 'No. Skywave is free, with no account and no ads in the app. It only uses your phone plan’s data.'],
-        ['Can I listen to stations from another country?', `Yes: Skywave has stations from 29 countries, all in Browse. See for example ${a(countryPath('US'), 'the most listened stations in the United States')}.`],
+        ['Can I listen to stations from another country?', `Yes: Skywave has stations from 38 countries, all in Browse. See for example ${a(countryPath('US'), 'the most listened stations in the United States')}.`],
       ],
     }),
     mac: ({ total }) => ({
@@ -93,7 +93,7 @@ const GUIDES = {
     carplay: ({ n, total, a }) => ({
       title: 'Écouter la radio sur CarPlay, en direct et gratuitement',
       meta: `Comment écouter la radio en direct sur CarPlay : ${total} radios officielles avec Skywave, la reprise au démarrage, la reconnexion après un tunnel et la consommation de données.`,
-      lead: `Sur l’écran CarPlay, la radio passe par une app de l’iPhone et par Internet, pas par la FM de la voiture. Avec Skywave, vous retrouvez sur l’écran de la voiture ${total} radios officielles de 29 pays, dont ${n('FR')} françaises, rangées par genre, avec vos favoris et vos radios récentes.`,
+      lead: `Sur l’écran CarPlay, la radio passe par une app de l’iPhone et par Internet, pas par la FM de la voiture. Avec Skywave, vous retrouvez sur l’écran de la voiture ${total} radios officielles de 38 pays, dont ${n('FR')} françaises, rangées par genre, avec vos favoris et vos radios récentes.`,
       sections: [
         { h2: 'Comment faire', ol: [
           'Installez Skywave sur votre iPhone : elle est gratuite et demande iOS 17 ou plus récent.',
@@ -112,7 +112,7 @@ const GUIDES = {
       ],
       faq: [
         ['Faut‑il un abonnement ?', 'Non. Skywave est gratuite, sans compte et sans publicité dans l’app. Elle n’utilise que les données de votre forfait.'],
-        ['Peut‑on écouter une radio d’un autre pays ?', `Oui : Skywave a des radios de 29 pays, toutes dans Parcourir. Par exemple ${a(countryPath('FR'), 'les radios les plus écoutées en France')} ou ${a(genrePath('FR', 'news'), 'les radios d’info')}.`],
+        ['Peut‑on écouter une radio d’un autre pays ?', `Oui : Skywave a des radios de 38 pays, toutes dans Parcourir. Par exemple ${a(countryPath('FR'), 'les radios les plus écoutées en France')} ou ${a(genrePath('FR', 'news'), 'les radios d’info')}.`],
       ],
     }),
     mac: ({ total }) => ({
@@ -164,7 +164,7 @@ const GUIDES = {
     carplay: ({ n, total, a }) => ({
       title: 'Radio mit CarPlay hören – live und kostenlos',
       meta: `So hörst du Radio live mit CarPlay: ${total} offizielle Sender mit Skywave, dein Sender beim Start, Wiederverbindung nach dem Tunnel und der Datenverbrauch.`,
-      lead: `Auf dem CarPlay-Bildschirm kommt das Radio über eine App auf dem iPhone und das Internet, nicht über das UKW-Radio des Autos. Mit Skywave hast du ${total} offizielle Sender aus 29 Ländern auf dem Bildschirm im Auto, davon ${n('DE')} aus Deutschland, nach Genre sortiert, mit deinen Favoriten und zuletzt gehörten Sendern.`,
+      lead: `Auf dem CarPlay-Bildschirm kommt das Radio über eine App auf dem iPhone und das Internet, nicht über das UKW-Radio des Autos. Mit Skywave hast du ${total} offizielle Sender aus 38 Ländern auf dem Bildschirm im Auto, davon ${n('DE')} aus Deutschland, nach Genre sortiert, mit deinen Favoriten und zuletzt gehörten Sendern.`,
       sections: [
         { h2: 'So geht’s', ol: [
           'Installiere Skywave auf deinem iPhone: kostenlos, ab iOS 17.',
@@ -183,7 +183,7 @@ const GUIDES = {
       ],
       faq: [
         ['Brauche ich ein Abo?', 'Nein. Skywave ist kostenlos, ohne Konto und ohne Werbung in der App. Sie nutzt nur die Daten deines Mobilfunktarifs.'],
-        ['Kann ich Sender aus anderen Ländern hören?', `Ja: Skywave hat Sender aus 29 Ländern, alle unter Entdecken. Zum Beispiel ${a(countryPath('DE'), 'die meistgehörten Sender in Deutschland')} oder ${a(genrePath('DE', 'news'), 'Nachrichtenradio')}.`],
+        ['Kann ich Sender aus anderen Ländern hören?', `Ja: Skywave hat Sender aus 38 Ländern, alle unter Entdecken. Zum Beispiel ${a(countryPath('DE'), 'die meistgehörten Sender in Deutschland')} oder ${a(genrePath('DE', 'news'), 'Nachrichtenradio')}.`],
       ],
     }),
     mac: ({ total }) => ({
@@ -235,7 +235,7 @@ const GUIDES = {
     carplay: ({ n, total, a }) => ({
       title: 'Escuchar la radio en CarPlay, en vivo y gratis',
       meta: `Cómo escuchar la radio en vivo en CarPlay: ${total} emisoras oficiales con Skywave, tu emisora al arrancar, la reconexión tras un túnel y el consumo de datos.`,
-      lead: `En la pantalla de CarPlay, la radio llega por una app del iPhone e Internet, no por la FM del coche. Con Skywave tienes en la pantalla del coche ${total} emisoras oficiales de 29 países, entre ellas ${n('MX')} de México y ${n('ES')} de España, ordenadas por género, con tus favoritas y las recientes.`,
+      lead: `En la pantalla de CarPlay, la radio llega por una app del iPhone e Internet, no por la FM del coche. Con Skywave tienes en la pantalla del coche ${total} emisoras oficiales de 38 países, entre ellas ${n('MX')} de México y ${n('ES')} de España, ordenadas por género, con tus favoritas y las recientes.`,
       sections: [
         { h2: 'Paso a paso', ol: [
           'Instala Skywave en tu iPhone: es gratis y necesita iOS 17 o posterior.',
@@ -254,7 +254,7 @@ const GUIDES = {
       ],
       faq: [
         ['¿Hace falta una suscripción?', 'No. Skywave es gratis, sin cuenta y sin anuncios en la app. Solo usa los datos de tu plan.'],
-        ['¿Puedo escuchar emisoras de otro país?', `Sí: Skywave tiene emisoras de 29 países, todas en Explorar. Por ejemplo, ${a(countryPath('MX'), 'las más escuchadas de México')} o ${a(countryPath('ES'), 'de España')}.`],
+        ['¿Puedo escuchar emisoras de otro país?', `Sí: Skywave tiene emisoras de 38 países, todas en Explorar. Por ejemplo, ${a(countryPath('MX'), 'las más escuchadas de México')} o ${a(countryPath('ES'), 'de España')}.`],
       ],
     }),
     mac: ({ total }) => ({
