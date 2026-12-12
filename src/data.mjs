@@ -40,6 +40,15 @@ export const NAMES = {
       "PT": "Portugal",
       "BR": "Brazil",
       "MX": "Mexico",
+      "AR": "Argentina",
+      "CL": "Chile",
+      "CO": "Colombia",
+      "PE": "Peru",
+      "VE": "Venezuela",
+      "EC": "Ecuador",
+      "UY": "Uruguay",
+      "PY": "Paraguay",
+      "BO": "Bolivia",
       "JP": "Japan",
       "KR": "South Korea",
       "PL": "Poland",
@@ -96,6 +105,15 @@ export const NAMES = {
       "PT": "Portugal",
       "BR": "Brésil",
       "MX": "Mexique",
+      "AR": "Argentine",
+      "CL": "Chili",
+      "CO": "Colombie",
+      "PE": "Pérou",
+      "VE": "Venezuela",
+      "EC": "Équateur",
+      "UY": "Uruguay",
+      "PY": "Paraguay",
+      "BO": "Bolivie",
       "JP": "Japon",
       "KR": "Corée du Sud",
       "PL": "Pologne",
@@ -152,6 +170,15 @@ export const NAMES = {
       "PT": "Portugal",
       "BR": "Brasilien",
       "MX": "Mexiko",
+      "AR": "Argentinien",
+      "CL": "Chile",
+      "CO": "Kolumbien",
+      "PE": "Peru",
+      "VE": "Venezuela",
+      "EC": "Ecuador",
+      "UY": "Uruguay",
+      "PY": "Paraguay",
+      "BO": "Bolivien",
       "JP": "Japan",
       "KR": "Südkorea",
       "PL": "Polen",
@@ -208,6 +235,15 @@ export const NAMES = {
       "PT": "Portugal",
       "BR": "Brasil",
       "MX": "México",
+      "AR": "Argentina",
+      "CL": "Chile",
+      "CO": "Colombia",
+      "PE": "Perú",
+      "VE": "Venezuela",
+      "EC": "Ecuador",
+      "UY": "Uruguay",
+      "PY": "Paraguay",
+      "BO": "Bolivia",
       "JP": "Japón",
       "KR": "Corea del Sur",
       "PL": "Polonia",
@@ -327,6 +363,51 @@ export const COUNTRIES = [
     "code": "MX",
     "name": "Mexico",
     "flag": "🇲🇽"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "flag": "🇦🇷"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "flag": "🇨🇱"
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "flag": "🇨🇴"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "flag": "🇵🇪"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "flag": "🇻🇪"
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "flag": "🇪🇨"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "flag": "🇺🇾"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "flag": "🇵🇾"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "flag": "🇧🇴"
   },
   {
     "code": "JP",
