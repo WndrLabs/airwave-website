@@ -196,7 +196,7 @@ const SUPPORT = {
     title: 'Soporte',
     meta: '¿Necesitas ayuda con Skywave, encontraste un error, o falta una emisora o no suena? Cuéntanoslo.',
     body: () => html`
-<p class="doc-lead">Skywave reproduce más de 4500 emisoras oficiales en vivo de 38 países, en iPhone, CarPlay y Mac.</p>
+<p class="doc-lead">Skywave reproduce más de 6400 emisoras oficiales en vivo de 38 países, en iPhone, CarPlay y Mac.</p>
 <p><strong>¿Necesitas ayuda, encontraste un error, o falta una emisora o no suena?</strong> ${link(NEW_ISSUE, 'Abre una incidencia')} y cuéntanos el nombre y el país de la emisora, tu dispositivo y qué ocurre.</p>
 <p>La lista de emisoras se actualiza cada semana: una emisora que deja de funcionar suele quedar corregida en la siguiente actualización.</p>
 <p>Privacidad: Skywave no recopila datos personales. Consulta la ${link(SITE.url(PRIVACY_PATHS.es), 'política de privacidad')}.</p>`,

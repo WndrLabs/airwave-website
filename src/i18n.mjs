@@ -47,12 +47,12 @@ const en = {
   meta: {
     title: 'Skywave Radio – Live radio for iPhone, CarPlay & Mac',
     description:
-      '4,500+ official radio stations from 38 countries, the most listened first. Made for CarPlay, with a home screen widget and a Mac menu bar app. No account, no ads, no tracking.',
+      '6,400+ official radio stations from 38 countries, the most listened first. Made for CarPlay, with a home screen widget and a Mac menu bar app. No account, no ads, no tracking.',
   },
   hero: {
     kicker: 'Live radio for iPhone, CarPlay & Mac',
     title: ['Every station.', 'One tap away.'],
-    text: '4,500+ official radio streams from 38 countries, sorted by genre. In your pocket, on the road, in your menu bar.',
+    text: '6,400+ official radio streams from 38 countries, sorted by genre. In your pocket, on the road, in your menu bar.',
     free: 'Free · No account · No ads',
   },
   stats: [
@@ -80,7 +80,7 @@ const en = {
     },
     world: {
       kicker: 'Browse',
-      title: ['4,500+ stations.', 'Most listened first.'],
+      title: ['6,400+ stations.', 'Most listened first.'],
       text: '38 countries, sorted by genre and ranked by each country’s real audience. Every stream comes from the broadcaster itself and is checked every week.',
       points: ['Official streams, checked weekly', 'Your country first, then the world', 'Search by name, genre or country'],
     },
@@ -190,12 +190,12 @@ const fr = {
   meta: {
     title: 'Skywave Radio – Écouter la radio en direct sur iPhone, CarPlay et Mac',
     description:
-      'Plus de 4 500 radios officielles dans 38 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et une app dans la barre des menus du Mac. Sans compte, sans pub, sans pistage.',
+      'Plus de 6 400 radios officielles dans 38 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et une app dans la barre des menus du Mac. Sans compte, sans pub, sans pistage.',
   },
   hero: {
     kicker: 'La radio en direct sur iPhone, CarPlay et Mac',
     title: ['Toutes les radios.', 'En un geste.'],
-    text: 'Plus de 4 500 flux officiels dans 38 pays, rangés par genre. Dans la poche, sur la route, dans la barre des menus.',
+    text: 'Plus de 6 400 flux officiels dans 38 pays, rangés par genre. Dans la poche, sur la route, dans la barre des menus.',
     free: 'Gratuit · Sans compte · Sans pub',
   },
   stats: [
@@ -223,7 +223,7 @@ const fr = {
     },
     world: {
       kicker: 'Parcourir',
-      title: ['Plus de 4 500 radios.', 'Les plus écoutées d’abord.'],
+      title: ['Plus de 6 400 radios.', 'Les plus écoutées d’abord.'],
       text: '38 pays, triées par genre et classées selon l’audience réelle de chaque pays. Chaque flux vient de la radio elle-même et il est vérifié chaque semaine.',
       points: ['Des flux officiels, vérifiés chaque semaine', 'Votre pays d’abord, puis le monde', 'Recherche par nom, genre ou pays'],
     },
@@ -332,12 +332,12 @@ const de = {
   meta: {
     title: 'Skywave Radio – Radio live hören auf iPhone, CarPlay & Mac',
     description:
-      'Über 4.500 offizielle Radiosender aus 38 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und einer Mac-App in der Menüleiste. Kein Konto, keine Werbung, kein Tracking.',
+      'Über 6.400 offizielle Radiosender aus 38 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und einer Mac-App in der Menüleiste. Kein Konto, keine Werbung, kein Tracking.',
   },
   hero: {
     kicker: 'Live-Radio für iPhone, CarPlay & Mac',
     title: ['Alle Sender.', 'Ein Tipp.'],
-    text: 'Über 4.500 offizielle Streams aus 38 Ländern, nach Genre sortiert. In der Tasche, im Auto, in der Menüleiste.',
+    text: 'Über 6.400 offizielle Streams aus 38 Ländern, nach Genre sortiert. In der Tasche, im Auto, in der Menüleiste.',
     free: 'Kostenlos · Kein Konto · Keine Werbung',
   },
   stats: [
@@ -365,7 +365,7 @@ const de = {
     },
     world: {
       kicker: 'Entdecken',
-      title: ['Über 4.500 Sender.', 'Die beliebtesten zuerst.'],
+      title: ['Über 6.400 Sender.', 'Die beliebtesten zuerst.'],
       text: '38 Länder, nach Genre sortiert und nach der echten Reichweite im jeweiligen Land gereiht. Jeder Stream kommt vom Sender selbst und wird jede Woche geprüft.',
       points: ['Offizielle Streams, jede Woche geprüft', 'Dein Land zuerst, dann die Welt', 'Suche nach Name, Genre oder Land'],
     },
@@ -480,12 +480,12 @@ const es = {
   meta: {
     title: 'Skywave Radio – Radio en vivo en iPhone, CarPlay y Mac',
     description:
-      'Más de 4500 emisoras oficiales de 38 países, las más escuchadas primero. Pensada para CarPlay, con widget y una app en la barra de menús del Mac. Sin cuenta, sin anuncios, sin rastreo.',
+      'Más de 6400 emisoras oficiales de 38 países, las más escuchadas primero. Pensada para CarPlay, con widget y una app en la barra de menús del Mac. Sin cuenta, sin anuncios, sin rastreo.',
   },
   hero: {
     kicker: 'Radio en vivo en iPhone, CarPlay y Mac',
     title: ['Todas las emisoras.', 'A un toque.'],
-    text: 'Más de 4500 streams oficiales de 38 países, ordenados por género. En el bolsillo, en la carretera y en la barra de menús.',
+    text: 'Más de 6400 streams oficiales de 38 países, ordenados por género. En el bolsillo, en la carretera y en la barra de menús.',
     free: 'Gratis · Sin cuenta · Sin anuncios',
   },
   stats: [
@@ -513,7 +513,7 @@ const es = {
     },
     world: {
       kicker: 'Explorar',
-      title: ['Más de 4500 emisoras.', 'Las más escuchadas, primero.'],
+      title: ['Más de 6400 emisoras.', 'Las más escuchadas, primero.'],
       text: '38 países, ordenados por género y por la audiencia real de cada país. Cada stream viene de la propia emisora y se revisa cada semana.',
       points: ['Streams oficiales, revisados cada semana', 'Tu país primero, después el mundo', 'Busca por nombre, género o país'],
     },
