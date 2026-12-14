@@ -50,6 +50,18 @@ function phone(src, alt, { cls = '', speed, eager = false } = {}) {
 }
 
 /** A station's logo, or its initials on its genre's colours when it has none. */
+/** "Android · join the beta": opens the two steps (the testers' group, then Play's test). */
+function androidBeta(t) {
+  const b = t.beta;
+  return `<details class="beta"><summary class="soon">${esc(t.soon)}</summary><div class="beta-card">
+      <p class="beta-title"><img src="${SITE.url('/img/icon-64.png')}" alt="" width="26" height="26">${esc(b.title)}</p>
+      <p>${esc(b.text)}</p>
+      <ol><li><a href="${SITE.betaGroup}" rel="noopener">${esc(b.steps[0])}</a></li><li><a href="${SITE.betaTest}" rel="noopener">${esc(b.steps[1])}</a></li></ol>
+      <p class="beta-links"><a class="beta-go" href="${SITE.betaGroup}" rel="noopener">1 · ${esc(b.join)} →</a><a class="beta-go beta-go-2" href="${SITE.betaTest}" rel="noopener">2 · ${esc(b.install)} →</a></p>
+      <small>${esc(b.privacy)}</small>
+    </div></details>`;
+}
+
 export function logo(station, size, { eager = false } = {}) {
   if (station.logo) {
     return `<img class="logo" src="${esc(station.logo)}" alt="" width="${size}" height="${size}"${eager ? '' : ' loading="lazy"'} decoding="async">`;
@@ -144,7 +156,7 @@ ${nav(lang, { landing: true })}
       <h1 class="reveal"><span>${t.hero.title[0]}</span> <span class="grad">${t.hero.title[1]}</span></h1>
       <p class="lead reveal">${t.hero.text}</p>
       <div class="hero-cta reveal">${storeBadge(lang, { height: 56 })}</div>
-      <p class="hero-note reveal"><span class="free">${t.hero.free}</span><span class="soon">${t.soon}</span></p>
+      <div class="hero-note reveal"><span class="free">${t.hero.free}</span>${androidBeta(t)}</div>
     </div>
     <div class="hero-phones">
       ${phone(img(`${lang}-search`), '', { cls: 'phone-side phone-left', speed: '-0.08' })}
@@ -207,7 +219,7 @@ ${nav(lang, { landing: true })}
     <h2 class="reveal">${t.cta.title}</h2>
     <p class="lead reveal">${t.cta.text}</p>
     <div class="hero-cta reveal">${storeBadge(lang, { height: 60 })}</div>
-    <p class="hero-note reveal"><span class="soon">${t.soon}</span></p>
+    <div class="hero-note reveal">${androidBeta(t)}</div>
   </section>
 </main>`;
 

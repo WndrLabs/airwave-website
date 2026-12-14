@@ -27,6 +27,9 @@ export const SITE = {
   stationsUrl: 'https://cdn.jsdelivr.net/gh/WndrLabs/airwaves-stations@main/stations.json',
   /** Skywave's API: the station pages read the song on air and the last songs from it. */
   apiUrl: 'https://api.skywave-radio.app',
+  /** The Android beta: its testers' Google Group, then Play's closed test. */
+  betaGroup: 'https://groups.google.com/g/skywave-beta',
+  betaTest: 'https://play.google.com/apps/testing/com.wndrlabs.airwaves',
   /**
    * Anonymous statistics (Scruter, French, hosted in France, no cookie), with the app's events and
    * properties (src/analytics in the app repo). Only counted on the site's own domain, and not

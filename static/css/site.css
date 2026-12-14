@@ -598,6 +598,23 @@ p { margin: 0; }
   font-weight: 600;
 }
 .soon::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 10px #3ddc8499; }
+/* The Android beta: the badge opens the two steps. */
+.beta { display: block; }
+.beta[open] { flex-basis: 100%; display: flex; flex-direction: column; align-items: center; }
+.beta summary { cursor: pointer; list-style: none; color: #e9fff2; border-color: rgba(61, 220, 132, 0.45); background: rgba(61, 220, 132, 0.08); }
+.beta summary::-webkit-details-marker { display: none; }
+.beta summary:hover, .beta[open] summary { background: rgba(61, 220, 132, 0.16); }
+.beta summary:focus-visible { outline: 2px solid #3ddc84; outline-offset: 2px; }
+.beta-card { width: 100%; max-width: 520px; margin: 12px auto 0; text-align: left; background: rgba(18, 18, 46, 0.82); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px 18px; display: grid; gap: 12px; }
+.beta-card p, .beta-card ol { margin: 0; color: var(--dim); font-size: 0.95rem; line-height: 1.5; }
+.beta-card ol { padding-left: 20px; display: grid; gap: 6px; }
+.beta-card ol a { color: var(--ink); }
+.beta-title { display: flex; align-items: center; gap: 10px; color: var(--ink) !important; font-weight: 700; font-size: 1.1rem !important; }
+.beta-title img { border-radius: 7px; }
+.beta-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.beta-go { display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 12px; background: #3ddc84; color: #06240f; font-weight: 700; text-decoration: none; }
+.beta-go-2 { background: transparent; color: #e9fff2; border: 1px solid rgba(61, 220, 132, 0.45); }
+.beta-card small { color: var(--faint); font-size: 0.8rem; line-height: 1.4; }
 
 /* ─── And more: the smaller features ─── */
 .more { max-width: var(--max); margin: 0 auto; padding: clamp(60px, 9vw, 120px) var(--gutter); display: grid; gap: 40px; justify-items: center; }
