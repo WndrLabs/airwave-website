@@ -56,7 +56,7 @@ function androidBeta(t) {
   return `<details class="beta"><summary class="soon">${esc(t.soon)}</summary><div class="beta-card">
       <p class="beta-title"><img src="${SITE.url('/img/icon-64.png')}" alt="" width="26" height="26">${esc(b.title)}</p>
       <p>${esc(b.text)}</p>
-      <ol><li><a href="${SITE.betaGroup}" rel="noopener">${esc(b.steps[0])}</a></li><li><a href="${SITE.betaTest}" rel="noopener">${esc(b.steps[1])}</a></li></ol>
+      <ol><li>${esc(b.steps[0])}</li><li>${esc(b.steps[1])}</li></ol>
       <p class="beta-links"><a class="beta-go" href="${SITE.betaGroup}" rel="noopener">1 · ${esc(b.join)} →</a><a class="beta-go beta-go-2" href="${SITE.betaTest}" rel="noopener">2 · ${esc(b.install)} →</a></p>
       <small>${esc(b.privacy)}</small>
     </div></details>`;

@@ -608,7 +608,6 @@ p { margin: 0; }
 .beta-card { width: 100%; max-width: 520px; margin: 12px auto 0; text-align: left; background: rgba(18, 18, 46, 0.82); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px 18px; display: grid; gap: 12px; }
 .beta-card p, .beta-card ol { margin: 0; color: var(--dim); font-size: 0.95rem; line-height: 1.5; }
 .beta-card ol { padding-left: 20px; display: grid; gap: 6px; }
-.beta-card ol a { color: var(--ink); }
 .beta-title { display: flex; align-items: center; gap: 10px; color: var(--ink) !important; font-weight: 700; font-size: 1.1rem !important; }
 .beta-title img { border-radius: 7px; }
 .beta-links { display: flex; flex-wrap: wrap; gap: 8px; }
