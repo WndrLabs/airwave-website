@@ -99,7 +99,16 @@ const en = {
       ['cloud', 'Favorites in iCloud', 'They follow you on iPhone and Mac, even after reinstalling the app.'],
     ],
   },
-  soon: 'Android · coming soon',
+  soon: 'Android · join the beta',
+  // The Android beta: a Google Group of testers, then Play's closed test (no address reaches us).
+  beta: {
+    title: 'Skywave is coming to Android',
+    text: 'The app is in a closed test on Google Play. Join the beta in two steps, with the Google account of your Android phone:',
+    steps: ['Join the Skywave testers group (one tap: “Join group”).', 'Accept the test invitation, then install the app from Google Play.'],
+    join: 'Join the group',
+    install: 'Install from Google Play',
+    privacy: 'It all happens at Google: we never receive or keep your address.',
+  },
   macAppStore: 'Download on the Mac App Store',
   privacy: {
     title: 'No account. No ads. No tracking.',
@@ -242,7 +251,16 @@ const fr = {
       ['cloud', 'Favoris dans iCloud', 'Ils vous suivent sur iPhone et Mac, même après une réinstallation.'],
     ],
   },
-  soon: 'Android · bientôt',
+  soon: 'Android · rejoindre la bêta',
+  // The Android beta: a Google Group of testers, then Play's closed test (no address reaches us).
+  beta: {
+    title: 'Skywave arrive sur Android',
+    text: 'L’app est en test fermé sur Google Play. Rejoignez la bêta en deux étapes, avec le compte Google de votre téléphone Android :',
+    steps: ['Rejoignez le groupe des testeurs Skywave (un geste : « Rejoindre le groupe »).', 'Acceptez l’invitation au test, puis installez l’app depuis Google Play.'],
+    join: 'Rejoindre le groupe',
+    install: 'Installer depuis Google Play',
+    privacy: 'Tout se passe chez Google : nous ne recevons ni ne gardons votre adresse.',
+  },
   macAppStore: 'Télécharger dans le Mac App Store',
   privacy: {
     title: 'Sans compte. Sans pub. Sans pistage.',
@@ -384,7 +402,16 @@ const de = {
       ['cloud', 'Favoriten in iCloud', 'Sie begleiten dich auf iPhone und Mac, auch nach einer Neuinstallation.'],
     ],
   },
-  soon: 'Android · bald verfügbar',
+  soon: 'Android · bei der Beta mitmachen',
+  // The Android beta: a Google Group of testers, then Play's closed test (no address reaches us).
+  beta: {
+    title: 'Skywave kommt auf Android',
+    text: 'Die App ist im geschlossenen Test bei Google Play. Mach in zwei Schritten bei der Beta mit, mit dem Google-Konto deines Android-Handys:',
+    steps: ['Tritt der Skywave-Testergruppe bei (ein Tipp: „Gruppe beitreten“).', 'Nimm die Testeinladung an und installiere die App aus Google Play.'],
+    join: 'Gruppe beitreten',
+    install: 'Aus Google Play installieren',
+    privacy: 'Alles läuft über Google: Wir erhalten und speichern deine Adresse nicht.',
+  },
   macAppStore: 'Laden im Mac App Store',
   privacy: {
     title: 'Kein Konto. Keine Werbung. Kein Tracking.',
@@ -532,7 +559,16 @@ const es = {
       ['cloud', 'Favoritas en iCloud', 'Te siguen en el iPhone y en el Mac, incluso si reinstalas la app.'],
     ],
   },
-  soon: 'Android · próximamente',
+  soon: 'Android · únete a la beta',
+  // The Android beta: a Google Group of testers, then Play's closed test (no address reaches us).
+  beta: {
+    title: 'Skywave llega a Android',
+    text: 'La app está en prueba cerrada en Google Play. Únete a la beta en dos pasos, con la cuenta de Google de tu teléfono Android:',
+    steps: ['Únete al grupo de testers de Skywave (un toque: «Unirse al grupo»).', 'Acepta la invitación a la prueba e instala la app desde Google Play.'],
+    join: 'Unirse al grupo',
+    install: 'Instalar desde Google Play',
+    privacy: 'Todo pasa por Google: no recibimos ni guardamos tu dirección.',
+  },
   macAppStore: 'Descárgalo en el Mac App Store',
   privacy: {
     title: 'Sin cuenta. Sin anuncios. Sin rastreo.',
