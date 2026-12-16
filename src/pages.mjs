@@ -15,6 +15,7 @@ import {
   stationPath,
   waveSvg,
 } from './html.mjs';
+import { COUNTRY_TZ } from './snapshot.mjs';
 import { COUNTRIES } from './data.mjs';
 import { linkKey } from './links.mjs';
 import { SITE, siteConfig } from './site.mjs';
@@ -50,6 +51,18 @@ function phone(src, alt, { cls = '', speed, eager = false } = {}) {
 }
 
 /** A station's logo, or its initials on its genre's colours when it has none. */
+/**
+ * One song of a station's page, as station.js draws it: its time (in the station's own time zone;
+ * the script redraws it in the visitor's), then "Artist — Title".
+ */
+function songItem({ title, at }, lang, country) {
+  const date = new Date(at * 1000);
+  const time = new Intl.DateTimeFormat(lang, { hour: '2-digit', minute: '2-digit', timeZone: COUNTRY_TZ[country] ?? 'UTC' }).format(date);
+  const cut = title.indexOf(' - ');
+  const song = cut > 0 ? `${esc(title.slice(0, cut))} <span>— ${esc(title.slice(cut + 3))}</span>` : esc(title);
+  return `<li><time datetime="${date.toISOString()}">${time}</time><span class="song">${song}</span></li>`;
+}
+
 /** "Android · join the beta": opens the two steps (the testers' group, then Play's test). */
 function androidBeta(t) {
   const b = t.beta;
@@ -274,7 +287,7 @@ function breadcrumbs(lang, levels) {
   };
 }
 
-export function stationPage(station, { related, byCountry, genrePages, indexed = true }) {
+export function stationPage(station, { related, byCountry, genrePages, indexed = true, songs = [] }) {
   const lang = langOf(station.country);
   const t = T[lang];
   const s = t.station;
@@ -341,9 +354,9 @@ ${nav(lang)}
   </section>
 
   ${titles
-    ? html`<section class="tracks" id="tracks" aria-labelledby="tracks-h" hidden>
+    ? html`<section class="tracks" id="tracks" aria-labelledby="tracks-h"${songs.length ? '' : ' hidden'}>
     <h2 id="tracks-h">${esc(s.recent)}</h2>
-    <ol></ol>
+    <ol>${songs.map((song) => songItem(song, lang, station.country)).join('')}</ol>
     <p class="note">${esc(s.recentNote)}</p>
   </section>`
     : ''}

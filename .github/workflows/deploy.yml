@@ -1,11 +1,11 @@
 name: Deploy site
 
-# Rebuilt on every push, every day (the station list changes weekly), and by hand.
+# Rebuilt on every push, every 6 hours (the station pages' song snapshots; the list changes weekly), and by hand.
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '30 5 * * *'
+    - cron: '30 */6 * * *'
   workflow_dispatch:
 
 permissions:

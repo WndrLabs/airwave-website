@@ -17,6 +17,7 @@ import { guidePages } from './src/guides.mjs';
 import { LANGS, T } from './src/i18n.mjs';
 import { XMAS_PATHS, countryPath, esc, genrePath, landingPath, legacyCountryPath, stationPath } from './src/html.mjs';
 import { countryPage, genrePage, landingPage, notFoundPage, stationPage } from './src/pages.mjs';
+import { fetchTitleSnapshots } from './src/snapshot.mjs';
 import { SITE, configureSite } from './src/site.mjs';
 
 const OUT = 'dist';
@@ -77,10 +78,12 @@ for (const lang of LANGS) {
 // young site is judged, and their names are rarely searched. Their links are still followed.
 const withPage = staticStations(catalog);
 const indexed = new Set(withPage.map((s) => s.slug));
+// Their latest songs, in the HTML itself (refreshed by the deploy every 6 hours): see snapshot.mjs.
+const snapshots = await fetchTitleSnapshots(withPage.filter((s) => s.trackInfo === 'stream'));
 for (const s of stations) {
   write(
     stationPath(s.slug),
-    stationPage(s, { related: relatedOf(s, catalog), byCountry, genrePages, indexed: indexed.has(s.slug) }),
+    stationPage(s, { related: relatedOf(s, catalog), byCountry, genrePages, indexed: indexed.has(s.slug), songs: snapshots.get(s.id) }),
   );
 }
 
