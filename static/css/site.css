@@ -137,27 +137,39 @@ p { margin: 0; }
 .badge:hover { transform: translateY(-2px) scale(1.03); }
 .badge img { width: auto; }
 
-/* Low enough that the main phone, rising with the parallax as the page scrolls, stays clear of the
-   notes above it (Free · No account, Android). */
-.hero-phones { position: relative; width: min(100%, 980px); height: clamp(420px, 62vw, 700px); margin-top: clamp(80px, 10vw, 120px); }
-.phone {
+/* The three phones: the app's screen under an iPhone 17 Pro Max drawn in SVG (img/iphone.svg, from
+   scripts/iphone-frame.mjs; 1436 × 2960: the 1320 × 2868 screen, 46 px of bezel, 12 px a side for
+   the buttons). The screen sits in the drawing's hole; the drawing's bezel covers its corners. Low
+   enough that the main phone, rising with the parallax as the page scrolls, stays clear of the
+   notes above it (Free · No account, Android); their feet fade into the page above the figures. */
+.hero-phones {
+  --main: clamp(230px, 30vw, 340px);
+  position: relative;
+  /* As wide as the screen, so the fade's mask doesn't cut the side phones where they overflow. */
+  width: 100vw;
+  height: clamp(440px, 58vw, 700px);
+  margin-top: clamp(80px, 10vw, 120px);
+  -webkit-mask-image: linear-gradient(#000 74%, transparent 99%);
+  mask-image: linear-gradient(#000 74%, transparent 99%);
+  /* Their glow: a background, which fades out well inside the mask (a shadow past its edges would
+     be cut straight). */
+  background: radial-gradient(closest-side, rgba(162, 123, 255, 0.34), rgba(162, 123, 255, 0.12) 55%, transparent) 50% 0 / calc(var(--main) * 3) calc(var(--main) * 2.1) no-repeat;
+}
+.phone { position: absolute; aspect-ratio: 1436 / 2960; }
+.phone::before {
+  content: '';
   position: absolute;
-  aspect-ratio: 923 / 2000;
-  max-width: 100%;
-  padding: 2.4%;
-  border-radius: 15% / 7%;
-  background: linear-gradient(145deg, #3a3a4a, #101016 40%, #1d1d26);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1) inset, 0 40px 80px -20px rgba(0, 0, 0, 0.8), 0 0 120px -30px rgba(162, 123, 255, 0.5);
+  inset: 0 0.84%;
+  border-radius: 16.5% / 8%;
+  box-shadow: 0 50px 90px -30px rgba(0, 0, 0, 0.9);
 }
-.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 13% / 6%; }
-.phone-main { width: clamp(220px, 31vw, 330px); left: 50%; top: 0; margin-left: calc(clamp(220px, 31vw, 330px) / -2); z-index: 2; }
-.phone-side { width: clamp(170px, 24vw, 270px); top: 14%; opacity: 0.85; }
-.phone-left { left: 6%; rotate: -8deg; }
-.phone-right { right: 6%; rotate: 8deg; }
-@media (max-width: 640px) {
-  .phone-left { left: -14%; }
-  .phone-right { right: -14%; }
-}
+.phone img { position: absolute; max-width: none; }
+.phone-screen { left: 4.04%; top: 1.554%; width: 91.92%; height: 96.89%; object-fit: cover; border-radius: 11.4% / 5.25%; background: #0b0b1e; }
+.phone-frame { inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.phone-main { width: var(--main); left: calc(50% - var(--main) / 2); top: 0; z-index: 2; }
+.phone-side { width: calc(var(--main) * 0.84); top: 9%; filter: brightness(0.8); }
+.phone-left { left: calc(50% - var(--main) * 1.27); rotate: -7deg; }
+.phone-right { left: calc(50% + var(--main) * 0.43); rotate: 7deg; }
 
 /* ─── Stats ─── */
 .stats {
