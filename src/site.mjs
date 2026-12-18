@@ -8,7 +8,7 @@ export const SITE = {
   siteUrl: '',
   origin: '',
   base: '',
-  /** Changes whenever a stylesheet or script changes, so browsers fetch the new one. */
+  /** Changes whenever a stylesheet, a script or a hero image changes, so browsers fetch the new one. */
   version: '',
   /** Christmas season (set by the build from its date): the Christmas pages are put forward. */
   season: false,

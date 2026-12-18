@@ -42,13 +42,14 @@ const PALETTES = {
   variety: ['#7D8692', '#2E333A'],
 };
 const palette = (genre) => PALETTES[genre] ?? PALETTES.variety;
-const img = (name) => SITE.url(`/img/shots/${name}.webp`);
+/** A screenshot of the hero, at an address that changes with it (SITE.version): no stale copy in caches. */
+const img = (name) => SITE.asset(`/img/shots/${name}.webp`);
 
 /** A phone of the hero: the app's screen (880 × 1912, 2/3 of the 6.9" capture) under the drawn iPhone. */
 function phone(src, alt, { cls = '', speed, eager = false } = {}) {
   return html`<div class="phone ${cls}"${speed ? ` data-speed="${speed}"` : ''}>
     <img class="phone-screen" src="${src}" alt="${esc(alt)}" width="880" height="1912"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>
-    <img class="phone-frame" src="${SITE.url('/img/iphone.svg')}" alt="" width="1436" height="2960">
+    <img class="phone-frame" src="${SITE.asset('/img/iphone.svg')}" alt="" width="1436" height="2960">
   </div>`;
 }
 
