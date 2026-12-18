@@ -339,7 +339,11 @@ p { margin: 0; }
 .footer-links a:hover, .footer-langs a:hover { color: var(--ink); }
 .footer-langs { margin-left: auto; }
 .footer-langs a[aria-current] { color: var(--ink); font-weight: 600; }
-.footer-note { flex-basis: 100%; color: var(--faint); font-size: 0.8rem; }
+/* The last line: the note, and the MacBase badge at the right (below the note on a phone). */
+.footer-end { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+.footer-note { flex: 1 1 340px; color: var(--faint); font-size: 0.8rem; }
+.footer-badge { display: block; line-height: 0; }
+.footer-badge img { height: 44px; width: auto; }
 
 /* ─── Privacy policy, support ─── */
 .doc { max-width: 760px; margin: 0 auto; padding: calc(120px + env(safe-area-inset-top, 0px)) var(--gutter) 72px; display: grid; gap: 18px; }

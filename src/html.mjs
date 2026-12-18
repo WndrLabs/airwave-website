@@ -177,6 +177,14 @@ export function nav(lang, { landing = false } = {}) {
 </header>`;
 }
 
+/**
+ * The "Featured on MacBase" badge (macbase.app, a directory of Mac apps): MacBase verifies the Mac
+ * listing, then checks it again every week, by finding this link in the page as served. The dark
+ * version, for the dark footer; the alt text as MacBase gives it, in English. The image comes from
+ * macbase.app, only once the footer comes near.
+ */
+const MACBASE_BADGE = '<a class="footer-badge" href="https://macbase.app/apps/skywave?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Skywave is featured on MacBase" lang="en" width="138" height="44" loading="lazy" decoding="async"></a>';
+
 function footer(lang, alternates) {
   const t = T[lang];
   const langs = Object.fromEntries(LANGS.map((l) => [l, alternates?.[l] ?? landingPath(l)]));
@@ -195,7 +203,10 @@ function footer(lang, alternates) {
         ([l, p]) => `<a href="${SITE.url(p)}" hreflang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${T[l].langName}</a>`,
       )}
     </nav>
-    <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc.</p>
+    <div class="footer-end">
+      <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc.</p>
+      ${MACBASE_BADGE}
+    </div>
   </div>
 </footer>`;
 }
