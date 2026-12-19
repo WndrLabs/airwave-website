@@ -157,7 +157,7 @@ const en = {
       see: 'See on Amazon',
       items: (name) => ({
         echo: ['Amazon speaker', 'Radio by voice with Alexa, in a small speaker.'],
-        nest: ['Chromecast speaker', `In Chrome, this page’s Chromecast button sends ${name} to it.`],
+        sonos: ['Wi-Fi speaker', `Sonos sound: ${name} plays on it by AirPlay from the Skywave app.`],
         jbl: ['Smart speaker', 'AirPlay from the Skywave app, Chromecast from Chrome, and Alexa by voice.'],
         airpods: ['Wireless earbuds', 'For the commute, with Skywave on your iPhone.'],
       }),
@@ -323,7 +323,7 @@ const fr = {
       see: 'Voir sur Amazon',
       items: (name) => ({
         echo: ['Enceinte Amazon', 'La radio à la voix avec Alexa, dans une petite enceinte.'],
-        nest: ['Enceinte Chromecast', `Dans Chrome, le bouton Chromecast de cette page y envoie ${name}.`],
+        sonos: ['Enceinte Wi-Fi', `Le son Sonos : ${name} y passe en AirPlay depuis l’app Skywave.`],
         jbl: ['Enceinte connectée', 'AirPlay depuis l’app Skywave, Chromecast depuis Chrome, et Alexa à la voix.'],
         airpods: ['Écouteurs sans fil', 'Pour les trajets, avec Skywave sur l’iPhone.'],
       }),
@@ -489,7 +489,7 @@ const de = {
       see: 'Bei Amazon ansehen',
       items: (name) => ({
         echo: ['Lautsprecher von Amazon', 'Radio per Sprachbefehl mit Alexa, in einem kleinen Lautsprecher.'],
-        nest: ['Chromecast-Lautsprecher', `In Chrome schickt der Chromecast-Button dieser Seite ${name} dorthin.`],
+        sonos: ['WLAN-Lautsprecher', `Sonos-Klang: ${name} läuft per AirPlay aus der Skywave-App darauf.`],
         jbl: ['Smarter Lautsprecher', 'AirPlay aus der Skywave-App, Chromecast aus Chrome und Alexa per Sprache.'],
         airpods: ['Kabellose Ohrhörer', 'Für unterwegs, mit Skywave auf dem iPhone.'],
       }),
@@ -661,7 +661,7 @@ const es = {
       see: 'Ver en Amazon',
       items: (name) => ({
         echo: ['Altavoz de Amazon', 'La radio con la voz gracias a Alexa, en un altavoz pequeño.'],
-        nest: ['Altavoz Chromecast', `En Chrome, el botón Chromecast de esta página le envía ${name}.`],
+        sonos: ['Altavoz Wi-Fi', `Sonido Sonos: ${name} suena en él por AirPlay desde la app Skywave.`],
         jbl: ['Altavoz inteligente', 'AirPlay desde la app Skywave, Chromecast desde Chrome y Alexa con la voz.'],
         airpods: ['Auriculares inalámbricos', 'Para los trayectos, con Skywave en el iPhone.'],
       }),

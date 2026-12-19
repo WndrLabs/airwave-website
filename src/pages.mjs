@@ -16,7 +16,7 @@ import {
   waveSvg,
 } from './html.mjs';
 import { COUNTRY_TZ } from './snapshot.mjs';
-import { GEAR, amazonSearch, amazonStore } from './gear.mjs';
+import { GEAR, amazonLink, amazonStore } from './gear.mjs';
 import { COUNTRIES } from './data.mjs';
 import { linkKey } from './links.mjs';
 import { SITE, siteConfig } from './site.mjs';
@@ -305,13 +305,13 @@ function gearSection(station, s, store) {
   return html`<section class="gear" aria-labelledby="gear-h">
     <h2 id="gear-h">${esc(g.title(station.name))}</h2>
     <div class="gear-grid">
-      ${GEAR.map(({ key, name, search, icon }) => html`<article class="gear-card">
-        <div class="gear-pic">${icon}</div>
+      ${GEAR.map((item) => html`<article class="gear-card">
+        <div class="gear-pic">${item.icon}</div>
         <div class="gear-text">
-          <p class="gear-kind">${esc(items[key][0])}</p>
-          <h3>${esc(name)}</h3>
-          <p>${esc(items[key][1])}</p>
-          <a href="${esc(amazonSearch(store, search))}" target="_blank" rel="sponsored nofollow noopener">${esc(g.see)} <span aria-hidden="true">↗</span></a>
+          <p class="gear-kind">${esc(items[item.key][0])}</p>
+          <h3>${esc(item.name)}</h3>
+          <p>${esc(items[item.key][1])}</p>
+          <a href="${esc(amazonLink(store, item))}" target="_blank" rel="sponsored nofollow noopener">${esc(g.see)} <span aria-hidden="true">↗</span></a>
         </div>
       </article>`)}
     </div>
