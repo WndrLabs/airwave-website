@@ -43,7 +43,7 @@ export const SITE = {
    * Associates mention. A tag is public (it's in every link).
    */
   amazon: {
-    stores: { fr: { host: 'www.amazon.fr', tag: '' } },
+    stores: { fr: { host: 'www.amazon.fr', tag: 'skywave0f-21' } },
     /** A station's country → its Amazon store. */
     countries: { FR: 'fr', BE: 'fr' },
   },
