@@ -306,7 +306,7 @@ function gearSection(station, s, store) {
     <h2 id="gear-h">${esc(g.title(station.name))}</h2>
     <div class="gear-grid">
       ${GEAR.map((item) => html`<article class="gear-card">
-        <div class="gear-pic">${item.icon}</div>
+        <img class="gear-pic" src="${SITE.asset(`/img/gear/${item.key}.webp`)}" alt="" width="640" height="400" loading="lazy">
         <div class="gear-text">
           <p class="gear-kind">${esc(items[item.key][0])}</p>
           <h3>${esc(item.name)}</h3>

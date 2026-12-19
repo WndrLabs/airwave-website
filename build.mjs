@@ -23,10 +23,10 @@ import { SITE, configureSite } from './src/site.mjs';
 const OUT = 'dist';
 
 // Changes with any stylesheet or script (the browser's copy of src/ included), and with the hero's
-// phone and screenshots, whose addresses carry it too.
+// phone and screenshots and the products' photos, whose addresses carry it too.
 const version = createHash('sha1')
   .update(
-    ['static/css', 'static/js', 'src', 'static/img/shots']
+    ['static/css', 'static/js', 'src', 'static/img/shots', 'static/img/gear']
       .flatMap((dir) => readdirSync(dir).map((f) => readFileSync(join(dir, f))))
       .concat(readFileSync('static/img/iphone.svg'))
       .join(''),

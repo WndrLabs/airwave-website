@@ -515,14 +515,14 @@ p { margin: 0; }
 .gear-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .gear-card { display: grid; grid-template-rows: auto 1fr; gap: 14px; padding: 14px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
 .gear-pic {
-  display: grid;
-  place-items: center;
+  display: block;
+  width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
+  object-fit: contain;
   border-radius: 12px;
-  background: linear-gradient(135deg, rgba(69, 227, 255, 0.14), rgba(162, 123, 255, 0.14) 50%, rgba(255, 111, 177, 0.14));
-  color: var(--ink);
+  background: #fff;
 }
-.gear-pic svg { width: 42%; max-width: 84px; height: auto; }
 .gear-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .gear-kind { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #ff7a5c; }
 .gear h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
