@@ -1,1 +1,1644 @@
-{}
+{
+  "960cf504-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio 2",
+    "text": "Héritière de BRT 2, le réseau qui fédérait les stations régionales de la radio publique flamande, Radio 2 est la chaîne familiale de la VRT. Elle programme des tubes des années 1960 à aujourd’hui, en faisant une large place à la chanson flamande et néerlandophone, et s’appuie sur cinq rédactions régionales pour ses décrochages en province. Son hit-parade hebdomadaire, le Radio 2 Top 30, remonte à 1970.",
+    "sources": [
+      "https://www.vrt.be/nl/ons-aanbod/radio-2",
+      "https://www.vrt.be/content/dam/vrtbe/aanbod/historiek/Brochure%20Radio%202%20versie%202017.pdf",
+      "https://nl.wikipedia.org/wiki/Radio_2_(Vlaanderen)",
+      "https://nl.wikipedia.org/wiki/Radio_2_Top_30",
+      "https://en.wikipedia.org/wiki/Radio_2_(Belgium)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "00dc2e9a-578c-430b-bdc2-244b71444dfc": {
+    "name": "Qmusic",
+    "text": "Lancée en novembre 2001, Qmusic est une radio commerciale flamande du groupe DPG Media, qui s’adresse avant tout aux jeunes adultes. Elle diffuse surtout des hits pop, des années 1980 à aujourd’hui. Parmi ses rendez-vous figurent « Het Foute Uur », une heure de tubes kitsch assumés, et le Q-Beach House, son studio installé chaque été sur la plage d’Ostende depuis 2006.",
+    "sources": [
+      "https://dpgmedia.h5mag.com/2025-en/the_success_of_qmusic",
+      "https://nl.wikipedia.org/wiki/Qmusic_(Vlaanderen)",
+      "https://en.wikipedia.org/wiki/Qmusic_(Belgium)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960ef35c-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio 1",
+    "text": "Radio 1 est la chaîne d’information et d’actualité de la VRT, le service public flamand. Elle descend du programme néerlandophone que la radio publique belge a lancé en 1931, devenu BRT 1 puis Radio 1 en 1990. Bulletins, débats et analyses, dont la matinale « De ochtend », y côtoient les retransmissions sportives de Sporza et une musique éclectique, de la pop et du rock au blues, au jazz et aux musiques du monde.",
+    "sources": [
+      "https://www.vrt.be/nl/ons-aanbod/radio-1",
+      "https://www.vrt.be/content/dam/vrtbe/aanbod/historiek/Brochure%20Radio%201%20versie%202016.pdf",
+      "https://www.vrt.be/nl/over-ons/onze-organisatie/geschiedenis/geschiedenis-van-de-publieke-omroep",
+      "https://en.wikipedia.org/wiki/Radio_1_(Belgium)",
+      "https://fr.wikipedia.org/wiki/Radio_1_(Belgique)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "529b71b3-ac05-426c-bd8c-6ae981713900": {
+    "name": "Joe",
+    "text": "Joe est une radio commerciale flamande du groupe DPG Media, qui détient aussi Qmusic. Elle a succédé en 2009 à 4FM, lancée en 2001, sous le nom de Joe FM, avant de devenir simplement Joe en 2016. Elle diffuse surtout des tubes des années 1980 à nos jours, complétés par quelques classiques plus anciens.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Joe_(Vlaanderen)",
+      "https://en.wikipedia.org/wiki/Joe_(Belgian_radio_station)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "364d5674-440e-4b2b-a2fb-a7688a8738a0": {
+    "name": "Nostalgie",
+    "text": "Née à la fin des années 1980, Nostalgie est une radio privée diffusée en Wallonie et à Bruxelles. Elle fait partie du NGroup, aux côtés de NRJ et de Chérie, et programme des succès francophones et internationaux des décennies passées. Son rendez-vous « Nostalgie Soulparty », consacré à la soul, au funk et au disco, existe depuis la fin des années 1990.",
+    "sources": [
+      "https://cdn.uc.assets.prezly.com/12d23d27-8018-4747-859e-a6593756e7e5/-/inline/no/DP-Nostalgie-2025.pdf",
+      "https://www.csa.be/wp-content/uploads/2025/07/Avis-192025-Nostalgie.pdf",
+      "https://fr.wikipedia.org/wiki/Nostalgie_(Wallonie)",
+      "https://en.wikipedia.org/wiki/Nostalgie_Wallonie"
+    ],
+    "checked": "2026-12-19"
+  },
+  "64950083-4946-40bc-8576-8a1c50e7442d": {
+    "name": "Nostalgie Abidjan",
+    "text": "Lancée en 1993, Nostalgie Abidjan, ou Nostalgie Côte d’Ivoire, est une radio commerciale qui émet depuis Abidjan et dans plusieurs grandes villes de l’intérieur. Visant surtout les 25-44 ans, elle mêle tubes et nouveautés, ivoiriens comme internationaux, avec des flashs d’information et une émission consacrée au football.",
+    "sources": [
+      "https://www.nostalgie.ci/",
+      "https://adweknow.com/?p=27272",
+      "https://news.abidjan.net/articles/419409/nostalgie-music-awards-au-palais-de-la-culture-une-nouvelle-ceremonie-pour-recompenser-les-artistes",
+      "https://news.abidjan.net/articles/745565/media-le-32e-anniversaire-de-nostalgie-transforme-en-festival-populaire",
+      "https://adweknow.com/?p=29168"
+    ],
+    "checked": "2026-12-19"
+  },
+  "739f485a-e8a2-4fcc-9fad-65ab509125cf": {
+    "name": "Life Radio",
+    "text": "Life Radio est une radio privée d’Abidjan, rattachée au même groupe que la chaîne de télévision Life TV. Elle a remplacé en avril 2022 Vibe Radio, jusque-là purement musicale, et adopté un format généraliste qui mêle information, débats de société, divertissement et musique, avec notamment une émission consacrée au rap ivoirien.",
+    "sources": [
+      "https://liferadio.ci/",
+      "https://liferadio.ci/nos-programmes/",
+      "https://www.fratmat.info/article/219940/culture/media-vibe-radio-devient-life-radio",
+      "https://adweknow.com/?p=28027"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9622928a-0601-11e8-ae97-52543be04c81": {
+    "name": "Trace FM",
+    "text": "Lancée à Abidjan le 28 novembre 2015, Trace FM est la première radio ouverte en Afrique par le groupe Trace, connu pour sa chaîne musicale Trace TV, lancée en 2003. Pensée pour la jeunesse, elle propose une programmation urbaine qui fait la part belle aux artistes ivoiriens.",
+    "sources": [
+      "https://news.abidjan.net/articles/574440/trace-fm-demarre-a-abidjan",
+      "https://musicinafrica.net/directory-professional/trace-fm/",
+      "https://en.wikipedia.org/wiki/Trace_TV"
+    ],
+    "checked": "2026-12-19"
+  },
+  "d0ea7f2e-fd63-492a-ba12-b9d92554b59e": {
+    "name": "Radio Fréquence Vie",
+    "text": "Portée par les Églises protestantes et évangéliques du pays, Radio Fréquence Vie est une radio chrétienne à l’antenne depuis 1999. Basée à Abidjan, elle est relayée dans plusieurs villes de l’intérieur. Sa grille fait alterner prière, lecture de la Bible, enseignement, gospel et louange, avec des informations commentées sous un angle chrétien et des émissions consacrées à l’entrepreneuriat.",
+    "sources": [
+      "https://www.radiofrequencevie.com/",
+      "https://news.abidjan.net/articles/320177/medias-les-radios-confessionnelles-gagnent-en-audience"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5529f18f-c425-452d-901b-0ba5eae89335": {
+    "name": "Radio Jam",
+    "text": "Radio Jam, pour « Jeune Africain Moderne », est une radio commerciale fondée par le producteur de musique François Konian, disparu en 2016. Après des débuts à Yamoussoukro en 1997, elle émet depuis 1999 à Abidjan, d’où elle est relayée dans l’intérieur du pays. Sa programmation repose sur les hits afro et urbains, entrecoupés d’émissions de divertissement et de sport.",
+    "sources": [
+      "https://new.radiojam.biz/",
+      "https://musicinafrica.net/node/2923",
+      "https://www.fratmat.info/article/2634461/culture/9-ans-apres-sa-disparition-francois-konian-inoubliable-dans-le-paysage-mediatique-ivoirien",
+      "https://news.abidjan.net/articles/595056/obseques-francois-konian-conduit-a-sa-derniere-demeure",
+      "https://news.abidjan.net/articles/316050/jam-fm-n1-en-cote-divoire"
+    ],
+    "checked": "2026-12-19"
+  },
+  "radiofrance-franceinter": {
+    "name": "France Inter",
+    "text": "Radio généraliste publique du groupe Radio France, France Inter est née en 1947 sous le nom de Paris-Inter et porte son nom actuel depuis 1963. Elle associe journaux, débats, émissions culturelles, humour et divertissement, et soutient la scène artistique française, notamment musicale. « Le Masque et la Plume », créé en 1955, et « Le Jeu des 1000 € », lancé en 1958, font toujours partie de sa grille.",
+    "sources": [
+      "https://www.radiofrance.com/nos-activites-radiophoniques",
+      "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume",
+      "https://www.radiofrance.fr/franceinter/podcasts/le-jeu-des-1000",
+      "https://fr.wikipedia.org/wiki/France_Inter",
+      "https://fr.wikipedia.org/wiki/Le_Masque_et_la_Plume"
+    ],
+    "checked": "2026-12-19"
+  },
+  "042d3140-227c-4fac-9387-4903b692d5f2": {
+    "name": "RTL",
+    "text": "Née le 15 mars 1933 au Luxembourg sous le nom de Radio Luxembourg, rebaptisée RTL en 1966, la station a quitté définitivement le Grand-Duché pour la France en 1991. Radio généraliste privée, propriété du groupe M6 depuis 2017, elle fait une large place à l’information, avec un journal chaque heure, au divertissement et au sport. « Les Grosses Têtes » y sont à l’antenne depuis 1977.",
+    "sources": [
+      "https://www.rtl.fr/grille/18-12-2026",
+      "https://www.groupem6.fr/fr/le-groupe/notre-histoire/",
+      "https://www.groupem6.fr/fr/communique-du-groupe-m6-a-la-suite-de-lannonce-du-projet-dacquisition-par-bouygues-et-tf1-de-la-participation-de-rtl-group-dans-m6/",
+      "https://fr.wikipedia.org/wiki/RTL"
+    ],
+    "checked": "2026-12-19"
+  },
+  "radiofrance-franceinfo": {
+    "name": "franceinfo",
+    "text": "Lancée le 1er juin 1987, franceinfo est la radio publique d’information en continu de Radio France, à l’antenne jour et nuit. Journaux toutes les demi-heures, rappels de titres et chroniques rythment ses journées, avec une attention portée à la lutte contre la désinformation. Depuis 2016, elle forme avec la chaîne de télévision et le site du même nom l’offre d’information de l’audiovisuel public.",
+    "sources": [
+      "https://www.radiofrance.com/nos-activites-radiophoniques",
+      "https://fr.wikipedia.org/wiki/France_Info_(radio)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "7a3a3989-8f26-44f7-9ae5-fa91e5cf4f9d": {
+    "name": "RMC",
+    "text": "Fondée à Monaco en 1943 sous le nom de Radio Monte-Carlo, RMC a ses studios à Paris depuis 2002 et appartient au groupe RMC BFM, propriété de l’armateur CMA CGM depuis 2024. Radio généraliste privée, elle s’articule autour de l’information, des talk-shows et du sport, avec une large place au football. Son débat d’actualité « Les Grandes Gueules », qui réunit des Français de tous horizons, existe depuis 2004.",
+    "sources": [
+      "https://rmc.bfmtv.com/grille-radio/",
+      "https://fr.wikipedia.org/wiki/RMC",
+      "https://www.ozap.com/actu/les-grandes-gueules-de-rmc-fetent-leurs-20-ans-ecouter-le-peuple-ce-nest-pas-populiste-defendent-alain-marschall-et-olivier-truchot/647206"
+    ],
+    "checked": "2026-12-19"
+  },
+  "dfcef843-6bf9-40f6-b3fe-2b224df86e48": {
+    "name": "Europe 1",
+    "text": "Créée en 1955 comme radio périphérique, Europe 1 émettait à ses débuts depuis la Sarre. Radio généraliste privée, elle fait aujourd’hui partie de Lagardère Radio, avec Europe 2 et RFM. L’information domine son antenne, avec des tranches d’actualité le matin, à la mi-journée et le soir et des flashs chaque heure, ainsi que des magazines et des débats, dont plusieurs sont diffusés en même temps sur CNews.",
+    "sources": [
+      "https://www.lagardere.com/activites/lagardere-live/lagardere-news-et-lagardere-radio/",
+      "https://fr.wikipedia.org/wiki/Europe_1"
+    ],
+    "checked": "2026-12-19"
+  },
+  "226396d3-6335-4d39-89fc-f1564d6f3ad7": {
+    "name": "NRJ",
+    "text": "Née à Paris le 15 juillet 1981, au moment de la libéralisation des ondes, NRJ est la station fondatrice de NRJ Group et l’un de ses quatre réseaux nationaux. Radio musicale privée tournée vers un public jeune, elle diffuse les tubes pop, R’n’B et dance du moment, avec des émissions où l’humour tient une grande place. Elle organise chaque année avec TF1 la cérémonie des NRJ Music Awards.",
+    "sources": [
+      "https://www.nrjgroup.fr/activites/",
+      "https://www.nrjglobal.com/marque/nrj/",
+      "https://fr.wikipedia.org/wiki/NRJ"
+    ],
+    "checked": "2026-12-19"
+  },
+  "88496158-90c1-411f-9a3b-719397a8dcca": {
+    "name": "Nostalgie",
+    "text": "Fondée à Lyon en 1983, Nostalgie est une radio musicale privée diffusée dans toute la France, propriété de NRJ Group depuis la fin des années 1990. Longtemps tournée vers les succès des années 1960 et 1970, sa programmation s’est recentrée sur les tubes des années 1980, avec aussi du disco-funk et des titres des années 1970 et 1990. Le matin, la musique alterne avec des infos, des jeux et des chroniques.",
+    "sources": [
+      "https://www.nostalgie.fr/grille-emissions",
+      "https://www.nrjglobal.com/marque/nostalgie/",
+      "https://www.nrjgroup.fr/activites/",
+      "https://fr.wikipedia.org/wiki/Nostalgie_(France)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "radiofrance-franceculture": {
+    "name": "France Culture",
+    "text": "Héritière du Programme national créé en 1945, France Culture porte ce nom depuis le 8 décembre 1963 et appartient à Radio France depuis 1975. Chaîne culturelle nationale du service public, elle traite de l’actualité, des idées, de l’histoire, de la littérature et des sciences à travers débats, entretiens, reportages, lectures et fictions. La nuit, « Les Nuits de France Culture » rediffusent des archives.",
+    "sources": [
+      "https://www.radiofrance.com/nos-activites-radiophoniques",
+      "https://www.radiofrance.fr/franceculture/grille-programmes?date=18-12-2026",
+      "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture",
+      "https://fr.wikipedia.org/wiki/France_Culture"
+    ],
+    "checked": "2026-12-19"
+  },
+  "cf927e12-2208-41ba-b66d-7a2fc05f8d9d": {
+    "name": "RTL2",
+    "text": "Rebaptisée RTL2 le 7 mars 1995 après avoir été Maxximum puis M40, la station est une radio musicale privée nationale, intégrée au groupe M6 depuis 2017. Sa programmation est centrée sur la pop et le rock, et elle reçoit souvent des artistes en direct, notamment pour ses « Concerts Très Très Privés ». L’émission « Pop-Rock Station » y est diffusée depuis 2001.",
+    "sources": [
+      "https://www.rtl2.fr/programmes",
+      "https://www.groupem6.fr/fr/le-groupe/notre-histoire/",
+      "https://fr.wikipedia.org/wiki/RTL2"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f9ed1fa4-63d7-45a4-bdd6-48c5567f0f6b": {
+    "name": "Chérie FM",
+    "text": "Lancée en 1987, Chérie FM est devenue un réseau national en 1989, lorsque NRJ a racheté le réseau Pacific FM. Radio musicale privée de NRJ Group qui s’adresse surtout à un public adulte féminin, elle se concentre depuis 2026 sur les tubes pop des années 2000. Ses antennes locales diffusent leurs propres informations.",
+    "sources": [
+      "https://www.nrjglobal.com/marque/cherie/",
+      "https://www.nrjgroup.fr/activites/",
+      "https://fr.wikipedia.org/wiki/Ch%C3%A9rie_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "a5acbf43-ebe5-41b9-aba0-a21388484e39": {
+    "name": "Med Radio",
+    "text": "Fondée en 2009 à Casablanca, Med Radio est une radio privée généraliste à couverture nationale, qui appartient au groupe Global Media Holding. Tournée vers les questions de société, elle accorde une large place aux débats avec les auditeurs et aux émissions de médiation et d’entraide, à côté de rendez-vous d’information et de magazines culturels.",
+    "sources": [
+      "https://medradio.ma/a-propos-de-medradio/",
+      "https://medradio.ma/",
+      "https://fr.wikipedia.org/wiki/Med_Radio",
+      "http://maroc.mom-gmr.org/en/media/detail/outlet/med-radio/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "45fbac1d-4838-4b51-b3eb-7c92fba5ef1a": {
+    "name": "Hit Radio",
+    "text": "Lancée à Rabat en 2006 par Younes Boumehdi, Hit Radio est une radio privée musicale tournée vers les jeunes, qui mêle tubes du moment et nouvelle scène marocaine. Elle a introduit les flashs d’information en darija sur les ondes du pays et ouvert dès 2007 une libre antenne à ses auditeurs. Depuis 2012, la marque s’est étendue à plusieurs pays d’Afrique subsaharienne.",
+    "sources": [
+      "https://www.hitradio.ma/succesStory",
+      "https://www.hitradio.ma/",
+      "https://fr.wikipedia.org/wiki/Hit_Radio"
+    ],
+    "checked": "2026-12-19"
+  },
+  "377ec7c3-41fd-48d0-ab98-0c2485ec7d4d": {
+    "name": "MFM Radio",
+    "text": "Lancée en 2006, lors de la première vague de radios privées autorisées au Maroc, MFM Radio est un réseau basé à Casablanca, du même groupe que les magazines Challenge et Lalla Fatéma. Généraliste et familiale, elle mêle magazines de société, sport, émissions religieuses, journaux en arabe et en amazigh, et musiques chaâbi, andalouse ou tarab.",
+    "sources": [
+      "https://www.mfmradio.ma/",
+      "https://mfmradio.ma/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%a7%d9%84%d8%a3%d8%b3%d8%a8%d9%88%d8%b9/",
+      "https://mfmradio.ma/%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d8%b1%d8%a7%d8%af%d9%8a%d9%88-%d8%a5%d9%85-%d8%a5%d9%81-%d8%a5%d9%85/",
+      "http://maroc.mom-gmr.org/en/media/detail/outlet/mfm-radio/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "96414555-0601-11e8-ae97-52543be04c81": {
+    "name": "Aswat",
+    "text": "Lancée en 2007, Aswat est une radio privée à couverture nationale, éditée à Casablanca par La Marocaine de Radio et de Broadcast. D’abord destinée à un public aisé, elle vise depuis 2012 les familles de la classe moyenne, surtout en darija, avec des émissions de conseil et de service, des échanges avec les auditeurs sur les questions de société et du sport le week-end.",
+    "sources": [
+      "https://radioaswat.ma/emission/",
+      "http://www.radioaswat.ma/",
+      "http://maroc.mom-gmr.org/en/media/detail/outlet/aswat/",
+      "https://www.lavieeco.com/affaires/aswat-deux-millions-dauditeurs-par-jour-et-une-part-daudience-de-75-35282/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "239e89a7-62a1-4c5c-b9a1-132dae7a3ac8": {
+    "name": "Medi 1",
+    "text": "Créée en 1980 dans le cadre d’une coopération franco-marocaine, Medi 1 est une radio généraliste installée à Tanger, qui émet en arabe et en français et suit de près l’actualité du Maghreb, de l’Afrique et du monde. Depuis 2024, elle est contrôlée par la SNRT, l’audiovisuel public marocain. Sa grille associe journaux, magazines, débats et musiques marocaines, arabes et occidentales.",
+    "sources": [
+      "https://www.medi1.com/",
+      "https://www.haca.ma/fr/print/82",
+      "https://fr.wikipedia.org/wiki/M%C3%A9di_1",
+      "https://en.wikipedia.org/wiki/Medi1_Radio",
+      "https://fr.hespress.com/355183-restructuration-des-medias-publics-la-snrt-acquiert-863-de-medi1.html"
+    ],
+    "checked": "2026-12-19"
+  },
+  "46ae8d5c-febc-4228-b68f-14ed5c6b2bd2": {
+    "name": "Zik FM",
+    "text": "Lancée à Dakar le 10 juin 2008, Zik FM est une radio privée urbaine du groupe D-Média, qui possède aussi la chaîne Sen TV. D’abord surtout musicale, elle est devenue une station généraliste qui émet en wolof et en français, entre musique, actualité et émissions de proximité. Elle propose notamment une revue de presse quotidienne en wolof.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Zik_FM",
+      "https://cpj.org/?p=194971",
+      "https://www.seneweb.com/en/news/People/portrait-bougane-gueye-dani-patron-de-presse-self-media-man_n_116617.html",
+      "https://seneweb.com/news/zik-fm/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4ccbcbe7-1bbf-45c1-ac37-fbdcad3588a7": {
+    "name": "RFM Sénégal",
+    "text": "Lancée à Dakar le 1er septembre 2003, RFM Sénégal (Radio Futurs Médias) appartient au Groupe Futurs Médias, fondé par Youssou N’Dour, qui édite aussi la chaîne TFM et le quotidien L’Observateur. Généraliste, elle émet en français et en wolof et privilégie l’information, avec journaux, débats, sport et émissions religieuses. Le dimanche, son émission « Grand Jury » reçoit une personnalité de la vie publique.",
+    "sources": [
+      "https://www.igfm.sn/",
+      "https://fr.wikipedia.org/wiki/Radio_Futurs_M%C3%A9dias",
+      "https://fr.wikipedia.org/wiki/Groupe_Futurs_M%C3%A9dias",
+      "https://seneweb.com/fr/news/grand-jury-rfm"
+    ],
+    "checked": "2026-12-19"
+  },
+  "df3f112e-863b-4de3-9390-b5bfdc4522ac": {
+    "name": "Sud FM",
+    "text": "Lancée à Dakar en 1994 par le groupe de presse Sud Communication, Sud FM a été la première radio privée du Sénégal après la libéralisation des ondes. Généraliste, elle émet en wolof et en français, entre actualité sénégalaise et internationale, émissions politiques, sociales, culturelles et religieuses, et musique. Le dimanche, « Objection » donne la parole à une personnalité politique ou à un intellectuel.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Sud_FM",
+      "https://africtivistes.com/en/africtivistes-honours-sud-fm-radio-at-information-and-democracy-seminar",
+      "https://www.seneplus.com/article/le-pastef-nest-pas-dans-lopposition-defend-daouda-ngom"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ee637e36-55c7-4049-b730-40c339d53721": {
+    "name": "Hitradio Ö3",
+    "text": "Hitradio Ö3 ist das bundesweite Popprogramm des öffentlich-rechtlichen ORF. Der Sender ging am 1. Oktober 1967 erstmals auf Sendung und ist seit 1996 als reines Formatradio aufgestellt, das Pop- und Rockhits seit den 1980er-Jahren spielt. Zum Programm gehören stündliche Nachrichten, ein Verkehrsservice mit Meldungen der als Ö3ver bekannten Hörerinnen und Hörer sowie die Morgenshow „Ö3-Wecker“.",
+    "sources": [
+      "https://oe3.orf.at/",
+      "https://oe3.orf.at/programm",
+      "https://der.orf.at/unternehmen/austrian-broadcasting-corporation/index.html",
+      "https://de.wikipedia.org/wiki/Hitradio_%C3%963"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9647d94c-0601-11e8-ae97-52543be04c81": {
+    "name": "Kronehit",
+    "text": "Kronehit ging am 28. Juni 2001 als Krone Hit Radio in Wien und Niederösterreich auf Sendung und erhielt 2004 als erstes Privatradio eine österreichweite Zulassung. Über Beteiligungsgesellschaften gehört der Sender je zur Hälfte den Verlagshäusern hinter „Kronen Zeitung“ und „Kurier“. Er spielt Pop, Dance und Electro für ein junges erwachsenes Publikum, ergänzt um unterhaltsam aufbereitete Nachrichten und Service.",
+    "sources": [
+      "https://www.kronehit.at/info/impressum/",
+      "https://www.kronehit.at/home/radiowerbung/mediadaten/zielgruppe/",
+      "https://de.wikipedia.org/wiki/Kronehit"
+    ],
+    "checked": "2026-12-19"
+  },
+  "8560d6e4-1431-442e-8dcd-dd07c643edd6": {
+    "name": "Ö1",
+    "text": "Ö1, offiziell Österreich 1, ist das werbefreie Kultur- und Informationsprogramm des öffentlich-rechtlichen ORF und sendet seit dem 1. Oktober 1967 für ganz Österreich. Zu hören ist vor allem klassische Musik, daneben Jazz, Hörspiele, Kabarett und Bildungssendungen wie das „Radiokolleg“. Die Nachrichten bündelt Ö1 in mehreren ausführlichen Journalen am Tag, darunter das seit 1968 gesendete „Morgenjournal“.",
+    "sources": [
+      "https://oe1.orf.at/",
+      "https://oe1.orf.at/radiokolleg",
+      "https://der.orf.at/unternehmen/austrian-broadcasting-corporation/index.html",
+      "https://de.wikipedia.org/wiki/%C3%961"
+    ],
+    "checked": "2026-12-19"
+  },
+  "af1d60c9-5e0d-11ea-be63-52543be04c81": {
+    "name": "88.6",
+    "text": "88.6, offiziell Radio 88.6, startete am 1. April 1998 in Wien und gehört zur Medien Union mit Sitz in Ludwigshafen. Der Privatsender hat sich der Rockmusik verschrieben und sendet seit 2017 ein gemeinsames Programm für Wien, Niederösterreich und das Burgenland, das inzwischen auch in weiteren Bundesländern läuft. 2024 übernahm er das Tiroler T-Rock Radio.",
+    "sources": [
+      "https://www.radio886.at/",
+      "https://www.radio886.at/Seiteninformationen/Impressum",
+      "https://www.radio886.at/Programm/Shows",
+      "https://de.wikipedia.org/wiki/Radio_88.6"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c4a15de4-ce45-401f-bfb1-f98f818a74f0": {
+    "name": "Radio Niederösterreich",
+    "text": "Radio Niederösterreich ist das Landesprogramm des öffentlich-rechtlichen ORF für Niederösterreich. Es entsteht im 1967 gegründeten ORF-Landesstudio, das seit 1998 ein eigenes Funkhaus in St. Pölten hat. Gespielt werden vor allem Hits und Oldies, dazu kommen regionale Nachrichtenjournale, Serviceinformationen und am Morgen die Sendung „Guten Morgen NÖ“.",
+    "sources": [
+      "https://noe.orf.at/studio/stories/radionoe/",
+      "https://noe.orf.at/studio/stories/389/",
+      "https://noe.orf.at/studio/",
+      "https://de.wikipedia.org/wiki/Radio_Nieder%C3%B6sterreich"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960e57c5-0601-11e8-ae97-52543be04c81": {
+    "name": "SRF 1",
+    "text": "SRF 1, offiziell Radio SRF 1, ist das erste Radioprogramm von Schweizer Radio und Fernsehen (SRF) und gehört zur öffentlichen SRG SSR. Es geht auf den Landessender Beromünster von 1931 zurück und trug bis Dezember 2012 den Namen DRS 1. Im Zentrum stehen Nachrichten, Hintergrund und Regionaljournale, ergänzt durch unterhaltende Musik; seit 1945 läuft das „Echo der Zeit“.",
+    "sources": [
+      "https://www.srf.ch/radio-srf-1/ueber-uns/schweizer-radio-und-fernsehen-das-ist-radio-srf-1-1",
+      "https://www.srf.ch/radio-srf-1",
+      "https://www.srf.ch/unternehmen/publizistisches-angebot/von-pop-bis-news-die-radioprogramme-von-srf",
+      "https://de.wikipedia.org/wiki/Radio_SRF_1",
+      "https://de.wikipedia.org/wiki/Echo_der_Zeit"
+    ],
+    "checked": "2026-12-19"
+  },
+  "961ac635-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio Swiss Pop",
+    "text": "Radio Swiss Pop sendet rund um die Uhr Popmusik ohne Moderation und ohne Werbung, von Titeln aus den vergangenen Jahrzehnten bis zu aktuellen Hits. Im Schnitt hat etwa die Hälfte der Musik einen Bezug zur Schweiz. Gestartet hat es die öffentliche SRG SSR; im Januar 2027 übernimmt es das Medienhaus CH Media, das die musikalische Ausrichtung beibehalten will.",
+    "sources": [
+      "https://www.radioswisspop.ch/de/ueber-uns",
+      "https://www.radioswisspop.ch/de/fokus/8950",
+      "https://www.radioswisspop.ch/",
+      "https://www.srf.ch/unternehmen/publizistisches-angebot/von-pop-bis-news-die-radioprogramme-von-srf",
+      "https://de.wikipedia.org/wiki/Radio_Swiss_Pop"
+    ],
+    "checked": "2026-12-19"
+  },
+  "961f1da4-0601-11e8-ae97-52543be04c81": {
+    "name": "SRF 3",
+    "text": "SRF 3, offiziell Radio SRF 3, ging am 1. November 1983 als DRS 3 auf Sendung und gehört zu Schweizer Radio und Fernsehen (SRF), einem Unternehmen der öffentlichen SRG SSR. Tagsüber bietet der Sender Pop und Rock, Nachrichten und aktuelle Themen; am Abend widmet sich „Sounds!“ Indie, Electronica, Hip-Hop und Global Beats. Schweizer Nachwuchs stellt er in der Reihe „SRF 3 Best Talent“ vor.",
+    "sources": [
+      "https://www.srf.ch/radio-srf-3",
+      "https://www.srf.ch/audio/sounds",
+      "https://www.srf.ch/unternehmen/publizistisches-angebot/von-pop-bis-news-die-radioprogramme-von-srf",
+      "https://de.wikipedia.org/wiki/Radio_SRF_3"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9608efd5-0601-11e8-ae97-52543be04c81": {
+    "name": "La 1ère",
+    "text": "La 1ère, die seit 2024 den Namen RTS Première trägt, ist das erste Radioprogramm von Radio Télévision Suisse (RTS), dem öffentlichen Rundfunk der französischsprachigen Schweiz. Die Geschichte des Senders reicht bis 1922 zurück, als in Lausanne die ersten Radiosendungen ausgestrahlt wurden. Als Vollprogramm verbindet er Information mit Kultur, Wissenschaft, Gesellschaft, Konsumentenfragen und Unterhaltung.",
+    "sources": [
+      "https://www.rts.ch/la-1ere/",
+      "https://www.rts.ch/rts-premiere/",
+      "https://www.rts.ch/entreprise/espace-pro/communiques-de-presse/2026/communique-de-presse/rts-premiere-revoit-sa-grille-de-programmes-pour-repondre-aux-nouveaux-usages-du-public-29441276.html",
+      "https://www.rts.ch/entreprise/2026/grand-format/la-rts-100-ans-d-histoire-radiophonique-et-audiovisuelle-en-suisse-romande-29076433.html",
+      "https://fr.wikipedia.org/wiki/RTS_Première",
+      "https://en.wikipedia.org/wiki/RTS_Première",
+      "https://latele.ch/articles/la-rts-premiere-remanie-en-profondeur-ses-programmes"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960dae40-0601-11e8-ae97-52543be04c81": {
+    "name": "SRF Musikwelle",
+    "text": "SRF Musikwelle ist ein Radioprogramm von Schweizer Radio und Fernsehen (SRF) und gehört damit zur öffentlichen SRG SSR. Es startete am 1. Oktober 1996 als DRS Musigwälle über den Mittelwellensender Beromünster und trägt seit 2012 seinen heutigen Namen. Im Mittelpunkt stehen Volksmusik und Schlager, dazu kommen Blasmusik, Oldies, leichte Unterhaltungsmusik und Nachrichten.",
+    "sources": [
+      "https://www.srf.ch/radio-srf-musikwelle",
+      "https://www.srf.ch/radio-srf-musikwelle/ueber-uns",
+      "https://www.srf.ch/radio-srf-musikwelle/30-jahre-srf-musikwelle-blackout-am-radiosender-ich-raste-mit-dem-auto-ins-studio",
+      "https://de.wikipedia.org/wiki/Radio_SRF_Musikwelle"
+    ],
+    "checked": "2026-12-19"
+  },
+  "240d28b9-7858-48d2-a816-9cf8e1875fe8": {
+    "name": "SWR3",
+    "text": "SWR3 ist die Popwelle des öffentlich-rechtlichen Südwestrundfunks für Baden-Württemberg und Rheinland-Pfalz und entstand 1998 aus den Vorgängern SWF3 und SDR 3. Aus dem Funkhaus in Baden-Baden kommen aktuelle Pophits, Nachrichten und Verkehrsmeldungen. Seit den Tagen von SWF3 gehören selbst produzierte Comedy-Serien zum Programm, und als Maskottchen dient ein Elch.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/SWR3",
+      "https://en.wikipedia.org/wiki/SWR3"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5dc81cad-251e-4d59-b3e2-6c87c376820a": {
+    "name": "WDR 2",
+    "text": "WDR 2 ist ein Programm des öffentlich-rechtlichen Westdeutschen Rundfunks für Nordrhein-Westfalen und startete 1950 als UKW-West des Nordwestdeutschen Rundfunks. Zu Pop und Hits der letzten vier Jahrzehnte kommen stündliche Nachrichten, Verkehrsservice und Regionalmeldungen. Samstags berichtet „Liga Live“ von der Fußball-Bundesliga, zudem produziert WDR 2 die ARD-Bundesligakonferenz.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/WDR_2",
+      "https://en.wikipedia.org/wiki/WDR_2"
+    ],
+    "checked": "2026-12-19"
+  },
+  "7a49c017-1391-4e18-a4d8-a9bab58516e6": {
+    "name": "BAYERN 1",
+    "text": "BAYERN 1 ist das erste Hörfunkprogramm des öffentlich-rechtlichen Bayerischen Rundfunks und trägt diesen Namen seit 1974. Für ein Publikum mittleren Alters spielt es vor allem Pop, Folk- und Softrock der 1970er bis 1990er Jahre, dazu kommen Nachrichten aus fünf Regionalstudios. Seit 1949 stellt das „Zwölfuhrläuten“ sonntags zur Mittagszeit eine Kirche oder Kapelle in Bayern mit ihrem Geläut vor.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Bayern_1",
+      "https://en.wikipedia.org/wiki/Bayern_1",
+      "https://de.wikipedia.org/wiki/Zwölfuhrläuten_(Bayerischer_Rundfunk)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9606f727-0601-11e8-ae97-52543be04c81": {
+    "name": "1LIVE",
+    "text": "1LIVE ist das junge Programm des öffentlich-rechtlichen Westdeutschen Rundfunks für Nordrhein-Westfalen und löste am 1. April 1995 WDR 1 ab. Tagsüber laufen vor allem aktuelle Hits, auch von deutschen Newcomern, abends ist Platz für Musik jenseits der großen Charts. Seit 2000 vergibt der Sender die 1LIVE Krone, einen Musikpreis, über den überwiegend das Publikum abstimmt.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1Live",
+      "https://en.wikipedia.org/wiki/1LIVE",
+      "https://de.wikipedia.org/wiki/1Live_Krone"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9605739a-0601-11e8-ae97-52543be04c81": {
+    "name": "Antenne Bayern",
+    "text": "Antenne Bayern ging am 5. September 1988 als privater Radiosender für ganz Bayern auf Sendung und gehört heute zur Antenne Bayern Group mit Sitz in Ismaning bei München. Das Vollprogramm spielt aktuelle Hits und Pop der vergangenen Jahrzehnte, dazu kommen Nachrichten aus der eigenen, rund um die Uhr besetzten Redaktion sowie Verkehrsmeldungen für Autobahnen und Staatsstraßen.",
+    "sources": [
+      "https://antenne.group/news/media-kits/antenne-bayern",
+      "https://antenne.group/facts/antenne-bayern-group",
+      "https://de.wikipedia.org/wiki/Antenne_Bayern"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f006d4dc-9771-4109-bf35-eb09291320da": {
+    "name": "Radio Mitre",
+    "text": "Nacida en Buenos Aires en 1925 con el nombre de LOZ Broadcasting, Radio Mitre celebró su centenario en 2025. Tras más de tres décadas bajo control estatal volvió a manos privadas en 1983, y hoy pertenece al Grupo Clarín. Su programación reúne periodismo, magacines de actualidad, un servicio de noticias propio y transmisiones de fútbol, y llega a otras ciudades del país a través de repetidoras.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Radio_Mitre",
+      "https://en.wikipedia.org/wiki/Radio_Mitre"
+    ],
+    "checked": "2026-12-19"
+  },
+  "7b03996e-6ea0-4db5-8168-ddd1463faec2": {
+    "name": "La 100",
+    "text": "La 100 nació en Buenos Aires en 1987 y pertenece al Grupo Clarín, igual que su emisora hermana, Radio Mitre. Su música se apoya en el pop actual, con algunos clásicos desde los años ochenta, y se alterna con humor, espectáculos e información general. Una extensa red de repetidoras y emisoras afiliadas la lleva a numerosas ciudades del país.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_100",
+      "https://argentina.mom-gmr.org/en/media/detail/outlet/la-100-1/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b6f8c65a-43c5-4990-be58-8440d2cbf9f6": {
+    "name": "Aspen",
+    "text": "En el aire desde noviembre de 1988, Aspen es una FM porteña dedicada a los clásicos, con una programación esencialmente musical. En 1993 tuvo una etapa consagrada al rock con el nombre de Aspen Rock. En 2009 la adquirió el grupo Albavisión, y en 2020 pasó a manos del Grupo Octubre, que la compró junto con Canal 9.",
+    "sources": [
+      "https://fmaspen.com/",
+      "https://es.wikipedia.org/wiki/Aspen_102.3",
+      "https://www.lanacion.com.ar/economia/negocios/medios-fm-aspen-canal-9-son-parte-nid2515987/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5440e89d-708d-4336-9b42-fa274ed093b1": {
+    "name": "La Red",
+    "text": "La Red comenzó a emitir en Buenos Aires en abril de 1991, con la licencia de la antigua Radio Excelsior. Desde 1995 se volcó al deporte, sobre todo al fútbol de Primera División, y a partir de 2000, ya con otros dueños, sumó noticias y temas de interés general. Hoy pertenece al Grupo América, alterna periodismo y transmisiones de fútbol y conserva de su etapa deportiva el programa «El Alargue».",
+    "sources": [
+      "https://www.lared.am/",
+      "https://www.lared.am/programas",
+      "https://es.wikipedia.org/wiki/Radio_La_Red"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9c7ea959-9006-4176-8bfa-7b392dea84f2": {
+    "name": "Radio 10",
+    "text": "Radio 10 salió al aire en Buenos Aires en 1998 y en 2012 pasó al grupo Indalo Media. Es una AM de actualidad, con espacios periodísticos y de entretenimiento y un servicio informativo propio. Mediante repetidoras de FM llega también a numerosas ciudades del interior del país.",
+    "sources": [
+      "https://www.radio10.com.ar/quienes-somos",
+      "https://www.radio10.com.ar/",
+      "https://es.wikipedia.org/wiki/Radio_10_(Argentina)",
+      "https://www.lanacion.com.ar/sociedad/hadad-se-despidio-y-cristobal-lopez-tomo-el-control-de-radio-10-nid1516569/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "96c533d3-aa63-4de7-bef1-aa3d2b82468b": {
+    "name": "Corazón",
+    "text": "Corazón salió al aire en Santiago en febrero de 1997 y al año siguiente pasó a la empresa que hoy es Prisa Media Chile, filial del grupo español PRISA. Su repertorio gira en torno a la música tropical, con salsa y pop latino en menor medida, y su programación incluye espacios de humor y otros abiertos a las llamadas de los auditores. Una red de emisoras la lleva de norte a sur de Chile.",
+    "sources": [
+      "https://www.corazon.cl/",
+      "https://www.corazon.cl/programacion/",
+      "https://es.wikipedia.org/wiki/Radio_Corazón_(Chile)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c172caf0-b02d-4126-9c8a-f240056b13f5": {
+    "name": "Imagina",
+    "text": "Lanzada en Santiago en septiembre de 2002, Imagina pertenece a Prisa Media Chile. Su apuesta es la nostalgia: baladas románticas y canciones del recuerdo en español y en inglés, salpicadas de breves cápsulas de información y tendencias. Se dirige sobre todo a mujeres adultas.",
+    "sources": [
+      "https://www.radioimagina.cl/",
+      "https://www.prisamedia.cl/site/marca/radio-imagina/",
+      "https://es.wikipedia.org/wiki/Radio_Imagina"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960abd4a-0601-11e8-ae97-52543be04c81": {
+    "name": "Radioactiva",
+    "text": "Radioactiva nació en Santiago en abril de 1997 como primera emisora del Consorcio Radial de Chile, en el que participaba Caracol Radio, y actualmente pertenece a Prisa Media Chile. Empezó con un perfil disco y dance, pasó por una etapa alternativa a comienzos de los 2000 y hoy mezcla éxitos de distintas épocas, desde los años setenta, con reguetón y cumbia.",
+    "sources": [
+      "https://www.radioactiva.cl/",
+      "https://es.wikipedia.org/wiki/Radioactiva_(Chile)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960c10e1-0601-11e8-ae97-52543be04c81": {
+    "name": "Pudahuel",
+    "text": "Pudahuel, en el aire en Santiago desde octubre de 1968, forma parte hoy de Prisa Media Chile. En 1986 adoptó el estilo romántico y latino que la identifica, y en 1992 empezó a ganar cobertura nacional con una red satelital propia. Su programación, siempre en vivo, combina éxitos latinos con recomendaciones y datos útiles para el día a día, pensando sobre todo en las familias y en las mujeres.",
+    "sources": [
+      "https://www.pudahuel.cl/",
+      "https://www.prisamedia.cl/site/marca/pudahuel/",
+      "https://es.wikipedia.org/wiki/Radio_Pudahuel"
+    ],
+    "checked": "2026-12-19"
+  },
+  "76d84052-7a7f-4bdb-ac49-cb9dfc5663bd": {
+    "name": "Bío-Bío",
+    "text": "Radio Bío-Bío nació en Concepción en 1966, fundada por Nibaldo Mosciatti Moena, y forma parte de Bío Bío Comunicaciones, que también tiene un canal de televisión y el sitio BioBioChile. Es una emisora informativa y se define como independiente; entre 1984 y 1987 el régimen militar le prohibió emitir noticias. Llegó a Santiago en 1997 y hoy cubre el país de Arica a Punta Arenas.",
+    "sources": [
+      "https://www.biobiochile.cl/quienes-somos",
+      "https://es.wikipedia.org/wiki/Radio_Bío-Bío"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c6d59222-e9e0-4c0e-a1b0-1b6372e21131": {
+    "name": "Olímpica Stereo",
+    "text": "Olímpica Stereo nació en Santa Marta a finales de los años setenta y pertenece a la Organización Radial Olímpica, grupo barranquillero cuyos orígenes se remontan a 1969. Fue una de las primeras FM colombianas dedicadas a la música bailable y hoy se centra en los ritmos tropicales. Es una cadena con emisoras en una veintena de ciudades, entre ellas Bogotá, Medellín y Cali.",
+    "sources": [
+      "https://olimpicastereo.com.co/",
+      "https://oro.com.co/nosotros/",
+      "https://oro.com.co/",
+      "https://es.wikipedia.org/wiki/Olímpica_Stereo"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ddc250bf-e91d-4a39-9774-8026854d1119": {
+    "name": "Blu Radio",
+    "text": "Blu Radio salió al aire en septiembre de 2012 por iniciativa de Caracol Televisión, que la opera desde Bogotá. Es una cadena generalista de noticias y opinión, con emisoras en ciudades como Medellín, Barranquilla y Cali. Entre sus programas están el informativo matinal «Mañanas Blu» y espacios dedicados al deporte, la tecnología y los viajes.",
+    "sources": [
+      "https://www.bluradio.com/",
+      "https://www.bluradio.com/programas",
+      "https://es.wikipedia.org/wiki/Blu_Radio"
+    ],
+    "checked": "2026-12-19"
+  },
+  "6a436cad-5aa9-4a8d-a879-7f8328749b3e": {
+    "name": "Caracol Radio",
+    "text": "Fundada en Medellín en 1948 como Cadena Radial Colombiana, Caracol Radio es una cadena nacional de noticias, opinión y deporte que pertenece al grupo español PRISA desde 2003. En enero de 2026 integró a W Radio, su emisora hermana. Desde 1992 emite «La Luciérnaga», un programa de las tardes que repasa la actualidad del país con humor, crítica y sátira.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Caracol_Radio",
+      "https://en.wikipedia.org/wiki/Caracol_Radio",
+      "https://es.wikipedia.org/wiki/La_Luciérnaga",
+      "https://www.publimetro.co/noticias/2026/01/13/se-acabo-la-espera-confirman-que-caracol-radio-y-la-w-se-unieron-para-siempre-y-asi-sera-su-nuevo-programa/",
+      "https://www.valoraanalitik.com/asi-operara-caracol-radio-fusion-w-radio/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9618c1b9-0601-11e8-ae97-52543be04c81": {
+    "name": "Candela Estéreo",
+    "text": "Fundada en Bogotá a comienzos de los años noventa por el locutor William Vinasco Ch., Candela Estéreo pertenece a su empresa, Radiópolis, antes llamada WV Radio. Alterna éxitos de distintos géneros, con peso de la música colombiana, y espacios de humor e información. Entre sus programas figura «Una hora con La Sonora», dedicado a la Sonora Matancera y con más de cuatro décadas de historia.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Emisoras_de_Bogotá",
+      "https://es.wikipedia.org/wiki/William_Vinasco_Chamorro",
+      "https://www.elespectador.com/entretenimiento/gente/diversidad-informacion-y-humor-article-488530/",
+      "https://www.lasillavacia.com/historias/silla-nacional/william-vinasco-ch-el-gallo-tapado-de-estas-elecciones-/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "692a3b69-0f68-11ea-a87e-52543be04c81": {
+    "name": "Cadena SER",
+    "text": "Heredera de Unión Radio, constituida en 1924, la Cadena SER (Sociedad Española de Radiodifusión) lleva ese nombre desde 1940 y pertenece al grupo PRISA. Generalista y con una extensa red de emisoras locales en toda España, alterna informativos, magacines, deporte y humor. «Carrusel Deportivo», que sigue los partidos de fútbol del fin de semana, está en antena desde 1952.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cadena_SER",
+      "https://es.wikipedia.org/wiki/Carrusel_deportivo",
+      "https://es.wikipedia.org/wiki/Radio_Barcelona"
+    ],
+    "checked": "2026-12-19"
+  },
+  "00526b4f-47a3-432d-baca-f914c1273f0b": {
+    "name": "COPE",
+    "text": "COPE (Cadena de Ondas Populares Españolas) surgió de las radios diocesanas y parroquiales de finales de los años cincuenta, que en 1979 se agruparon en una misma empresa. Es una cadena generalista de alcance nacional y de inspiración católica, controlada por la Conferencia Episcopal Española a través de Ábside Media. Los fines de semana, el deporte ocupa su antena con «Tiempo de Juego».",
+    "sources": [
+      "https://institucional.cope.es/que-es-grupo-cope/",
+      "https://www.cope.es/programas/tiempo-de-juego",
+      "https://www.cope.es/actualidad/sociedad/noticias/historia-cope-origen-exito-una-radio-comprometida-humana-20180417_197836",
+      "https://www.conferenciaepiscopal.es/la-conferencia-episcopal-espanola-integra-sus-medios-de-comunicacion-en-abside-media/",
+      "https://es.wikipedia.org/wiki/COPE"
+    ],
+    "checked": "2026-12-19"
+  },
+  "7fd72110-aaa1-4f18-9dc9-6b0fcd2a3ca8": {
+    "name": "LOS40",
+    "text": "LOS40 nació el 18 de julio de 1966 como programa de Radio Madrid, en la Cadena SER, y acabó convirtiéndose en una cadena musical nacional del grupo PRISA; en 2016 dejó atrás el nombre de Los 40 Principales. Dirigida a un público joven, programa pop, dance, ritmos latinos y reguetón. Su lista semanal de éxitos, heredera de la de 1966, se emite hoy bajo el título «Del 40 al 1».",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Los_40_(España)",
+      "https://en.wikipedia.org/wiki/Los_40"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b8601593-152a-429d-9cb2-5065cf7c0185": {
+    "name": "Onda Cero",
+    "text": "Onda Cero empezó a emitir el 26 de noviembre de 1990 a partir de las emisoras de Radio Amanecer y de la Cadena Rato, compradas por la ONCE, su primera propietaria. Hoy pertenece a Atresmedia Radio y es una cadena generalista de alcance nacional, con informativos, actualidad y deporte. Desde 1997, sus madrugadas de fin de semana acogen «La rosa de los vientos», sobre historia, ciencia y misterio.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Onda_Cero",
+      "https://es.wikipedia.org/wiki/La_rosa_de_los_vientos_(programa_de_radio)",
+      "https://es.wikipedia.org/wiki/Radioestadio"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960c37c6-0601-11e8-ae97-52543be04c81": {
+    "name": "Cadena 100",
+    "text": "Creada por la COPE como radiofórmula musical, Cadena 100 empezó a emitir el 1 de mayo de 1992 y sigue en el grupo COPE, hoy integrado en Ábside Media. Su programación nacional mezcla pop y dance-pop de hoy y de las últimas décadas, de artistas españoles e internacionales, para un público adulto y familiar. Desde 2013 organiza cada año «Por Ellas», un concierto solidario contra el cáncer de mama.",
+    "sources": [
+      "https://www.cadena100.es/",
+      "https://www.cadena100.es/programas/cadena-100-por-ellas",
+      "https://institucional.cope.es/que-es-grupo-cope/",
+      "https://es.wikipedia.org/wiki/Cadena_100",
+      "https://www.conferenciaepiscopal.es/la-conferencia-episcopal-espanola-integra-sus-medios-de-comunicacion-en-abside-media/"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b6809aff-5118-408f-bb65-8405837b9382": {
+    "name": "Stereo Joya",
+    "text": "Stereo Joya, que desde 2012 se presenta como Joya 93.7, es una emisora musical de la Ciudad de México que pertenece al Grupo Radio Centro. La estación, cuya concesión se remonta a 1952, volvió al aire en 1974 como Radio Joya y en 1991 pasó a llamarse Stereo Joya. Su programación se dedica a las baladas y a la música romántica en español.",
+    "sources": [
+      "https://joya937.mx/",
+      "https://es.wikipedia.org/wiki/XEJP-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5766fc5b-ce3e-4f46-a5b3-c274ea46d8e6": {
+    "name": "Alfa 91.3",
+    "text": "Alfa 91.3, emisora de pop en inglés y en español de la Ciudad de México, pertenece desde 1996 al Grupo Radio Centro. Salió al aire en 1968 como Radio Sinfonía de México, dedicada a la música clásica, y en 1986 adoptó la marca Alfa con una programación juvenil en inglés. Cada semana presenta su lista de éxitos, «Alfa Conteo».",
+    "sources": [
+      "https://alfaenlinea.com/",
+      "https://es.wikipedia.org/wiki/XHFAJ-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5cf785ae-1a67-4b74-bc37-61f6596fe4fd": {
+    "name": "LOS40 México",
+    "text": "LOS40 México nació en agosto de 2002, cuando el grupo español PRISA entró en el capital de Televisa Radio, hoy Sistema Radiópolis, que la opera bajo licencia. Con cabecera en la Ciudad de México y emisoras en numerosas ciudades del país, programa pop en español y en inglés y renueva cada fin de semana su lista oficial de éxitos. Desde 2016 ya no usa su antiguo nombre, Los 40 Principales.",
+    "sources": [
+      "https://www.los40.com.mx/",
+      "https://es.wikipedia.org/wiki/Los_40_(México)",
+      "https://es.wikipedia.org/wiki/Radiópolis"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b8d5faf8-3b80-44a5-a9eb-d99a49f21cde": {
+    "name": "Amor 95.3",
+    "text": "Amor 95.3 es una emisora musical de la Ciudad de México que pertenece al Grupo ACIR. Su frecuencia salió al aire en 1970 como Radio Amistad y, tras varios cambios de nombre y de formato, adoptó en 2001 la marca Amor, primero como La Nueva Amor. Programa música contemporánea en español, sobre todo baladas románticas y pop, de los años noventa a la actualidad.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/XHSH-FM",
+      "https://en.wikipedia.org/wiki/XHSH-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f8fb7eac-cc70-4e71-b56d-47ff892f9e85": {
+    "name": "La Mejor",
+    "text": "La Mejor es la cadena de música regional mexicana de MVS Radio, división radiofónica de Grupo MVS, y nació en 1993. Programa éxitos de banda, norteño, duranguense y balada grupera a través de una red de emisoras en decenas de ciudades de México y algunas de Estados Unidos. Desde 2020 su emisora principal está en la Ciudad de México, en una frecuencia que MVS compró a Grupo Radio Centro.",
+    "sources": [
+      "https://www.lamejor.com.mx/",
+      "https://mvsradio.com/la-mejor/",
+      "https://mvsradio.com/nuestra-historia/",
+      "https://es.wikipedia.org/wiki/MVS_Radio",
+      "https://en.wikipedia.org/wiki/XERC-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "320f8ba3-2d7b-422c-af88-09b0b526eca5": {
+    "name": "RPP",
+    "text": "RPP, siglas de Radio Programas del Perú, es una emisora privada que salió al aire en Lima el 7 de octubre de 1963 y hoy pertenece al Grupo RPP. Comenzó con concursos, humor y radionovelas, y a fines de los años setenta se volcó a la información con «La Rotativa del Aire», noticiero que sigue en antena. Desde 1989 llega por satélite a todo el país con una programación de noticias, deportes y temas de salud.",
+    "sources": [
+      "https://rpp.pe/peru/actualidad/rpp-esta-de-aniversario-60-anos-informando-a-todo-el-peru-noticia-1509396",
+      "https://rpp.pe/audio/programas",
+      "https://www.gruporpp.com.pe/",
+      "https://es.wikipedia.org/wiki/RPP_Noticias"
+    ],
+    "checked": "2026-12-19"
+  },
+  "cd917b43-a65d-4f09-a08f-699284125550": {
+    "name": "Moda",
+    "text": "Moda nació en Lima en noviembre de 2000 y es la emisora juvenil de CRP Radios, con repetidoras en gran parte del Perú. Su sonido gira en torno a la música urbana latina, sobre todo reguetón y trap, con espacio para la salsa y la bachata. Completa la programación con noticias de artistas y espectáculos y un ranking semanal de canciones.",
+    "sources": [
+      "https://www.moda.com.pe/",
+      "https://crpradios.pe/nuestras-marcas/",
+      "https://es.wikipedia.org/wiki/Radio_Moda"
+    ],
+    "checked": "2026-12-19"
+  },
+  "bc53e466-22f6-42f9-a336-bff0c9502975": {
+    "name": "Nueva Q",
+    "text": "Nueva Q es la emisora de cumbia de CRP Radios: salió al aire en Lima en marzo de 2008 y tiene repetidoras en buena parte del Perú. Su programación se dedica a la cumbia peruana y la tecnocumbia, junto con otros ritmos tropicales. «Qumbias y Risas», un programa que mezcla humor y música, se emite desde 2010.",
+    "sources": [
+      "https://www.radionuevaq.pe/",
+      "https://crpradios.pe/nuestras-marcas/",
+      "https://es.wikipedia.org/wiki/Nueva_Q"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ecebae23-5172-46c9-bca0-d710f5d79482": {
+    "name": "La Karibeña",
+    "text": "La Karibeña nació en Chiclayo en los años noventa por iniciativa del empresario Higinio Capuñay y creció con emisoras en ciudades de provincia antes de llegar a Lima en 2009. Esta cadena privada de alcance nacional tiene la cumbia como eje y la combina con programas de entretenimiento dirigidos a un público amplio.",
+    "sources": [
+      "https://karibena.pe/",
+      "https://karibena.pe/radio/programacion",
+      "http://peru.mom-gmr.org/en/media/detail/outlet/radio-la-karibena/",
+      "https://es.wikipedia.org/wiki/La_Karibeña",
+      "https://www.exitosanoticias.pe/cultural/radio-karibena-celebro-sus-10-anos-amanecer-n14728"
+    ],
+    "checked": "2026-12-19"
+  },
+  "312b335e-c97c-4415-98d8-d5b13f2fd20f": {
+    "name": "Ritmo Romántica",
+    "text": "Ritmo Romántica, de CRP Radios, nació en Lima en 1990 como Radio Ritmo, una emisora de pop latino. Desde 1998 se dedica a las baladas en español de los años ochenta en adelante, con una programación pensada sobre todo para las mujeres y repetidoras en varias regiones del país. Por las noches emite «Entre la arena y la luna», un espacio de consejos y compañía de larga trayectoria.",
+    "sources": [
+      "https://www.ritmoromantica.pe/",
+      "https://www.ritmoromantica.pe/programas/",
+      "https://crpradios.pe/nuestras-marcas/",
+      "https://es.wikipedia.org/wiki/Ritmo_Romántica"
+    ],
+    "checked": "2026-12-19"
+  },
+  "130a1d84-3350-494a-b27c-4d8ac3b8e77c": {
+    "name": "Montecarlo",
+    "text": "Fundada por Carlos Romay, Montecarlo salió al aire en Montevideo el 24 de diciembre de 1924 y pertenece al grupo privado dueño de Canal 4. Esta emisora de AM alterna informativos a lo largo del día con tango, espacios rurales y deportes. «Aquí está su disco», programa de música a pedido de los oyentes, se emite desde mediados de los años sesenta.",
+    "sources": [
+      "https://www.radiomontecarlo.com.uy/",
+      "https://www.radiomontecarlo.com.uy/programacion/lunes/",
+      "https://en.wikipedia.org/wiki/Radio_Monte_Carlo_(Uruguay)",
+      "https://www.ecured.cu/Radio_Monte_Carlo"
+    ],
+    "checked": "2026-12-19"
+  },
+  "7f93746d-a548-40a3-9ea0-e366174038c4": {
+    "name": "Inolvidable",
+    "text": "Inolvidable es una emisora privada de FM con sede en Las Piedras, en Canelones, que salió al aire el 14 de diciembre de 1992 de la mano de su fundador, Antonio Ceti. Su programación se centra en la música en español, con éxitos actuales y clásicos; en sus comienzos pasaba dos canciones seguidas de cada artista sin tandas publicitarias. Genera toda la energía que consume con su propia planta de paneles solares.",
+    "sources": [
+      "https://inolvidablefm.com.uy/nosotros/",
+      "https://inolvidablefm.com.uy/",
+      "https://en.wikipedia.org/wiki/List_of_radio_stations_in_Uruguay",
+      "https://streema.com/radios/FM_Inolvidable"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4dc3cedb-ff17-46ce-86d6-65f874532d5c": {
+    "name": "Radio Sarandí",
+    "text": "Radio Sarandí es una emisora privada de AM de Montevideo dedicada a las noticias y la actualidad. La opera Sarandí Comunicaciones, empresa que también gestiona Sport 890. Su eje es el «Informativo Sarandí», con varias ediciones diarias, acompañado de programas periodísticos como «Las cosas en su sitio» y de espacios dedicados al campo y los agronegocios.",
+    "sources": [
+      "https://www.sarandi690.com.uy/",
+      "https://www.sarandi690.com.uy/programacion",
+      "https://en.wikipedia.org/wiki/Sarand%C3%AD_690",
+      "https://es.wikipedia.org/wiki/Radio_Sarandí",
+      "https://impo.com.uy/bases/resoluciones/948-2008/1",
+      "https://en.wikipedia.org/wiki/List_of_radio_stations_in_Uruguay"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4058de5d-22f5-47e6-8dd7-3e4447e3c61a": {
+    "name": "Sport 890",
+    "text": "Sport 890 es una emisora deportiva de AM con sede en Montevideo, operada por Sarandí Comunicaciones. Sus orígenes se remontan a 1933 y en 1997, al pasar a manos del dueño de Radio Sarandí, adoptó el nombre Sarandí Sport. Combina magacines y noticieros con transmisiones de fútbol, básquetbol y otras disciplinas, y cubre la Vuelta Ciclista del Uruguay desde 1939.",
+    "sources": [
+      "https://www.sport890.com.uy/",
+      "https://www.sport890.com.uy/programacion",
+      "https://en.wikipedia.org/wiki/Sport_890",
+      "https://es.wikipedia.org/wiki/Sport_890",
+      "https://es.wikipedia.org/wiki/Radio_Sarandí",
+      "https://impo.com.uy/bases/resoluciones/948-2008/1"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f3046015-246d-4175-ad7f-718a0cc8a393": {
+    "name": "triple j",
+    "text": "Launched in Sydney in 1975 as Double Jay, triple j is the commercial-free national youth network of the public broadcaster ABC. It plays new alternative and indie music, giving a large share of airtime to Australian acts, and its annual Hottest 100 listener poll has run since 1989. In its Like A Version segment, artists perform a cover in the studio.",
+    "sources": [
+      "https://www.abc.net.au/triplej/about-page/8651702",
+      "https://www.abc.net.au/triplej/",
+      "https://en.wikipedia.org/wiki/Triple_J"
+    ],
+    "checked": "2026-12-19"
+  },
+  "964fb9c9-0601-11e8-ae97-52543be04c81": {
+    "name": "smoothfm 95.3",
+    "text": "Owned by Nova Entertainment, smoothfm 95.3 has been on air in Sydney since May 2012, when it replaced Classic Rock, the station that had launched on the same frequency as Vega in 2005. It favours music over talk, with an easy-listening adult contemporary playlist heavy on ballads, and has a sister station of the same name in Melbourne.",
+    "sources": [
+      "https://www.novaentertainment.com.au/smooth-brand",
+      "https://en.wikipedia.org/wiki/Smoothfm",
+      "https://en.wikipedia.org/wiki/Nova_Entertainment"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c318d02e-53f1-43a3-84ed-fa6bf0e8c637": {
+    "name": "Nova 96.9",
+    "text": "Nova 96.9 went to air in Sydney on 1 April 2001 as the first station of the Nova network, set up by DMG Radio, the company now called Nova Entertainment. It first made its name with new music and is now a contemporary hit station that mixes recent releases with throwbacks. Since 2012 the network has also put on small concerts for listeners under the Nova’s Red Room name.",
+    "sources": [
+      "https://www.novaentertainment.com.au/nova-brand",
+      "https://en.wikipedia.org/wiki/Nova_96.9",
+      "https://www.mediaweek.com.au/summer-series-nova-blows-out-20-birthday-candles",
+      "https://en.wikipedia.org/wiki/Nova_(radio_network)",
+      "https://en.wikipedia.org/wiki/Nova_Entertainment"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c26fe099-0b50-444d-b425-68a498e8636f": {
+    "name": "Nova 100",
+    "text": "Nova 100 began broadcasting in Melbourne on 3 December 2001, the city’s first new commercial station in 21 years, and is part of Nova Entertainment’s Nova network. It opened with a mix of alternative, hip-hop, pop and dance built around new releases, and now plays current hits alongside throwbacks.",
+    "sources": [
+      "https://www.novaentertainment.com.au/nova-brand",
+      "https://en.wikipedia.org/wiki/Nova_100",
+      "https://www.mediaweek.com.au/summer-series-nova-blows-out-20-birthday-candles"
+    ],
+    "checked": "2026-12-19"
+  },
+  "44d3d703-f733-46e5-ad1f-75e9325b306f": {
+    "name": "Gold 104.3",
+    "text": "Gold 104.3 is a Melbourne station owned by ARN and part of its Gold network. It grew out of 3KZ, which went to air on AM in 1930, moved to FM in 1990 and was relaunched as Gold 104 in October 1991. Its adult contemporary playlist centres on hits from the 1980s to the 2010s.",
+    "sources": [
+      "https://www.gold1043.com.au/",
+      "https://en.wikipedia.org/wiki/Gold_104.3",
+      "https://mediaweek.com.au/melbournes-gold104-3-celebrates-its-30th-birthday-with-a-month-long-party"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b78ee185-ad1c-4d88-adeb-ce993b10cdda": {
+    "name": "Alpha FM",
+    "text": "Alpha FM went on air in São Paulo in November 1987 and belongs to the Grupo Camargo de Comunicação. Its adult contemporary format draws on Brazilian and international easy listening, pop, soul and soft rock, with news bulletins in the daytime and tips on the city’s cultural life. The brand also has affiliate stations elsewhere in Brazil, including Brasília.",
+    "sources": [
+      "https://www.alphafm.com.br/",
+      "https://www.alphafm.com.br/programacao",
+      "https://pt.wikipedia.org/wiki/Alpha_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f66f08c3-1616-4dd6-a54f-75aa29aa8249": {
+    "name": "Itatiaia",
+    "text": "Founded in Belo Horizonte in 1952 by journalist Januário Carneiro, Itatiaia is a commercial news and sports station, owned since 2021 by a group led by businessman Rubens Menin. It blends journalism, politics, public-service information and talk with daily football coverage of Atlético, Cruzeiro and América, and a large network of affiliates relays it across Minas Gerais.",
+    "sources": [
+      "https://www.itatiaia.com.br/quem-somos",
+      "https://www.itatiaia.com.br/programacao",
+      "https://pt.wikipedia.org/wiki/R%C3%A1dio_Itatiaia"
+    ],
+    "checked": "2026-12-19"
+  },
+  "8cf1083b-a326-11e8-abb8-52543be04c81": {
+    "name": "JB FM",
+    "text": "Founded in Rio de Janeiro in 1973, JB FM takes its name from the newspaper Jornal do Brasil and carries on the legacy of Rádio Jornal do Brasil. Its adult contemporary format draws on classics of Brazilian and international popular music, alongside news programs. Through its Couvert Artístico program, the station also stages live shows with guest artists.",
+    "sources": [
+      "https://jb.fm/",
+      "https://pt.wikipedia.org/wiki/JB_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "26ae7032-1659-4cea-ae09-0a30606a276e": {
+    "name": "Rádio Caiçara",
+    "text": "Founded in 1966 in Esteio, in Greater Porto Alegre, Rádio Caiçara is part of Rede Pampa de Comunicação, whose founder bought it in 1970. A popular, family-oriented station, it mixes public-service content with sertanejo, pagode and older Brazilian hits such as jovem guarda, and has broadcast only on FM since 2019.",
+    "sources": [
+      "https://www.radiocaicara.com.br/quem-somos/",
+      "https://www.radiocaicara.com.br/",
+      "https://pt.wikipedia.org/wiki/R%C3%A1dio_Cai%C3%A7ara",
+      "https://pt.wikipedia.org/wiki/Ot%C3%A1vio_Dumit_Gadret"
+    ],
+    "checked": "2026-12-19"
+  },
+  "48c86e7c-585c-45b4-a847-f01e9050c2f4": {
+    "name": "GFM",
+    "text": "Launched in Salvador in 1988 as Globo FM, GFM took its current name in 2018 to avoid confusion with Rádio Globo. It belongs to Rede Bahia, which also runs a television network of the same name, and plays an adult contemporary mix with a younger edge, from Brazilian popular music (MPB) to national and international pop hits.",
+    "sources": [
+      "https://www.ibahia.com/mundogfm/quem-somos",
+      "https://pt.wikipedia.org/wiki/GFM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "d1229ae6-3fa4-4d02-8d83-7b6ab8b6b08e": {
+    "name": "ICI Première",
+    "text": "ICI Première is the French-language public radio network of CBC/Radio-Canada, heard across Canada through regional stations. It grew out of CBF, the Montreal station Radio-Canada opened in December 1937, and was called the Première Chaîne until its 2013 rebranding. Free of advertising, it centres on news, current affairs and talk, with regional morning and afternoon shows.",
+    "sources": [
+      "https://ici.radio-canada.ca/ohdio/premiere",
+      "https://en.wikipedia.org/wiki/Ici_Radio-Canada_Premi%C3%A8re",
+      "https://ici.radio-canada.ca/nouvelle/2297456/90-ans-radio-canada-histoire"
+    ],
+    "checked": "2026-12-19"
+  },
+  "147a830e-fbc3-4260-9504-6dcc62530923": {
+    "name": "CBC Radio One",
+    "text": "CBC Radio One is the English-language news and information network of the public broadcaster CBC, on the air since the corporation was created in 1936 and known by its current name since 1997. Commercial-free since 1974, it combines local programs with national current affairs, documentaries and talk. Its evening show As It Happens has phoned newsmakers around the world since 1968.",
+    "sources": [
+      "https://mediacentre.cbc.ca/announcement/4012/cbc-radio-s-as-it-happens-marks-50-years-on-the-air-with-special-anniversary-broadcast-on-friday-november-16/",
+      "https://en.wikipedia.org/wiki/CBC_Radio_One"
+    ],
+    "checked": "2026-12-19"
+  },
+  "e3be73d2-e30a-413e-addc-e039597dfc20": {
+    "name": "UP! 99.3",
+    "text": "UP! 99.3 is a commercial adult hits station in Edmonton, owned by the Jim Pattison Group. It went on air in December 2005 as Magic 99, playing smooth jazz, and became UP! 99.3, with the call letters CIUP-FM, in October 2010. Its playlist draws mostly on familiar hits from the 1970s, 1980s and 1990s.",
+    "sources": [
+      "https://apps.apple.com/ca/app/id416202544",
+      "https://en.wikipedia.org/wiki/CIUP-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "98bb1771-7f29-46ab-a0b9-54a664b10ae0": {
+    "name": "98.1 CHFI",
+    "text": "98.1 CHFI is a commercial station in Toronto, owned by Rogers Sports & Media. It signed on in February 1957 and has been in Rogers hands since 1960. Once a beautiful music station, it moved to soft pop in the 1980s and today plays mainstream adult contemporary.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CHFI-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9620c1ed-0601-11e8-ae97-52543be04c81": {
+    "name": "CHOI 98.1 Radio X",
+    "text": "CHOI 98.1 Radio X is a French-language talk station in Quebec City, owned by RNC Media since 2006. The station dates back to 1949, took the CHOI call letters in 1976 and the Radio X name in 1998, and stayed on air through court appeals after the CRTC refused to renew its licence in 2004. Its programming combines local news, interviews and opinion shows.",
+    "sources": [
+      "https://radiox.com/notre-mandat-informer-questionner-et-donner-une-voix-aux-citoyens/",
+      "https://radiox.com/nous-joindre/",
+      "https://www.rncmedia.ca/",
+      "https://fr.wikipedia.org/wiki/CHOI-FM",
+      "https://en.wikipedia.org/wiki/CHOI-FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "a3bc7946-e569-420b-8793-9048804ae6b3": {
+    "name": "DR P1",
+    "text": "DR P1 is the speech channel of DR, Denmark’s public broadcaster, and traces its origins to the start of state radio in 1925. It concentrates on news, documentaries and political debate, along with programmes on culture, science and society. Since 1931 it has used its own interval signal, built on the melody of “Drømte mig en drøm i nat”.",
+    "sources": [
+      "https://www.dr.dk/lyd/p1",
+      "https://www.dr.dk/om-dr/about-dr/dr-brief",
+      "https://en.wikipedia.org/wiki/DR_P1",
+      "https://da.wikipedia.org/wiki/DR_P1"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9610bcba-0601-11e8-ae97-52543be04c81": {
+    "name": "DR P5",
+    "text": "DR P5 is a digital channel of DR, Denmark’s public broadcaster, launched in November 2009 to replace P4 Danmark. Aimed at listeners over 60, it plays hits from past decades, especially the 1960s to the 1980s, and Danish-language pop. It is home to Dansktoppen, the weekly chart of Danish songs, voted by listeners, that DR has broadcast since 1968.",
+    "sources": [
+      "https://www.dr.dk/lyd/p5",
+      "https://da.wikipedia.org/wiki/DR_P5",
+      "https://en.wikipedia.org/wiki/DR_P5",
+      "https://da.wikipedia.org/wiki/Dansktoppen"
+    ],
+    "checked": "2026-12-19"
+  },
+  "960f5bcd-0601-11e8-ae97-52543be04c81": {
+    "name": "DR P3",
+    "text": "DR P3 is the hit music channel of DR, Denmark’s public broadcaster. It began on 1 January 1963 as Musikradio, DR’s answer to the offshore pirate station Radio Mercur, and today pairs current pop, hip-hop and R&B with news bulletins and entertainment. Its P3 Guld music awards and KarriereKanonen, an annual contest that gives unknown musicians airplay, are regular fixtures.",
+    "sources": [
+      "https://www.dr.dk/lyd/p3",
+      "https://en.wikipedia.org/wiki/DR_P3",
+      "https://da.wikipedia.org/wiki/DR_P3"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4d5e8076-26f3-4a85-ac1a-f07971598722": {
+    "name": "Radio Soft",
+    "text": "Radio Soft is a commercial music station owned by Bauer Media, one of several the group runs in Denmark. It started in November 2006 as Radio 100 Jul, a Christmas music service, and took the Radio Soft name in May 2008. Its playlist leans on pop ballads and nostalgic hits, and every year it switches to Christmas music for the holiday season.",
+    "sources": [
+      "https://rayo.dk/radio-soft",
+      "https://rayo.dk/radio-soft/underholdning/musik/radio-soft-er-hele-danmarks-juleradio-og-julen-starter-i-dag",
+      "https://www.bauermedia.dk/",
+      "https://bauermedia.dk/radiostationer/",
+      "https://da.wikipedia.org/wiki/Radio_Soft"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5c1feefd-2299-4baf-b466-029326820f1a": {
+    "name": "Nova",
+    "text": "Nova is a commercial pop station owned by Bauer Media, broadcasting across most of Denmark on the FM5 licence. It went on air in September 2008 and passed to Bauer in 2015 with the sale of SBS Radio. Its weekday morning show, GO’NOVA, mixes satire, music, news and listener contests.",
+    "sources": [
+      "https://rayo.dk/nova/",
+      "https://www.bauermedia.com/news/press-release-denmarks-radio-nova-wins-fm5-license-for-next-8-years",
+      "https://da.wikipedia.org/wiki/Nova_(radiostation)",
+      "https://www.kb.dk/en/find-materials/collections/radio-and-tv-collection/radio-stations"
+    ],
+    "checked": "2026-12-19"
+  },
+  "0fbf6ebe-052e-4799-a244-525b7cfffcac": {
+    "name": "Yle Radio Suomi",
+    "text": "Yle Radio Suomi is a national channel of Yle, Finland’s public broadcaster, set up in June 1990 when Yle reorganised its radio networks. It pairs news, sport, phone-ins and entertainment with Finnish and international schlager, nostalgic pop and melodic rock, while newsrooms in 18 regions supply local news and afternoon regional segments.",
+    "sources": [
+      "https://yle.fi/a/74-20176726",
+      "https://yle.fi/a/20-10005799",
+      "https://fi.wikipedia.org/wiki/Yle_Radio_Suomi",
+      "https://en.wikipedia.org/wiki/Yle_Radio_Suomi"
+    ],
+    "checked": "2026-12-19"
+  },
+  "3f123871-dbca-4e37-b97c-6caf70315a1d": {
+    "name": "Radio Nova",
+    "text": "Radio Nova is a national commercial station owned by Bauer Media, which bought it in 2015. On air since May 1997, it targets adult listeners with mainstream pop and rock, mixing classic tracks with newer releases, and carries hourly news bulletins. Traffic information is a distinctive part of its output, including the programme Radio Nova Liikenteessä.",
+    "sources": [
+      "https://rayo.fi/radio-nova",
+      "https://fi.wikipedia.org/wiki/Radio_Nova",
+      "https://en.wikipedia.org/wiki/Radio_Nova_(Finland)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f6d91cef-82e6-4bd7-92ea-1c98e99cf3d0": {
+    "name": "Yle Radio 1",
+    "text": "Yle Radio 1 is the culture channel of Yle, Finland’s public broadcaster, formed in the 1990 radio reform but descended from Yle’s original radio service of 1926. It focuses on talk, current affairs, radio drama and religious programmes, with classical music, jazz and folk. Its noon broadcast of the Turku Cathedral bells is a tradition dating back to 1944.",
+    "sources": [
+      "https://yle.fi/a/20-10005799",
+      "https://yle.fi/a/3-7307062",
+      "https://fi.wikipedia.org/wiki/Yle_Radio_1"
+    ],
+    "checked": "2026-12-19"
+  },
+  "0b9f0bf8-9bd0-4a89-988b-9dd2168ceef8": {
+    "name": "Radio SuomiPop",
+    "text": "Radio SuomiPop is a nationwide commercial station owned by Sanoma Media Finland. Launched in March 2001 as the successor to Star FM, it plays only Finnish pop music and targets listeners aged about 25 to 44. Its weekday morning show, Aamulypsy, has been on air since 2006.",
+    "sources": [
+      "https://fi.wikipedia.org/wiki/Radio_Suomipop",
+      "https://en.wikipedia.org/wiki/Radio_Suomipop",
+      "https://fi.wikipedia.org/wiki/Aamulypsy"
+    ],
+    "checked": "2026-12-19"
+  },
+  "d8c5cf11-6e93-4537-9ae3-ee2246808002": {
+    "name": "Radio Rock",
+    "text": "Radio Rock is a national commercial station owned by Nelonen Media, part of the Sanoma group, with a playlist centred on rock music. It went on air on 1 January 2007, taking over the frequency of the former Radio City. Its weekday morning show, Korporaatio, has been on the schedule since that first year.",
+    "sources": [
+      "https://www.sttinfo.fi/tiedote/72205702/radio-rockin-ohjelmistoon-isoja-uudistuksia-jussi-heikela-tekee-paluun-radioon",
+      "https://fi.wikipedia.org/wiki/Radio_Rock",
+      "https://fi.wikipedia.org/wiki/Jussi_Heikelä"
+    ],
+    "checked": "2026-12-19"
+  },
+  "3606ef8c-cd58-4440-8c47-dbf1e0cacdac": {
+    "name": "BBC Radio 2",
+    "text": "BBC Radio 2 is the BBC’s national music network, launched on 30 September 1967 to succeed the Light Programme and funded by the licence fee. Its daytime playlist runs from 1960s songs to current hits for an adult audience, and evening shows cover country, folk, jazz, blues and rock. Pick of the Pops, an archive chart countdown first heard in 1955, began its current Radio 2 run in 1997.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BBC_Radio_2",
+      "https://en.wikipedia.org/wiki/Pick_of_the_Pops"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9608ade8-0601-11e8-ae97-52543be04c81": {
+    "name": "Heart",
+    "text": "Heart is a pop network owned by Global, mixing current songs with hits from the 1990s and 2000s for listeners mainly aged 25 to 44. It started in the West Midlands in 1994 and opened its London station in 1995 before growing into a national network. In 2019 its local breakfast programmes were replaced by a national breakfast show from London.",
+    "sources": [
+      "https://www.heart.co.uk/about-us/",
+      "https://www.heart.co.uk/london/",
+      "https://en.wikipedia.org/wiki/Heart_(radio_network)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "98137c2d-ce68-4e33-8cb7-ddf3692ecc9d": {
+    "name": "BBC Radio 4",
+    "text": "BBC Radio 4 is the BBC’s national speech network, launched on 30 September 1967 to replace the Home Service. Its schedule combines news and current affairs with drama, comedy, science, history and documentaries. Among its long-running programmes are The Archers, Desert Island Discs and the morning news show Today, first broadcast on the Home Service in 1957.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BBC_Radio_4",
+      "https://en.wikipedia.org/wiki/Today_(BBC_Radio_4)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "fdbdc2b0-c184-437b-8643-9a5bfa45c253": {
+    "name": "BBC Radio 1",
+    "text": "BBC Radio 1 is the BBC’s national pop station, launched at 7am on 30 September 1967 as a response to the offshore pirate stations. Funded by the licence fee and aimed at listeners aged 15 to 29, it plays current hits and new music across pop, hip-hop, R&B, dance, rock and indie. Its Essential Mix, a two-hour set from a different DJ or producer each week, has run since 1993.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BBC_Radio_1",
+      "https://en.wikipedia.org/wiki/Essential_Mix"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4ad5bdc7-01e5-47c9-a1f9-751671b4707e": {
+    "name": "Capital FM",
+    "text": "Capital FM is Global’s contemporary hit radio network, aimed mainly at listeners aged 15 to 34. It grew out of Capital Radio, which went on air in London on 16 October 1973 as one of Britain’s first commercial radio stations, and became a UK-wide network in 2011. Since 2008 it has staged the Jingle Bell Ball, a concert held each December at The O2 in London.",
+    "sources": [
+      "https://www.capitalfm.com/",
+      "https://www.capitalfm.com/company-details/",
+      "https://en.wikipedia.org/wiki/Capital_(radio_network)",
+      "https://en.wikipedia.org/wiki/Capital_London",
+      "https://en.wikipedia.org/wiki/Jingle_Bell_Ball"
+    ],
+    "checked": "2026-12-19"
+  },
+  "961d3ec2-0601-11e8-ae97-52543be04c81": {
+    "name": "Bylgjan",
+    "text": "Bylgjan went on air on 28 August 1986 as Iceland’s first legal privately owned radio station and now belongs to the media company Sýn. Heard nationwide, it mixes popular music with talk and news; its programmes include the early-morning show Bítið, the afternoon current-affairs show Reykjavík síðdegis and Sprengisandur, a Sunday debate on national politics.",
+    "sources": [
+      "https://bylgjan.visir.is/",
+      "https://bylgjan.visir.is/thaettir",
+      "https://bylgjan.visir.is/thaettir/142",
+      "https://is.wikipedia.org/wiki/Bylgjan",
+      "https://en.wikipedia.org/wiki/Bylgjan"
+    ],
+    "checked": "2026-12-19"
+  },
+  "0ec0f183-4681-478f-b507-cb4ca6333541": {
+    "name": "Rás 2",
+    "text": "Rás 2 is the pop and rock channel of RÚV, Iceland’s public broadcaster. It began on 1 December 1983 with younger listeners in mind and is heard nationwide, combining music with news and current affairs. Its music magazine Rokkland, which covers today’s music and tells the stories of bands and musicians, has been on air for more than three decades.",
+    "sources": [
+      "https://www.ruv.is/utvarp/spila/rokkland/23842/b77bii",
+      "https://en.wikipedia.org/wiki/Rás_2",
+      "https://is.wikipedia.org/wiki/Rás_2"
+    ],
+    "checked": "2026-12-19"
+  },
+  "8d472d16-8ce9-49ed-9b60-df7cd7041566": {
+    "name": "K100",
+    "text": "K100 is a private music station owned by Árvakur, publisher of the newspaper Morgunblaðið and the news site mbl.is. It began on 1 September 2009 as Kaninn, took the name K100 in 2012 and joined Árvakur at the end of 2016. It plays light pop from the 1990s to the present on FM transmitters in the capital area and many other parts of Iceland.",
+    "sources": [
+      "https://is.wikipedia.org/wiki/K100",
+      "https://is.wikipedia.org/wiki/Árvakur"
+    ],
+    "checked": "2026-12-19"
+  },
+  "675bd925-8b13-43fe-a1b9-43bb0f90fbbd": {
+    "name": "RTL 102.5",
+    "text": "RTL 102.5 began broadcasting in 1975 as Radio Trasmissioni Lombarde from Arcene, near Bergamo. Lorenzo Suraci bought it in 1987, and under its current name, adopted in 1988, it grew into a private national station. It mixes Italian and international hits with news and entertainment, and since 2007 its programmes have also been shown on television, a format it calls radiovisione.",
+    "sources": [
+      "https://www.rtl.it/",
+      "https://www.rtl.it/chi-siamo/",
+      "https://it.wikipedia.org/wiki/RTL_102.5"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f4a651c0-6ba6-4845-838f-095aff86a67e": {
+    "name": "Radio Italia",
+    "text": "Radio Italia went on air in Milan on 26 February 1982, based on an idea by Mario Volanti, and has broadcast only Italian music ever since. A private station owned by Radio Italia S.p.A., it has covered the whole country since 1987 and also runs a television channel, Radio Italia TV. Since 2012 it has organised Radio Italia Live – Il Concerto, an open-air concert held most years in Milan’s Piazza del Duomo.",
+    "sources": [
+      "https://www.radioitalia.it/info/chi-siamo",
+      "https://www.radioitalia.it/",
+      "https://it.wikipedia.org/wiki/Radio_Italia"
+    ],
+    "checked": "2026-12-19"
+  },
+  "babc9612-cab4-4bfd-a455-14a612f7c8d6": {
+    "name": "RDS",
+    "text": "RDS, short for Radio Dimensione Suono, was founded in Rome in 1978 and has been run by its publisher, Eduardo Montefusco, since the early 1980s. It began expanding nationwide in 1986 and since 2001 has followed a contemporary hit radio format, built around chart hits and its presenters. Its morning show is Tutti pazzi per RDS, and its programmes can also be watched on RDS Social TV.",
+    "sources": [
+      "https://www.rds.it/rds-story",
+      "https://www.rds.it/",
+      "https://it.wikipedia.org/wiki/RDS_(emittente_radiotelevisiva)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "46904395-5af6-444d-bbf9-786000f39bac": {
+    "name": "Radio Deejay",
+    "text": "Founded in Milan in 1982 by Claudio Cecchetto, Radio Deejay is a private national station of the GEDI media group, which Greece’s Antenna Group bought in 2026. Its music follows the mainstream hits of the day with a lean towards dance, alongside talk and entertainment shows. Deejay Chiama Italia, its late-morning show, has been on air since the early 1990s.",
+    "sources": [
+      "https://it.wikipedia.org/wiki/Radio_Deejay",
+      "https://it.wikipedia.org/wiki/Deejay_chiama_Italia",
+      "https://www.calcioefinanza.it/2026/03/24/exor-cessione-gedi-antenna-cifre-operazione/",
+      "https://www.teleborsa.it/News/2026/03/23/antenna-group-acquisisce-gedi-da-exor-la-repubblica-radio-deejay-e-gli-altri-brand-passano-al-gruppo-greco-247.html"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9619ea14-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio 105",
+    "text": "Radio 105 is a private national station that began in Milan in 1976 as Radio Studio 105, founded by the brothers Alberto and Edoardo Hazan. It has belonged to Mediaset’s RadioMediaset group since 2016 and plays current pop and urban hits. Its comedy show Lo Zoo di 105, built on sketches and prank calls, has been on air since 1999.",
+    "sources": [
+      "https://www.105.net/",
+      "https://www.105.net/programmi/",
+      "https://it.wikipedia.org/wiki/Radio_105_Network",
+      "https://en.wikipedia.org/wiki/Radio_105_Network",
+      "https://it.wikipedia.org/wiki/Lo_Zoo_di_105"
+    ],
+    "checked": "2026-12-19"
+  },
+  "3043d560-4358-4583-9e29-9fce6777a09c": {
+    "name": "CBS Music FM",
+    "text": "Launched in December 1995, CBS Music FM is the music channel of the Christian Broadcasting System, a South Korean broadcaster founded in 1954 and governed jointly by several church denominations. Based in Seoul, with local editions in Busan, Daegu and Gwangju, it plays Korean and Western pop and film music, while news and religious programmes go out on CBS Standard FM.",
+    "sources": [
+      "https://www.cbs.co.kr/radio/",
+      "https://www.cbs.co.kr/event/view/aboutCBS",
+      "https://www.cbs.co.kr/event/view/aboutCBS_broad",
+      "https://ko.wikipedia.org/wiki/CBS_음악FM",
+      "https://en.wikipedia.org/wiki/Christian_Broadcasting_System"
+    ],
+    "checked": "2026-12-19"
+  },
+  "1dfcc339-6292-4bf1-8b21-5c4a099ecd7e": {
+    "name": "Wazobia FM",
+    "text": "Wazobia FM went on air in Lagos in November 2007 as Nigeria’s first radio station broadcasting in Pidgin. Part of AIM Group, like Cool FM and Nigeria Info, it has since spread to Port Harcourt, Abuja, Kano and Onitsha. Its programmes, mostly in Pidgin with some Yoruba, Hausa and Igbo, mix news, football coverage, talk and entertainment.",
+    "sources": [
+      "https://www.wazobiafm.com/",
+      "https://en.wikipedia.org/wiki/Wazobia_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "92e7f1c4-a911-4f13-85f3-ec69c2ee9af5": {
+    "name": "Cool FM",
+    "text": "Cool FM went on air in Lagos on 1 October 1998, launched by AIM Group, which also owns Wazobia FM and Nigeria Info. A private music station aimed at young listeners, it plays current Nigerian and international hits, and it has since opened stations in Abuja (2001), Port Harcourt (2008) and Kano (2011).",
+    "sources": [
+      "https://www.coolfm.ng/",
+      "https://www.coolfm.ng/about-us/",
+      "https://www.thisdaylive.com/index.php/2018/10/27/cool-fm-celebrates-20th-anniversary",
+      "https://en.wikipedia.org/wiki/Cool_FM_Nigeria",
+      "https://en.wikipedia.org/wiki/Wazobia_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "36d4a771-6a91-454d-a6e4-d55667aa6dd4": {
+    "name": "Nigeria Info",
+    "text": "Nigeria Info went on air in Lagos on 1 October 2011 as a talk station, a sister to Cool FM and Wazobia FM within AIM Group. Its programmes deal with news, politics, business and sport, with some music between shows, and the network has since added stations in Abuja, in 2012, and Port Harcourt.",
+    "sources": [
+      "https://www.nigeriainfo.fm/",
+      "https://talkmediaafrica.com/2011/10/04/new-on-radio-nigeria-info-99-3fm-hits-the-lagos-airwaves",
+      "https://en.wikipedia.org/wiki/Nigeria_Info",
+      "https://en.wikipedia.org/wiki/Wazobia_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "fbb6eeb9-e895-4c69-ba15-9442b21dfb4d": {
+    "name": "Rhythm FM",
+    "text": "Rhythm FM, on air as Rhythm 93.7 FM, is the radio network of the Silverbird Group, a Nigerian media and entertainment company founded in 1980. It opened in Lagos in 1997 as a station built around music rather than talk, then added Port Harcourt in 2002 and Jos in 2008. Its urban format blends R&B and hip hop with Nigerian and African hits and entertainment news.",
+    "sources": [
+      "https://rhythm937.com/",
+      "https://en.wikipedia.org/wiki/Silverbird_Group",
+      "https://en.wikipedia.org/wiki/Rhythm_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "96126e82-0601-11e8-ae97-52543be04c81": {
+    "name": "NPO Radio 2",
+    "text": "NPO Radio 2 is a national station of the Dutch public broadcaster NPO, called Radio 2 since 1985 and NPO Radio 2 since 2014. Aimed at listeners aged roughly 35 to 55, it mostly plays songs from 1980 to 2020 plus new releases, in programmes made by several public broadcasters. Every year since 1999 it has aired the Top 2000, a listener-voted countdown, between Christmas and New Year.",
+    "sources": [
+      "https://www.nporadio2.nl/",
+      "https://nl.wikipedia.org/wiki/NPO_Radio_2",
+      "https://nl.wikipedia.org/wiki/NPO_Radio_2_Top_2000"
+    ],
+    "checked": "2026-12-19"
+  },
+  "003d3c6f-e183-11e9-a8ba-52543be04c81": {
+    "name": "Qmusic",
+    "text": "Qmusic replaced Noordzee FM on 31 August 2005 and is a national commercial station owned by the Flemish media group DPG Media. Its format rests on recent hits, short upbeat links, a prominent morning show and listener games such as Het Geluid, held each autumn since 2007. Het Foute Uur, an hour of guilty-pleasure hits after the morning show, gave rise to the yearly Foute Party in 2006.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Qmusic_(Nederland)",
+      "https://dpgmedia.h5mag.com/2025-en/the_success_of_qmusic"
+    ],
+    "checked": "2026-12-19"
+  },
+  "96126f56-0601-11e8-ae97-52543be04c81": {
+    "name": "NPO Radio 1",
+    "text": "NPO Radio 1 is the news and sport station of the Dutch public broadcaster NPO. It began in 1947 as Hilversum 2 and became Radio 1 in 1985. Its programmes, made by the NOS and other public broadcasters, focus on news, current affairs and background, with live sport at weekends, and the NOS late-evening show Met het Oog op Morgen has run since 1976.",
+    "sources": [
+      "https://www.nporadio1.nl/",
+      "https://nl.wikipedia.org/wiki/NPO_Radio_1",
+      "https://nl.wikipedia.org/wiki/Met_het_Oog_op_Morgen",
+      "https://nl.wikipedia.org/wiki/Langs_de_Lijn"
+    ],
+    "checked": "2026-12-19"
+  },
+  "46e55863-cef7-4f50-954e-3fa7feede49f": {
+    "name": "NPO Radio 5",
+    "text": "NPO Radio 5 is a station of the Dutch public broadcaster NPO. It began in 1983 as Hilversum 5, a medium-wave service for minority audiences, took the Radio 5 name in 1985 and now targets listeners over 55. Its programmes, from several public broadcasters, mix music from the 1960s, 1970s and 1980s with evergreens and new songs by long-established artists.",
+    "sources": [
+      "https://www.nporadio5.nl/",
+      "https://nl.wikipedia.org/wiki/NPO_Radio_5"
+    ],
+    "checked": "2026-12-19"
+  },
+  "fd059cc5-b538-41c1-ae76-b8778a84c3db": {
+    "name": "Radio 538",
+    "text": "Radio 538 was founded in 1992 by former Veronica DJs and takes its name from the 538-metre wavelength once used by the offshore pirate station Radio Veronica. Now part of Talpa Network, the commercial station plays current pop, dance, hip hop and R&B alongside hits from the 1990s to the 2010s. Its King’s Day party, 538 Koningsdag, has been held in Breda since 2014.",
+    "sources": [
+      "https://www.538.nl/over-538",
+      "https://www.538.nl/",
+      "https://nl.wikipedia.org/wiki/Radio_538"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ebc6ab9f-57be-4ee8-9209-327ee71c7a86": {
+    "name": "NRK P1",
+    "text": "NRK P1 descends from the first radio service of NRK, Norway’s public broadcaster, founded in 1933, and was its only national channel until NRK P2 arrived in 1984. It is a general channel for a broad adult audience, mixing popular music, entertainment, current affairs and sport with regional programmes from NRK’s district offices. Its live late-morning show “Nitimen” has been on air since 1965.",
+    "sources": [
+      "https://nrk.no/informasjon/et-bredt-og-variert-medietilbud-1.6511989",
+      "https://no.wikipedia.org/wiki/NRK_P1",
+      "https://en.wikipedia.org/wiki/NRK_P1",
+      "https://no.wikipedia.org/wiki/Nitimen"
+    ],
+    "checked": "2026-12-19"
+  },
+  "8ea65019-e270-4737-868c-b4fc754cb4f1": {
+    "name": "P4",
+    "text": "P4 went on air in September 1993 as Norway’s first commercial national radio station. Its licence required a head office outside Oslo, so it settled in Lillehammer, where it is still based. Owned by Viaplay Group and funded by advertising, it mainly plays adult contemporary music, with entertainment and news bulletins.",
+    "sources": [
+      "https://www.lydenavradio.no/p4/",
+      "https://www.lydenavradio.no/om",
+      "https://radionytt.no/eng2304.php",
+      "https://snl.no/P4",
+      "https://no.wikipedia.org/wiki/P4_Radio_Hele_Norge",
+      "https://en.wikipedia.org/wiki/P4_Radio_Hele_Norge"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f92ff5a4-e4f0-4918-a394-a95494ec162e": {
+    "name": "NRK P2",
+    "text": "NRK P2 is the culture and current affairs channel of NRK, Norway’s public broadcaster. It became the country’s second national radio channel in 1984 and took on its present profile in a 1993 reform, with news, debate, analysis, popular science, music and coverage of the arts. It carries “Dagsnytt 18”, the evening news and debate programme that NRK Radio has aired since 1990.",
+    "sources": [
+      "https://nrk.no/informasjon/et-bredt-og-variert-medietilbud-1.6511989",
+      "https://no.wikipedia.org/wiki/NRK_P2",
+      "https://en.wikipedia.org/wiki/NRK_P2",
+      "https://no.wikipedia.org/wiki/Dagsnytt_Atten"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4de3355b-489b-498b-bcfe-9b4f52023eb9": {
+    "name": "NRK P1+",
+    "text": "Launched on 2 October 2013 to replace NRK Gull, NRK P1+ is a national digital channel from NRK, Norway’s public broadcaster, conceived as an offshoot of NRK P1. It is aimed at the oldest group of listeners and pairs familiar NRK voices with well-known songs from earlier decades.",
+    "sources": [
+      "https://nrk.no/informasjon/et-bredt-og-variert-medietilbud-1.6511989",
+      "https://no.wikipedia.org/wiki/NRK_P1%2B",
+      "https://en.wikipedia.org/wiki/NRK_P1%2B",
+      "https://www.dagbladet.no/kultur/nostalgi-nok-for-hel-kanal/60219786"
+    ],
+    "checked": "2026-12-19"
+  },
+  "25ffaefe-2781-4598-a4fd-120ba7b38eec": {
+    "name": "Radio Norge",
+    "text": "Radio Norge began broadcasting on 1 January 2004 as Kanal 24 and took its present name in April 2008. A commercial national station owned by Bauer Media Group, it plays a broad mix of popular music from the 1970s onwards. Its weekday breakfast show “Morgenklubben” has been on air since 2009, and its yearly “Topp 1000” countdown, chosen by listeners, dates from 2008.",
+    "sources": [
+      "https://www.radionorge.no/",
+      "https://www.radionorge.no/personvern",
+      "https://no.wikipedia.org/wiki/Radio_Norge"
+    ],
+    "checked": "2026-12-19"
+  },
+  "97b1aec1-dad3-4551-8cc5-07965bbcb93f": {
+    "name": "RMF FM",
+    "text": "RMF FM began broadcasting in Kraków on 15 January 1990 as Poland’s first private radio station and received a national licence in 1994. Part of Grupa RMF, controlled by Germany’s Bauer Media Group since 2006, it plays adult contemporary pop for listeners aged roughly 25 to 39, with its own Fakty news bulletins. Its morning show has run since 1993, under the name “Wstawaj, szkoda dnia” since 1999.",
+    "sources": [
+      "https://www.gruparmf.pl/rmf-fm,article,8.html",
+      "https://www.gruparmf.pl/",
+      "https://www.rmf.fm/",
+      "https://pl.wikipedia.org/wiki/RMF_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "621f9bd0-b91e-414d-b72b-7b8f2374183f": {
+    "name": "Radio ZET",
+    "text": "Radio ZET went on air in Warsaw on 28 September 1990 as Radio Gazeta, took its present name during that year’s election campaign and won a national licence in 1994. It is a commercial adult contemporary station with its own news service, and it belongs to the Eurozet group, wholly owned by the Polish media company Agora since 2024.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Radio_Zet",
+      "https://en.wikipedia.org/wiki/Radio_ZET",
+      "https://gtlaw.com/en/news/2024/06/press-releases/greenberg-traurig-advised-agora-on-the-final-phase-of-the-acquisition-of-eurozet"
+    ],
+    "checked": "2026-12-19"
+  },
+  "3d5ae3c4-6d05-415b-a0eb-d21ca56be0ea": {
+    "name": "Radio ESKA",
+    "text": "Radio ESKA took shape in 1993, when the ZPR group took over local stations in Warsaw, Wrocław and Poznań. Now part of Grupa ZPR Media, it has grown into a commercial network of local stations across Poland, with a contemporary hit radio format of pop, dance and hip-hop alongside local, national and world news. Listeners vote for its weekly chart, “Gorąca 20”, and the year-end “Gorąca 100”.",
+    "sources": [
+      "https://www.grupazpr.pl/marka/1008",
+      "https://www.eska.pl/",
+      "https://pl.wikipedia.org/wiki/Radio_Eska"
+    ],
+    "checked": "2026-12-19"
+  },
+  "05094fb8-9fd1-491c-9f02-ca4d52a2f488": {
+    "name": "Jedynka",
+    "text": "Jedynka, officially Polskie Radio Program 1, is the first channel of Poland’s public broadcaster Polskie Radio, and its regular broadcasts date back to 1926. This national station is built around hourly news and current affairs, with music, culture and sport in between. Its morning programme “Sygnały dnia” dates from 1973, and the radio serial “Matysiakowie” has been on air since 1956.",
+    "sources": [
+      "https://jedynka.polskieradio.pl/",
+      "https://www.polskieradio.pl/jedynka/audycje",
+      "https://pl.wikipedia.org/wiki/Polskie_Radio_Program_I"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c101cf0d-9385-452f-96f8-ad46425f89d3": {
+    "name": "VOX FM",
+    "text": "VOX FM started on 31 October 2005 as a network of diocesan stations playing classic hits, and later became a single Warsaw station. In December 2013 it took over Eska Rock’s frequencies, went supra-regional and switched to dance music. Part of Grupa ZPR Media, it plays dance hits from the 1980s to today, from euro disco and italo disco to eurodance and disco polo.",
+    "sources": [
+      "https://www.voxfm.pl/",
+      "https://www.grupazpr.pl/marka/1011",
+      "https://pl.wikipedia.org/wiki/Vox_FM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "2b501db4-e4b6-4106-9670-9875536f70f1": {
+    "name": "Rádio Comercial",
+    "text": "Rádio Comercial was founded on 12 March 1979 within the public broadcaster RDP, taking over the frequencies of Rádio Clube Português. Privatised in 1993 and part of Media Capital from 1997, it has belonged to Bauer Media Audio Portugal since 2022. It plays current pop, dance and rock across mainland Portugal, and its weekday morning show, “Manhãs da Comercial”, mixes music with comedy segments.",
+    "sources": [
+      "https://radiocomercial.pt/",
+      "https://radiocomercial.pt/somos-nos",
+      "https://pt.wikipedia.org/wiki/R%C3%A1dio_Comercial"
+    ],
+    "checked": "2026-12-19"
+  },
+  "856155ee-f434-4a45-9225-391c0e618b8b": {
+    "name": "RFM",
+    "text": "RFM was created in January 1987, when the Catholic broadcaster Renascença began running two separate round-the-clock services, and it is now part of Grupo Renascença Multimédia. Broadcasting nationwide on FM, it plays pop, dance and rock hits, with news, for listeners aged about 25 to 45. Its programme of calm music, “Oceano Pacífico”, goes back to 1984.",
+    "sources": [
+      "https://rfm.pt/",
+      "https://rfm.pt/a-rfm",
+      "https://rfm.pt/atualidade/21505/oceano-pacifico-41-anos-de-grandes-musicas-calmas",
+      "https://gruporenascencamultimedia.com/historias-e-factos-do-grupo-renascenca-multimedia/",
+      "https://pt.wikipedia.org/wiki/RFM"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9618e7a0-0601-11e8-ae97-52543be04c81": {
+    "name": "Renascença",
+    "text": "Founded in 1937 and owned by the Portuguese Catholic Church through Grupo Renascença Multimédia, Renascença is a private national station. It mixes music, news and entertainment for adult listeners with a daily Rosary and the football programme “Bola Branca”, which has run since 1980. On 25 April 1974 its broadcast of “Grândola, Vila Morena” gave the troops of the Carnation Revolution the signal to advance.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/R%C3%A1dio_Renascen%C3%A7a",
+      "https://en.wikipedia.org/wiki/R%C3%A1dio_Renascen%C3%A7a",
+      "https://observador.pt/2016/05/13/8-marcos-da-historia-da-renascenca/",
+      "https://www.dn.pt/media/recitacao-do-terco-diaria-e-relatos-dos-5-primeiros-da-liga-16463271.html"
+    ],
+    "checked": "2026-12-19"
+  },
+  "c6ed0be5-21dd-4b03-aa18-0dbc9a0c3f87": {
+    "name": "M80",
+    "text": "Launched in 2007, M80 is a private music station owned by Bauer Media Audio Portugal, the group that also runs Rádio Comercial and Cidade FM. Heard on FM in Lisbon, Porto and other Portuguese cities, it plays pop and rock hits from the 1980s to the 2010s for listeners over 35. It also organises its own party nights, the Festas M80.",
+    "sources": [
+      "https://m80.pt/",
+      "https://m80.pt/programas",
+      "https://en.wikipedia.org/wiki/M80_Radio",
+      "https://marketeer.sapo.pt/?p=352128"
+    ],
+    "checked": "2026-12-19"
+  },
+  "d1c00267-9915-4854-8f28-3e486f1c0591": {
+    "name": "Cidade FM",
+    "text": "Cidade FM began in Amadora in 1986 as Rádio Cidade, a pirate station run by Brazilian immigrants on the model of a Rio de Janeiro station of the same name. Media Capital bought it in 1999, and it now belongs to Bauer Media Audio Portugal. Aimed at listeners aged 15 to 24, it plays Portuguese and international hits across pop, hip-hop, R&B and reggaeton.",
+    "sources": [
+      "https://cidade.fm/",
+      "https://bauermedia.pt/",
+      "https://en.wikipedia.org/wiki/Cidade_FM",
+      "https://pt.wikipedia.org/wiki/Cidade_FM_(Portugal)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "1e6e8797-ca3e-41d2-881b-56fa455f3ee1": {
+    "name": "SR P1",
+    "text": "SR P1 is the oldest channel of Sweden’s public broadcaster Sveriges Radio, tracing its roots to Radiotjänst, the national service launched in 1925. Heard nationwide, it is devoted to the spoken word: news, current affairs, culture, science, religion and radio drama, with little music. Its summer series “Sommar”, running since 1959, gives each day’s guest 90 minutes to tell a personal story and choose the music.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/SR_P1",
+      "https://en.wikipedia.org/wiki/Sveriges_Radio_P1",
+      "https://en.wikipedia.org/wiki/Sommar_(radio_program)"
+    ],
+    "checked": "2026-12-19"
+  },
+  "1d35c168-deb1-4751-a1e6-ae19fb3e7a3e": {
+    "name": "SR P3",
+    "text": "SR P3 is the youth-oriented music channel of Sweden’s public broadcaster Sveriges Radio, on air nationwide since 1964 after two years of test transmissions. It plays pop, rock, hip-hop and dance music alongside programmes on pop culture, social issues and comedy, with its own news bulletins. Every December since 2008 it has hosted “Musikhjälpen”, a six-day live charity broadcast run with SVT and Radiohjälpen.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/SR_P3",
+      "https://en.wikipedia.org/wiki/Sveriges_Radio_P3",
+      "https://sv.wikipedia.org/wiki/Musikhj%C3%A4lpen"
+    ],
+    "checked": "2026-12-19"
+  },
+  "0772676d-9fe4-4945-b63f-3e88e5aeb374": {
+    "name": "Mix Megapol",
+    "text": "Mix Megapol began in Stockholm in January 1994 as Megapol and took its current name in 1997. Owned by the German Bauer Media Group, it has grown into a network that holds one of Sweden’s three national commercial radio licences. Its adult pop format mixes hits from several decades and is aimed mainly at listeners aged 25 to 45.",
+    "sources": [
+      "https://radioplay.se/mixmegapol/",
+      "https://radioplay.se/mixmegapol/om-oss",
+      "https://sv.wikipedia.org/wiki/Mix_Megapol",
+      "https://www.tv4.se/artikel/4BFWXVght005Bc7cbvU7dV/nrj-snuvas-pa-saendningstillstand-ett-chockbesked"
+    ],
+    "checked": "2026-12-19"
+  },
+  "5dfe2bf3-0d7b-4df3-a3e3-ce7c465cf115": {
+    "name": "NRJ",
+    "text": "NRJ went on air in Stockholm on 1 October 1993, the year commercial radio was permitted in Sweden, as the city’s first commercial station on its own frequency. Part of the French NRJ network and owned by NRJ Group, it plays current chart hits. A national station from 2018, it lost that licence in 2026 but won regional licences in every Swedish region except Skåne.",
+    "sources": [
+      "https://radioplay.se/nrj/om-oss/",
+      "https://radioplay.se/nrj",
+      "https://sv.wikipedia.org/wiki/NRJ_(Sverige)",
+      "https://www.tv4.se/artikel/4BFWXVght005Bc7cbvU7dV/nrj-snuvas-pa-saendningstillstand-ett-chockbesked",
+      "https://www.tv4.se/artikel/tt-260512-nrj1-0f3aa52d/radiostationen-nrj-blir-kvar-utom-i-skane"
+    ],
+    "checked": "2026-12-19"
+  },
+  "a20f86e9-ec1b-425a-9ebe-831720249f74": {
+    "name": "SR P4 Blekinge",
+    "text": "SR P4 Blekinge is the local station of Sweden’s public broadcaster Sveriges Radio for Blekinge County, with its newsroom in Karlskrona. Part of the P4 network created in 1987, it makes its own weekday programmes of regional news, talk and popular music for an adult audience. Evenings and weekends carry national P4 shows, including sport.",
+    "sources": [
+      "https://sv.wikipedia.org/wiki/P4_Blekinge",
+      "https://sv.wikipedia.org/wiki/SR_P4",
+      "https://en.wikipedia.org/wiki/Sveriges_Radio_P4"
+    ],
+    "checked": "2026-12-19"
+  },
+  "9a09b7c9-3254-4a1c-be15-d039938742b4": {
+    "name": "YES 933",
+    "text": "YES 933 is a Mandarin-language station run by Singapore’s state-owned broadcaster Mediacorp. The Singapore Broadcasting Corporation launched it on 1 January 1990 as a Mandopop counterpart to its English hit station Perfect 10, and it has broadcast around the clock since 1994. It follows a contemporary hit format built on Chinese and Korean pop.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/YES_933"
+    ],
+    "checked": "2026-12-19"
+  },
+  "aba522d0-e676-4098-b051-87e1db850716": {
+    "name": "Class 95",
+    "text": "Class 95 is an English-language music station run by Singapore’s state-owned broadcaster Mediacorp. The Singapore Broadcasting Corporation launched it on 1 April 1990, aiming it at an upmarket audience. Today it plays an adult contemporary mix of pop hits, and its signal also reaches Johor Bahru in Malaysia and Batam in Indonesia.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Class_95_(radio_station)",
+      "https://en.wikipedia.org/wiki/YES_933"
+    ],
+    "checked": "2026-12-19"
+  },
+  "8153ae5a-0cb6-4ed2-b54d-6e24ca5be5b6": {
+    "name": "LOVE 972",
+    "text": "LOVE 972 is a Mandarin-language station run by Singapore’s state-owned broadcaster Mediacorp, alongside YES 933 and Capital 958. It launched on 23 September 1994 as a Chinese counterpart to Class 95, aimed at bilingual working adults. Its adult contemporary format centres on Mandopop, mixed with infotainment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_972",
+      "https://www.theindependent.sg/972-fm-radio-anniversary"
+    ],
+    "checked": "2026-12-19"
+  },
+  "b878428e-22e5-4772-9943-82e90487e2e9": {
+    "name": "106.7 Lite FM",
+    "text": "106.7 Lite FM, call sign WLTW, is a commercial adult contemporary station in New York City owned by iHeartMedia. The frequency took its present call letters and the Lite FM name in January 1984, when Viacom dropped its country format. It is known for its yearly switch to all-Christmas music for part of November and December.",
+    "sources": [
+      "https://litefm.iheart.com/",
+      "https://en.wikipedia.org/wiki/WLTW"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ba3ad919-0516-485c-bce6-b27c4492ab14": {
+    "name": "Z100",
+    "text": "Z100 is iHeartMedia’s Top 40 station for New York City, licensed to Newark, New Jersey. On the air under that name since August 2, 1983, it plays mostly pop alongside R&B, hip-hop and dance music. Its current morning show dates from 1996 and has been syndicated since 2006, and each December the station stages the Jingle Ball, a holiday concert it started in the mid-1990s, at Madison Square Garden.",
+    "sources": [
+      "https://z100.iheart.com/",
+      "https://en.wikipedia.org/wiki/WHTZ",
+      "https://en.wikipedia.org/wiki/KIIS-FM_Jingle_Ball"
+    ],
+    "checked": "2026-12-19"
+  },
+  "f194f8dc-e798-40d7-aa6b-cc5cd6436aaf": {
+    "name": "103.5 KTU",
+    "text": "103.5 KTU is an iHeartMedia music station for New York City, licensed to Lake Success on Long Island. It launched in February 1996 with a dance-based hit format, reviving the call letters of an earlier New York dance station. Today it plays rhythmic adult contemporary music, a mix centered on pop that still gives airtime to new dance tracks.",
+    "sources": [
+      "https://ktu.iheart.com/",
+      "https://en.wikipedia.org/wiki/WKTU"
+    ],
+    "checked": "2026-12-19"
+  },
+  "51306363-5c47-47b2-adb6-4e25bda8b787": {
+    "name": "KOST 103.5",
+    "text": "KOST 103.5 is iHeartMedia’s adult contemporary station in Los Angeles. It signed on in 1957 and in 1967 took the KOST call letters, pronounced like “coast”, with a mostly instrumental beautiful music format, before switching to adult contemporary in 1982. Every year since 2001 it has turned to all-Christmas music from early November through the holidays.",
+    "sources": [
+      "https://kost1035.iheart.com/",
+      "https://en.wikipedia.org/wiki/KOST"
+    ],
+    "checked": "2026-12-19"
+  },
+  "4669679b-2422-4129-a963-f6e6fd31b03d": {
+    "name": "Sunny 99.1",
+    "text": "Sunny 99.1 is iHeartMedia’s adult contemporary station in Houston. It signed on as KPRC-FM on Christmas Eve 1946, later played beautiful music and easy listening under the KODA call letters it still uses, and took the Sunny name in 1991. Every year since 2001 it has switched to all-Christmas music from mid-November to December 25.",
+    "sources": [
+      "https://sunny99.iheart.com/",
+      "https://en.wikipedia.org/wiki/KODA"
+    ],
+    "checked": "2026-12-19"
+  },
+  "ac81df15-039c-43df-b944-7462426b9db5": {
+    "name": "Ukhozi FM",
+    "text": "Ukhozi FM is the isiZulu station of the public broadcaster SABC, based in Durban and heard nationwide. It began on 1 June 1960 within the SABC’s Radio Bantu service, later became Radio Zulu and took its current name, meaning “eagle”, after the 1994 elections. Alongside news, talk, sport and radio drama, it helped popularise maskandi and isicathamiya music.",
+    "sources": [
+      "https://www.ukhozifm.co.za/ukhozifm/about-us/",
+      "https://www.ukhozifm.co.za/ukhozifm/",
+      "https://en.wikipedia.org/wiki/Ukhozi_FM",
+      "https://www.sabcnews.com/sabcnews/june-marks-ukhozi-fms-60th-anniversary/",
+      "https://www.sabc.co.za/sabc/wp-content/uploads/2020/06/SABC-RADIO-STATIONS-UKHOZI-FM-UMHLOBO-WENENE-LESEDI-FM-AND-THOBELA-FM-CELEBRATE-60-YEARS-OF-EXCELLENCE-IN-BROADCASTING.pdf",
+      "https://en.wikipedia.org/wiki/South_African_Broadcasting_Corporation"
+    ],
+    "checked": "2026-12-19"
+  },
+  "69554e68-f8f1-498b-b845-47c62484c0ae": {
+    "name": "Metro FM",
+    "text": "Metro FM is a national commercial station of the public broadcaster SABC, run from Auckland Park in Johannesburg. It went on air in October 1986 as Radio Metro, set up to rival Radio Bop, which broadcast from the Bophuthatswana homeland. It targets young adults with R&B, hip hop, kwaito, house, contemporary jazz and gospel, and its annual Metro FM Music Awards honour South African musicians.",
+    "sources": [
+      "https://www.metrofm.co.za/metro-fm/about-us/",
+      "https://www.metrofm.co.za/metro-fm/",
+      "https://en.wikipedia.org/wiki/Metro_FM",
+      "https://en.wikipedia.org/wiki/15th_Metro_FM_Music_Awards",
+      "https://en.wikipedia.org/wiki/South_African_Broadcasting_Corporation"
+    ],
+    "checked": "2026-12-19"
+  },
+  "a0ce0304-60b3-4378-969f-722bee38b14b": {
+    "name": "Umhlobo Wenene FM",
+    "text": "Umhlobo Wenene FM is the isiXhosa station of the public broadcaster SABC, rooted in the Eastern Cape and heard well beyond it. On air since 1960 and once known as Radio Xhosa, it took its current name, meaning “true friend”, after the end of apartheid. Its programming mixes news, sport, music and conversation.",
+    "sources": [
+      "https://www.umhlobowenenefm.co.za/umhlobowenenefm/about-us/",
+      "https://en.wikipedia.org/wiki/UMhlobo_Wenene_FM",
+      "https://www.sabc.co.za/sabc/wp-content/uploads/2020/06/SABC-RADIO-STATIONS-UKHOZI-FM-UMHLOBO-WENENE-LESEDI-FM-AND-THOBELA-FM-CELEBRATE-60-YEARS-OF-EXCELLENCE-IN-BROADCASTING.pdf",
+      "https://en.wikipedia.org/wiki/South_African_Broadcasting_Corporation"
+    ],
+    "checked": "2026-12-19"
+  },
+  "49970d3a-0a50-4655-8dfb-9065b279d662": {
+    "name": "Lesedi FM",
+    "text": "Lesedi FM is the Sesotho station of the public broadcaster SABC, headquartered in Bloemfontein with studios in Johannesburg, and heard in most of South Africa’s provinces. On air since 1960, it mixes information and entertainment for Sesotho speakers, with music ranging from gospel to traditional and contemporary Sesotho styles.",
+    "sources": [
+      "https://www.lesedifm.co.za/lesedifm/about-station/",
+      "https://en.wikipedia.org/wiki/Lesedi_FM",
+      "https://www.sabc.co.za/sabc/wp-content/uploads/2020/06/SABC-RADIO-STATIONS-UKHOZI-FM-UMHLOBO-WENENE-LESEDI-FM-AND-THOBELA-FM-CELEBRATE-60-YEARS-OF-EXCELLENCE-IN-BROADCASTING.pdf",
+      "https://en.wikipedia.org/wiki/South_African_Broadcasting_Corporation"
+    ],
+    "checked": "2026-12-19"
+  },
+  "3bdf2126-b792-46f6-b0bd-9c991411e373": {
+    "name": "Thobela FM",
+    "text": "Thobela FM is the Sepedi (Northern Sotho) station of the public broadcaster SABC, broadcasting from Polokwane in Limpopo. Its history goes back to 1960; as Radio Lebowa from 1962, it became known for radio drama, including “Di million tsa kiriri”, which later moved to television. It took its current name after the end of apartheid and now combines music and talk.",
+    "sources": [
+      "https://www.thobelafm.co.za/thobelafm/about-us/",
+      "https://www.sabc.co.za/sabc/?p=10869",
+      "https://en.wikipedia.org/wiki/Thobela_FM",
+      "https://www.sabc.co.za/sabc/wp-content/uploads/2020/06/SABC-RADIO-STATIONS-UKHOZI-FM-UMHLOBO-WENENE-LESEDI-FM-AND-THOBELA-FM-CELEBRATE-60-YEARS-OF-EXCELLENCE-IN-BROADCASTING.pdf",
+      "https://en.wikipedia.org/wiki/South_African_Broadcasting_Corporation"
+    ],
+    "checked": "2026-12-19"
+  }
+}
