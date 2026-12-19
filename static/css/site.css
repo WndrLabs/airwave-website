@@ -451,6 +451,39 @@ p { margin: 0; }
   .player-actions { justify-content: center; }
 }
 
+/* "Listen on Chromecast": in Chrome, when there's a Chromecast on the network (station.js). Once
+   connected, the button is white and shows the device's name. */
+.listen-on { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.listen-on[hidden], .cast-failed[hidden] { display: none; }
+.listen-on > span { font-size: 0.85rem; font-weight: 600; color: rgba(255, 255, 255, 0.85); }
+.cast {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  max-width: 100%;
+  padding: 0 16px 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(10, 10, 28, 0.3);
+  color: #fff;
+  font: 600 0.95rem var(--text);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.cast:hover { background: rgba(255, 255, 255, 0.2); }
+.cast svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.cast-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cast .i-cast-on, .listen-on.on .i-cast { display: none; }
+.listen-on.on .i-cast-on { display: block; }
+.listen-on.on .cast { background: #fff; border-color: #fff; color: #0a0a1c; font-weight: 700; }
+.listen-on.on .cast:hover { transform: translateY(-1px); }
+.cast-failed { color: #fff; font-size: 0.92rem; font-weight: 600; background: rgba(0, 0, 0, 0.3); padding: 8px 12px; border-radius: 12px; justify-self: start; }
+@media (max-width: 560px) {
+  .listen-on { justify-content: center; }
+  .cast-failed { justify-self: center; }
+}
+
 /* The song on air in the player, and the last songs under it (stations whose stream sends titles). */
 .np-now { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 4px; color: #fff; font-size: 1.05rem; }
 .np-now[hidden] { display: none; }
@@ -473,6 +506,59 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .np-label i { animation: none; } }
 
 .about { display: grid; gap: 12px; color: var(--dim); max-width: 44em; }
+.about .summary { color: var(--ink); font-size: 1.05rem; text-wrap: pretty; }
+
+/* Speakers and earbuds on Amazon (src/gear.mjs): four cards, one row that scrolls sideways on a
+   phone. No photo (Amazon allows its pictures only through its own tools): a drawing. */
+.gear { display: grid; gap: 20px; }
+.gear h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.gear-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.gear-card { display: grid; grid-template-rows: auto 1fr; gap: 14px; padding: 14px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
+.gear-pic {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(69, 227, 255, 0.14), rgba(162, 123, 255, 0.14) 50%, rgba(255, 111, 177, 0.14));
+  color: var(--ink);
+}
+.gear-pic svg { width: 42%; max-width: 84px; height: auto; }
+.gear-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.gear-kind { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #ff7a5c; }
+.gear h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
+.gear-text p:not(.gear-kind) { color: var(--dim); font-size: 0.95rem; line-height: 1.45; }
+.gear-text a {
+  align-self: flex-start;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.gear-text a:hover { background: rgba(255, 255, 255, 0.16); }
+@media (max-width: 820px) { .gear-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .gear-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 0 var(--gutter) 6px;
+    scrollbar-width: none;
+  }
+  .gear-grid::-webkit-scrollbar { display: none; }
+  .gear-card { flex: 0 0 68%; scroll-snap-align: start; }
+}
+
 .ext, .more-link { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
 .ext:hover, .more-link:hover { border-color: var(--violet); }
 /* A station's links to its genre's page and its country's, side by side. */

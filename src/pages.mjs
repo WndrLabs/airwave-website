@@ -16,6 +16,7 @@ import {
   waveSvg,
 } from './html.mjs';
 import { COUNTRY_TZ } from './snapshot.mjs';
+import { GEAR, amazonSearch, amazonStore } from './gear.mjs';
 import { COUNTRIES } from './data.mjs';
 import { linkKey } from './links.mjs';
 import { SITE, siteConfig } from './site.mjs';
@@ -290,7 +291,38 @@ function breadcrumbs(lang, levels) {
   };
 }
 
-export function stationPage(station, { related, byCountry, genrePages, indexed = true, songs = [] }) {
+/** Google's "cast" icon (Material Symbols, Apache 2.0): idle, and with a Chromecast connected. */
+const CAST_ICON = '<svg class="i-cast" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 18v3h3c0-1.66-1.34-3-3-3zm0-4v2c2.76 0 5 2.24 5 5h2c0-3.87-3.13-7-7-7zm0-4v2c4.97 0 9 4.03 9 9h2c0-6.08-4.93-11-11-11zm20-7H3c-1.1 0-2 .9-2 2v3h2V5h18v14h-7v2h7c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>'
+  + '<svg class="i-cast-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 18v3h3c0-1.66-1.34-3-3-3zm0-4v2c2.76 0 5 2.24 5 5h2c0-3.87-3.13-7-7-7zm18-7H5v1.63c3.96 1.28 7.09 4.41 8.37 8.37H19V7zM1 10v2c4.97 0 9 4.03 9 9h2c0-6.08-4.93-11-11-11zm20-7H3c-1.1 0-2 .9-2 2v3h2V5h18v14h-7v2h7c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>';
+
+/**
+ * Speakers and earbuds on the station's Amazon store (src/gear.mjs): a row of cards, one row that
+ * scrolls sideways on a phone. The links say they're paid for (rel="sponsored").
+ */
+function gearSection(station, s, store) {
+  const g = s.gear;
+  const items = g.items(station.name);
+  return html`<section class="gear" aria-labelledby="gear-h">
+    <h2 id="gear-h">${esc(g.title(station.name))}</h2>
+    <div class="gear-grid">
+      ${GEAR.map(({ key, name, search, icon }) => html`<article class="gear-card">
+        <div class="gear-pic">${icon}</div>
+        <div class="gear-text">
+          <p class="gear-kind">${esc(items[key][0])}</p>
+          <h3>${esc(name)}</h3>
+          <p>${esc(items[key][1])}</p>
+          <a href="${esc(amazonSearch(store, search))}" target="_blank" rel="sponsored nofollow noopener">${esc(g.see)} <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>`)}
+    </div>
+  </section>`;
+}
+
+/**
+ * `summary`: a few sentences about the station itself, from its own site (content/station-about.json,
+ * for the biggest stations; build.mjs passes it). None on the pages made in the browser.
+ */
+export function stationPage(station, { related, byCountry, genrePages, indexed = true, songs = [], summary = null }) {
   const lang = langOf(station.country);
   const t = T[lang];
   const s = t.station;
@@ -317,6 +349,8 @@ export function stationPage(station, { related, byCountry, genrePages, indexed =
   // Stations whose stream sends titles: the song on air and the last ones, read by the page from
   // Skywave's API (public, read-only); nothing shows until it answers with a song.
   const titles = station.trackInfo === 'stream' ? `${SITE.apiUrl}/v1/web/stations/${encodeURIComponent(station.id)}/titles` : null;
+  // Amazon's products, when the station's country has a store with Skywave's Associates tag.
+  const store = amazonStore(station.country);
   const genreLink = pageGenre
     ? `<a class="more-link" href="${SITE.url(genrePath(station.country, pageGenre))}">${esc(t.genrePage.seeAll(t.genrePage.phrase[pageGenre] ?? pageGenre, genrePages.get(station.country).get(pageGenre).length))} →</a> `
     : '';
@@ -326,9 +360,9 @@ ${nav(lang)}
 <main class="station-main">
   <section class="player" id="player" style="--from:${from};--to:${to}"
     data-stream="${esc(station.url)}" data-hls="${station.hls ? 1 : 0}" data-name="${esc(station.name)}"
-    data-key="${esc(linkKey(station.id))}" data-country="${esc(station.country)}" data-genre="${esc(station.genres[0] ?? 'none')}"
+    data-key="${esc(linkKey(station.id))}" data-country="${esc(station.country)}" data-genre="${esc(station.genres[0] ?? 'none')}" data-codec="${esc(station.codec ?? '')}"
     data-logo="${esc(station.logo ?? '')}" data-app="${esc(SITE.appLink(station.slug))}" data-store="${SITE.appStore}"
-    data-t-play="${esc(s.play)}" data-t-pause="${esc(s.pause)}" data-t-loading="${esc(s.loading)}" data-t-live="${esc(s.live)}"${titles ? ` data-titles="${esc(titles)}" data-lang="${lang}"` : ''}>
+    data-t-play="${esc(s.play)}" data-t-pause="${esc(s.pause)}" data-t-loading="${esc(s.loading)}" data-t-live="${esc(s.live)}" data-t-on="${esc(s.castingTo('{device}'))}"${titles ? ` data-titles="${esc(titles)}" data-lang="${lang}"` : ''}>
     <div class="player-bg" aria-hidden="true">${station.logo ? `<img src="${esc(station.logo)}" alt="">` : ''}</div>
     <div class="player-card">
       <div class="player-logo">${logo(station, 168, { eager: true })}</div>
@@ -344,6 +378,11 @@ ${nav(lang)}
           <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           <p class="status" role="status" aria-live="polite"><span class="dot"></span><span class="status-text">${esc(s.live)}</span></p>
         </div>
+        <div class="listen-on" hidden>
+          <span>${esc(s.listenOn)}</span>
+          <button class="cast" type="button" aria-label="${esc(s.castLabel)}">${CAST_ICON}<span class="cast-name">Chromecast</span></button>
+        </div>
+        <p class="cast-failed" hidden>${esc(s.castFailed)}</p>
         ${titles ? `<p class="np-now" hidden><span class="np-label"><i></i>${esc(s.onAir)}</span><span class="np-song"></span></p>` : ''}
         <p class="unavailable" hidden>${esc(s.unavailable)}</p>
       </div>
@@ -365,10 +404,13 @@ ${nav(lang)}
     : ''}
 
   <section class="about">
+    ${summary ? `<p class="summary">${esc(summary)}</p>` : ''}
     <p>${esc(s.about(station.name, country))}</p>
     <p>${esc(s.rank(station.country, countryRank, countryCount, pageGenre ? t.genrePage.phrase[pageGenre] ?? pageGenre : null, genreRank, genreCount, pageGenre ? t.genres[pageGenre] ?? pageGenre : null))}${quality ? ` ${esc(s.quality(quality))}` : ''}</p>
     ${station.homepage ? `<p><a class="ext" href="${esc(station.homepage)}" rel="nofollow noopener">${esc(s.website)} ↗</a></p>` : ''}
   </section>
+
+  ${store ? gearSection(station, s, store) : ''}
 
   ${related.length
     ? html`<section class="related">
@@ -399,12 +441,14 @@ ${nav(lang)}
     bodyClass: 'station',
     scripts: ['/js/site.js', '/js/station.js'],
     noindex: !indexed,
+    footnote: store ? s.gear.disclosure : '',
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'RadioStation',
         name: station.name,
         url: SITE.abs(path),
+        ...(summary && { description: summary }),
         ...(station.logo && { logo: station.logo, image: station.logo }),
         ...(station.homepage && { sameAs: [station.homepage] }),
         address: { '@type': 'PostalAddress', addressCountry: station.country },

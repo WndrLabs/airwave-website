@@ -36,6 +36,17 @@ export const SITE = {
    * when the browser asks not to be tracked.
    */
   scruter: { script: 'https://cdn.scruter.net/s.js', site: 'SKRADI01', domain: 'skywave-radio.app' },
+  /**
+   * Amazon Associates ("Partenaires Amazon" on amazon.fr): a station's page suggests a few
+   * speakers and earbuds (src/gear.mjs) when its country has an Amazon store here with the store ID
+   * ("tag") Amazon gave WndrLabs for it. Without a tag, the store shows nothing: no products, no
+   * Associates mention. A tag is public (it's in every link).
+   */
+  amazon: {
+    stores: { fr: { host: 'www.amazon.fr', tag: '' } },
+    /** A station's country → its Amazon store. */
+    countries: { FR: 'fr', BE: 'fr' },
+  },
 };
 
 export function configureSite({ siteUrl, version, teamId, season = false }) {

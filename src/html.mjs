@@ -113,6 +113,8 @@ export function page({
   // Off on the 404 page: a station page made from it in the browser (src/dynamic.mjs) is counted
   // as itself, not twice.
   stats = true,
+  /** A line added to the footer's small print (Amazon's Associates mention, where it applies). */
+  footnote = '',
 }) {
   const t = T[lang];
   const url = SITE.abs(path);
@@ -153,7 +155,7 @@ ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(
 </head>
 <body class="${bodyClass}">
 ${body}
-${footer(lang, alternates)}
+${footer(lang, alternates, footnote)}
 ${scripts.map((s) => `<script src="${SITE.asset(s)}" defer></script>`)}
 </body>
 </html>
@@ -185,7 +187,7 @@ export function nav(lang, { landing = false } = {}) {
  */
 const MACBASE_BADGE = '<a class="footer-badge" href="https://macbase.app/apps/skywave?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Skywave is featured on MacBase" lang="en" width="138" height="44" loading="lazy" decoding="async"></a>';
 
-function footer(lang, alternates) {
+function footer(lang, alternates, footnote = '') {
   const t = T[lang];
   const langs = Object.fromEntries(LANGS.map((l) => [l, alternates?.[l] ?? landingPath(l)]));
   return html`<footer class="footer">
@@ -204,7 +206,7 @@ function footer(lang, alternates) {
       )}
     </nav>
     <div class="footer-end">
-      <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc.</p>
+      <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc.${footnote ? ` ${esc(footnote)}` : ''}</p>
       ${MACBASE_BADGE}
     </div>
   </div>

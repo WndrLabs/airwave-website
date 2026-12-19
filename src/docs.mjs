@@ -9,7 +9,9 @@ const ISSUES = 'https://github.com/WndrLabs/airwaves-stations/issues';
 const NEW_ISSUE = `${ISSUES}/new`;
 const STATIONS_REPO = 'https://github.com/WndrLabs/airwaves-stations';
 const SCRUTER = 'https://scruter.net/privacy';
-const UPDATED = '2026-11-08';
+const UPDATED = '2026-12-19';
+/** Whether station pages show Amazon products (an Amazon store has Skywave's Associates tag, src/site.mjs). */
+const amazon = () => Object.values(SITE.amazon.stores).some((store) => store.tag);
 
 const link = (href, text) => `<a href="${href}">${text}</a>`;
 const date = (lang) =>
@@ -50,6 +52,7 @@ const PRIVACY = {
     <p>These requests carry no identifier of you or your device (the statistics only carry the random identifier of the day). Like any web request, they reach those servers from your IP address; their own privacy policies apply.</p>
   </li>
   <li><strong>Notifications (Mac):</strong> song banners are created on your Mac and are not sent anywhere.</li>
+  <li><strong>On this website:</strong> pages load their fonts from Google Fonts, the App Store badges from Apple and the stations’ logos from the stations’ own servers. In Chrome, station pages also load Google’s Cast library, which looks for Chromecasts on your network; when you cast, the Chromecast plays the stream itself.${amazon() ? ' Links to products on Amazon carry our Amazon Associates tag: if you buy after following one, Amazon pays us a commission. Amazon’s privacy policy applies on its site.' : ''}</li>
 </ul>
 <p>We don’t sell or share any data, and we don’t keep any data about you: the statistics above are anonymous counts.</p>
 <p>Questions: ${link(ISSUES, 'open an issue')}.</p>`,
@@ -86,6 +89,7 @@ const PRIVACY = {
     <p>Ces requêtes ne contiennent aucun identifiant vous concernant (les statistiques ne portent que l’identifiant au hasard du jour). Comme toute requête web, elles parviennent à ces serveurs depuis votre adresse IP ; leurs propres politiques de confidentialité s’appliquent.</p>
   </li>
   <li><strong>Notifications (Mac) :</strong> les bannières des titres sont créées sur votre Mac et ne sont envoyées nulle part.</li>
+  <li><strong>Sur ce site :</strong> les pages chargent leurs polices depuis Google Fonts, les badges de l’App Store depuis Apple et les logos des radios depuis les serveurs des radios. Dans Chrome, les pages des radios chargent aussi la bibliothèque Cast de Google, qui cherche les Chromecast de votre réseau ; quand vous castez, c’est le Chromecast qui lit le flux.${amazon() ? ' Les liens vers des produits sur Amazon portent notre identifiant Partenaire Amazon : si vous achetez après en avoir suivi un, Amazon nous verse une commission. Sur son site, la politique de confidentialité d’Amazon s’applique.' : ''}</li>
 </ul>
 <p>Nous ne vendons ni ne partageons aucune donnée, et ne conservons aucune donnée vous concernant : les statistiques ci-dessus sont des comptages anonymes.</p>
 <p>Questions : ${link(ISSUES, 'ouvrez un ticket')}.</p>`,
@@ -122,6 +126,7 @@ const PRIVACY = {
     <p>Diese Anfragen enthalten keine Kennung von dir oder deinem Gerät (die Statistiken nur die zufällige Kennung des Tages). Wie jede Webanfrage erreichen sie diese Server von deiner IP-Adresse aus; es gelten deren eigene Datenschutzerklärungen.</p>
   </li>
   <li><strong>Mitteilungen (Mac):</strong> Song-Banner werden auf deinem Mac erstellt und nirgendwohin gesendet.</li>
+  <li><strong>Auf dieser Website:</strong> Die Seiten laden ihre Schriften von Google Fonts, die App-Store-Badges von Apple und die Senderlogos von den Servern der Sender. In Chrome laden die Senderseiten außerdem Googles Cast-Bibliothek, die in deinem Netzwerk nach Chromecasts sucht; wenn du castest, spielt der Chromecast den Stream selbst ab.${amazon() ? ' Links zu Produkten bei Amazon enthalten unsere Amazon-Partner-ID: Kaufst du nach einem solchen Link, zahlt uns Amazon eine Provision. Auf Amazons Website gilt Amazons Datenschutzerklärung.' : ''}</li>
 </ul>
 <p>Wir verkaufen und teilen keine Daten und speichern keine Daten über dich: Die Statistiken oben sind anonyme Zählungen.</p>
 <p>Fragen: ${link(ISSUES, 'eröffne ein Issue')}.</p>`,
@@ -158,6 +163,7 @@ const PRIVACY = {
     <p>Estas solicitudes no llevan ningún identificador tuyo ni de tu dispositivo (las estadísticas solo llevan el identificador aleatorio del día). Como cualquier solicitud web, llegan a esos servidores desde tu dirección IP; se aplican sus propias políticas de privacidad.</p>
   </li>
   <li><strong>Notificaciones (Mac):</strong> los avisos de las canciones se crean en tu Mac y no se envían a ningún sitio.</li>
+  <li><strong>En este sitio web:</strong> las páginas cargan sus fuentes desde Google Fonts, las insignias del App Store desde Apple y los logotipos de las emisoras desde los servidores de las emisoras. En Chrome, las páginas de las emisoras cargan además la biblioteca Cast de Google, que busca dispositivos Chromecast en tu red; cuando transmites, es el Chromecast el que reproduce el stream.${amazon() ? ' Los enlaces a productos en Amazon llevan nuestro identificador de Afiliado de Amazon: si compras después de seguir uno, Amazon nos paga una comisión. En su sitio se aplica la política de privacidad de Amazon.' : ''}</li>
 </ul>
 <p>No vendemos ni compartimos ningún dato, y no guardamos ningún dato sobre ti: las estadísticas de arriba son recuentos anónimos.</p>
 <p>Preguntas: ${link(ISSUES, 'abre una incidencia')}.</p>`,

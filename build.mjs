@@ -82,10 +82,19 @@ const withPage = staticStations(catalog);
 const indexed = new Set(withPage.map((s) => s.slug));
 // Their latest songs, in the HTML itself (refreshed by the deploy every 6 hours): see snapshot.mjs.
 const snapshots = await fetchTitleSnapshots(withPage.filter((s) => s.trackInfo === 'stream'));
+// A few sentences about each of the biggest stations, written from their own sites, by station id.
+const about = JSON.parse(readFileSync('content/station-about.json', 'utf8'));
 for (const s of stations) {
   write(
     stationPath(s.slug),
-    stationPage(s, { related: relatedOf(s, catalog), byCountry, genrePages, indexed: indexed.has(s.slug), songs: snapshots.get(s.id) }),
+    stationPage(s, {
+      related: relatedOf(s, catalog),
+      byCountry,
+      genrePages,
+      indexed: indexed.has(s.slug),
+      songs: snapshots.get(s.id),
+      summary: about[s.id]?.text,
+    }),
   );
 }
 

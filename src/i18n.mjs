@@ -146,6 +146,24 @@ const en = {
       `In Skywave, where the most listened stations come first, it is number ${rank} of ${total} in ${enPlace(code)}${g ? `, and number ${grank} of ${gtotal} for ${g}` : ''}.`,
     quality: (q) => `Stream: ${q}.`,
     pitch: 'Skywave: 4,000 stations, made for CarPlay.',
+    // Chromecast, in Chrome on a computer or on Android, when there's one on the network (station.js).
+    listenOn: 'Listen on',
+    castLabel: 'Listen on a Chromecast',
+    castingTo: (device) => `On ${device}`,
+    castFailed: 'This station doesn’t play on Chromecast.',
+    /** Speakers and earbuds on Amazon (src/gear.mjs), when the station's country has a store. */
+    gear: {
+      title: (name) => `Listen to ${name} everywhere`,
+      see: 'See on Amazon',
+      items: (name) => ({
+        echo: ['Amazon speaker', 'Radio by voice with Alexa, in a small speaker.'],
+        nest: ['Chromecast speaker', `In Chrome, this page’s Chromecast button sends ${name} to it.`],
+        jbl: ['Smart speaker', 'AirPlay from the Skywave app, Chromecast from Chrome, and Alexa by voice.'],
+        airpods: ['Wireless earbuds', 'For the commute, with Skywave on your iPhone.'],
+      }),
+      /** Amazon's required mention, small, in the footer of the pages that show the products. */
+      disclosure: 'As an Amazon Associate, Skywave earns from qualifying purchases.',
+    },
   },
   country: {
     title: (country) => `${country} radio stations – Listen live`,
@@ -296,6 +314,21 @@ const fr = {
       `Dans Skywave, où les radios les plus écoutées passent en premier, elle est n°${rank} sur ${total} ${frIn(code)}${g ? `, et n°${grank} sur ${gtotal} parmi les radios ${g}` : ''}.`,
     quality: (q) => `Flux : ${q}.`,
     pitch: 'Skywave : 4 000 radios, pensée pour CarPlay.',
+    listenOn: 'Écouter sur',
+    castLabel: 'Écouter sur un Chromecast',
+    castingTo: (device) => `Sur ${device}`,
+    castFailed: 'Cette radio ne passe pas sur Chromecast.',
+    gear: {
+      title: (name) => `Pour écouter ${name} partout`,
+      see: 'Voir sur Amazon',
+      items: (name) => ({
+        echo: ['Enceinte Amazon', 'La radio à la voix avec Alexa, dans une petite enceinte.'],
+        nest: ['Enceinte Chromecast', `Dans Chrome, le bouton Chromecast de cette page y envoie ${name}.`],
+        jbl: ['Enceinte connectée', 'AirPlay depuis l’app Skywave, Chromecast depuis Chrome, et Alexa à la voix.'],
+        airpods: ['Écouteurs sans fil', 'Pour les trajets, avec Skywave sur l’iPhone.'],
+      }),
+      disclosure: 'En tant que Partenaire Amazon, Skywave réalise un bénéfice sur les achats remplissant les conditions requises.',
+    },
   },
   country: {
     title: (country) => `Radios ${country} – Écouter en direct`,
@@ -447,6 +480,21 @@ const de = {
       `In Skywave, wo die meistgehörten Sender zuerst kommen, belegt er Platz ${rank} von ${total} ${deIn(code)}${g ? ` und Platz ${grank} von ${gtotal} im Genre ${genreName}` : ''}.`,
     quality: (q) => `Stream: ${q}.`,
     pitch: 'Skywave: 4.000 Sender, gemacht für CarPlay.',
+    listenOn: 'Hören auf',
+    castLabel: 'Auf einem Chromecast hören',
+    castingTo: (device) => `Auf ${device}`,
+    castFailed: 'Dieser Sender läuft nicht auf Chromecast.',
+    gear: {
+      title: (name) => `${name} überall hören`,
+      see: 'Bei Amazon ansehen',
+      items: (name) => ({
+        echo: ['Lautsprecher von Amazon', 'Radio per Sprachbefehl mit Alexa, in einem kleinen Lautsprecher.'],
+        nest: ['Chromecast-Lautsprecher', `In Chrome schickt der Chromecast-Button dieser Seite ${name} dorthin.`],
+        jbl: ['Smarter Lautsprecher', 'AirPlay aus der Skywave-App, Chromecast aus Chrome und Alexa per Sprache.'],
+        airpods: ['Kabellose Ohrhörer', 'Für unterwegs, mit Skywave auf dem iPhone.'],
+      }),
+      disclosure: 'Als Amazon-Partner verdient Skywave an qualifizierten Verkäufen.',
+    },
   },
   country: {
     title: (country) => `Radiosender ${country} – Live hören`,
@@ -604,6 +652,21 @@ const es = {
       `En Skywave, donde las emisoras más escuchadas van primero, ocupa el puesto ${rank} de ${total} ${esEn(code)}${g ? ` y el ${grank} de ${gtotal} en ${g}` : ''}.`,
     quality: (q) => `Stream: ${q}.`,
     pitch: 'Skywave: 4000 emisoras, pensada para CarPlay.',
+    listenOn: 'Escuchar en',
+    castLabel: 'Escuchar en un Chromecast',
+    castingTo: (device) => `En ${device}`,
+    castFailed: 'Esta emisora no suena en Chromecast.',
+    gear: {
+      title: (name) => `Para escuchar ${name} en todas partes`,
+      see: 'Ver en Amazon',
+      items: (name) => ({
+        echo: ['Altavoz de Amazon', 'La radio con la voz gracias a Alexa, en un altavoz pequeño.'],
+        nest: ['Altavoz Chromecast', `En Chrome, el botón Chromecast de esta página le envía ${name}.`],
+        jbl: ['Altavoz inteligente', 'AirPlay desde la app Skywave, Chromecast desde Chrome y Alexa con la voz.'],
+        airpods: ['Auriculares inalámbricos', 'Para los trayectos, con Skywave en el iPhone.'],
+      }),
+      disclosure: 'Como Afiliado de Amazon, Skywave obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables.',
+    },
   },
   country: {
     title: (country) => `Emisoras de radio de ${country} – Escuchar ${vivo(country)}`,

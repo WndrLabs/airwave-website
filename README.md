@@ -32,6 +32,20 @@ When someone opens a station link:
 - **Not installed**: the station's page, with a mini player, Apple's Smart App Banner and
   "Listen in Skywave", which opens the app (`skywave://radio/<slug>`) or else the App Store.
 
+## Station pages
+
+- **Chromecast**: in Chrome on a computer or on Android, "Listen on Chromecast" shows when Google's
+  Cast library finds a Chromecast on the network (`static/js/station.js`). Google's default media
+  receiver plays the stream, as in the app.
+- **About the station**: the biggest stations have a few sentences about them, written from their
+  own sites (about us, history, programmes), with Wikipedia to check. They're in
+  `content/station-about.json`, by station id, in the page's language, with the pages they come
+  from. `build.mjs` puts them in the HTML; they're not sent to the browser.
+- **Amazon products**: a few speakers and earbuds (`src/gear.mjs`), with Skywave's Amazon
+  Associates tag, on the pages of stations whose country has an Amazon store in `SITE.amazon`
+  (`src/site.mjs`), and Amazon's required mention in the footer. A store shows nothing until its
+  tag is filled in.
+
 ## Setup
 
 1. **Pages**: Settings › Pages › Source: *GitHub Actions*.
