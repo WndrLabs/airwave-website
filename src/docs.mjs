@@ -47,12 +47,13 @@ const PRIVACY = {
       <li>our ${link(STATIONS_REPO, 'public station list')} (through jsDelivr or GitHub), to download the station list;</li>
       <li>Radio Browser (radio-browser.info), when you search for a station that isn’t in the list;</li>
       <li>the iTunes Search API (Apple), to show the cover of the song on air;</li>
+      <li>our server, to show the songs on air and rank the stations;</li>
       <li>Scruter, for the anonymous statistics and crash reports above.</li>
     </ul>
     <p>These requests carry no identifier of you or your device (the statistics only carry the random identifier of the day). Like any web request, they reach those servers from your IP address; their own privacy policies apply.</p>
   </li>
   <li><strong>Notifications (Mac):</strong> song banners are created on your Mac and are not sent anywhere.</li>
-  <li><strong>On Windows:</strong> the app sends no statistics. Your favorites, recent stations and settings stay on your PC and are deleted when you uninstall the app. Song notifications are created on your PC.</li>
+  <li><strong>On Windows:</strong> the app doesn’t use Scruter. To rank the stations, it only tells our server, without any identifier, that a station was played, or added to or removed from favorites. Your lists of favorites and recent stations and your settings stay on your PC and are deleted when you uninstall the app. Song notifications are created on your PC.</li>
   <li><strong>On this website:</strong> pages load their fonts from Google Fonts, the App Store badges from Apple and the stations’ logos from the stations’ own servers. In Chrome, station pages also load Google’s Cast library, which looks for Chromecasts on your network; when you cast, the Chromecast plays the stream itself.${amazon() ? ' Links to products on Amazon carry our Amazon Associates tag: if you buy after following one, Amazon pays us a commission. Amazon’s privacy policy applies on its site.' : ''}</li>
 </ul>
 <p>We don’t sell or share any data, and we don’t keep any data about you: the statistics above are anonymous counts.</p>
@@ -85,12 +86,13 @@ const PRIVACY = {
       <li>notre ${link(STATIONS_REPO, 'liste publique des radios')} (via jsDelivr ou GitHub), pour télécharger la liste des radios ;</li>
       <li>Radio Browser (radio-browser.info), quand vous cherchez une radio absente de la liste ;</li>
       <li>l’API iTunes Search (Apple), pour afficher la pochette du titre en cours ;</li>
+      <li>notre serveur, pour afficher les titres en cours et le classement des radios ;</li>
       <li>Scruter, pour les statistiques anonymes et les rapports de plantage ci-dessus.</li>
     </ul>
     <p>Ces requêtes ne contiennent aucun identifiant vous concernant (les statistiques ne portent que l’identifiant au hasard du jour). Comme toute requête web, elles parviennent à ces serveurs depuis votre adresse IP ; leurs propres politiques de confidentialité s’appliquent.</p>
   </li>
   <li><strong>Notifications (Mac) :</strong> les bannières des titres sont créées sur votre Mac et ne sont envoyées nulle part.</li>
-  <li><strong>Sur Windows :</strong> l’app n’envoie aucune statistique. Vos favoris, vos radios récentes et vos réglages restent sur votre PC et sont supprimés quand vous désinstallez l’app. Les notifications des titres sont créées sur votre PC.</li>
+  <li><strong>Sur Windows :</strong> l’app n’utilise pas Scruter. Pour classer les radios, elle signale seulement à notre serveur, sans aucun identifiant, qu’une radio a été écoutée, ajoutée aux favoris ou retirée. Vos listes de favoris et de radios récentes et vos réglages restent sur votre PC et sont supprimés quand vous désinstallez l’app. Les notifications des titres sont créées sur votre PC.</li>
   <li><strong>Sur ce site :</strong> les pages chargent leurs polices depuis Google Fonts, les badges de l’App Store depuis Apple et les logos des radios depuis les serveurs des radios. Dans Chrome, les pages des radios chargent aussi la bibliothèque Cast de Google, qui cherche les Chromecast de votre réseau ; quand vous castez, c’est le Chromecast qui lit le flux.${amazon() ? ' Les liens vers des produits sur Amazon portent notre identifiant Partenaire Amazon : si vous achetez après en avoir suivi un, Amazon nous verse une commission. Sur son site, la politique de confidentialité d’Amazon s’applique.' : ''}</li>
 </ul>
 <p>Nous ne vendons ni ne partageons aucune donnée, et ne conservons aucune donnée vous concernant : les statistiques ci-dessus sont des comptages anonymes.</p>
@@ -123,12 +125,13 @@ const PRIVACY = {
       <li>mit unserer ${link(STATIONS_REPO, 'öffentlichen Senderliste')} (über jsDelivr oder GitHub), um die Senderliste zu laden;</li>
       <li>mit Radio Browser (radio-browser.info), wenn du einen Sender suchst, der nicht in der Liste ist;</li>
       <li>mit der iTunes Search API (Apple), um das Cover des laufenden Songs anzuzeigen;</li>
+      <li>mit unserem Server, um die laufenden Songs und die Rangfolge der Sender anzuzeigen;</li>
       <li>mit Scruter, für die anonymen Statistiken und Absturzberichte oben.</li>
     </ul>
     <p>Diese Anfragen enthalten keine Kennung von dir oder deinem Gerät (die Statistiken nur die zufällige Kennung des Tages). Wie jede Webanfrage erreichen sie diese Server von deiner IP-Adresse aus; es gelten deren eigene Datenschutzerklärungen.</p>
   </li>
   <li><strong>Mitteilungen (Mac):</strong> Song-Banner werden auf deinem Mac erstellt und nirgendwohin gesendet.</li>
-  <li><strong>Unter Windows:</strong> Die App sendet keine Statistiken. Deine Favoriten, zuletzt gehörten Sender und Einstellungen bleiben auf deinem PC und werden gelöscht, wenn du die App deinstallierst. Song-Benachrichtigungen werden auf deinem PC erstellt.</li>
+  <li><strong>Unter Windows:</strong> Die App nutzt Scruter nicht. Um die Sender zu ordnen, meldet sie unserem Server nur, ohne jede Kennung, dass ein Sender gehört, zu den Favoriten hinzugefügt oder daraus entfernt wurde. Deine Listen der Favoriten und zuletzt gehörten Sender und deine Einstellungen bleiben auf deinem PC und werden gelöscht, wenn du die App deinstallierst. Song-Benachrichtigungen werden auf deinem PC erstellt.</li>
   <li><strong>Auf dieser Website:</strong> Die Seiten laden ihre Schriften von Google Fonts, die App-Store-Badges von Apple und die Senderlogos von den Servern der Sender. In Chrome laden die Senderseiten außerdem Googles Cast-Bibliothek, die in deinem Netzwerk nach Chromecasts sucht; wenn du castest, spielt der Chromecast den Stream selbst ab.${amazon() ? ' Links zu Produkten bei Amazon enthalten unsere Amazon-Partner-ID: Kaufst du nach einem solchen Link, zahlt uns Amazon eine Provision. Auf Amazons Website gilt Amazons Datenschutzerklärung.' : ''}</li>
 </ul>
 <p>Wir verkaufen und teilen keine Daten und speichern keine Daten über dich: Die Statistiken oben sind anonyme Zählungen.</p>
@@ -161,12 +164,13 @@ const PRIVACY = {
       <li>nuestra ${link(STATIONS_REPO, 'lista pública de emisoras')} (a través de jsDelivr o GitHub), para descargar la lista de emisoras;</li>
       <li>Radio Browser (radio-browser.info), cuando buscas una emisora que no está en la lista;</li>
       <li>la API iTunes Search (Apple), para mostrar la portada de la canción al aire;</li>
+      <li>nuestro servidor, para mostrar las canciones al aire y la clasificación de las emisoras;</li>
       <li>Scruter, para las estadísticas anónimas y los informes de fallos de arriba.</li>
     </ul>
     <p>Estas solicitudes no llevan ningún identificador tuyo ni de tu dispositivo (las estadísticas solo llevan el identificador aleatorio del día). Como cualquier solicitud web, llegan a esos servidores desde tu dirección IP; se aplican sus propias políticas de privacidad.</p>
   </li>
   <li><strong>Notificaciones (Mac):</strong> los avisos de las canciones se crean en tu Mac y no se envían a ningún sitio.</li>
-  <li><strong>En Windows:</strong> la app no envía estadísticas. Tus favoritas, tus emisoras recientes y tus ajustes se quedan en tu PC y se borran al desinstalar la app. Los avisos de las canciones se crean en tu PC.</li>
+  <li><strong>En Windows:</strong> la app no usa Scruter. Para clasificar las emisoras, solo comunica a nuestro servidor, sin ningún identificador, que una emisora se ha escuchado, añadido a favoritas o quitado. Tus listas de favoritas y de emisoras recientes y tus ajustes se quedan en tu PC y se borran al desinstalar la app. Los avisos de las canciones se crean en tu PC.</li>
   <li><strong>En este sitio web:</strong> las páginas cargan sus fuentes desde Google Fonts, las insignias del App Store desde Apple y los logotipos de las emisoras desde los servidores de las emisoras. En Chrome, las páginas de las emisoras cargan además la biblioteca Cast de Google, que busca dispositivos Chromecast en tu red; cuando transmites, es el Chromecast el que reproduce el stream.${amazon() ? ' Los enlaces a productos en Amazon llevan nuestro identificador de Afiliado de Amazon: si compras después de seguir uno, Amazon nos paga una comisión. En su sitio se aplica la política de privacidad de Amazon.' : ''}</li>
 </ul>
 <p>No vendemos ni compartimos ningún dato, y no guardamos ningún dato sobre ti: las estadísticas de arriba son recuentos anónimos.</p>
