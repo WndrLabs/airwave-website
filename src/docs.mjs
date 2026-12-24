@@ -9,7 +9,7 @@ const ISSUES = 'https://github.com/WndrLabs/airwaves-stations/issues';
 const NEW_ISSUE = `${ISSUES}/new`;
 const STATIONS_REPO = 'https://github.com/WndrLabs/airwaves-stations';
 const SCRUTER = 'https://scruter.net/privacy';
-const UPDATED = '2026-12-19';
+const UPDATED = '2026-12-24';
 /** Whether station pages show Amazon products (an Amazon store has Skywave's Associates tag, src/site.mjs). */
 const amazon = () => Object.values(SITE.amazon.stores).some((store) => store.tag);
 
@@ -25,7 +25,7 @@ const PRIVACY = {
     meta: 'Skywave collects no personal data: no account, no ads, no tracking, only anonymous statistics.',
     updated: (d) => `Last updated: ${d}`,
     body: () => html`
-<p class="doc-lead">Skywave (iPhone, CarPlay and Mac) collects no personal data.</p>
+<p class="doc-lead">Skywave (iPhone, CarPlay, Mac and Windows) collects no personal data.</p>
 <ul>
   <li><strong>No account, no ads, no tracking.</strong> The app contains no advertising SDK, and nothing follows you across other apps or websites.</li>
   <li><strong>Anonymous statistics.</strong> To know which stations are listened to and which features are used, the app (iPhone, CarPlay and Mac) and this website count a few events with ${link(SCRUTER, 'Scruter')} (French, hosted in France), without cookies:
@@ -52,6 +52,7 @@ const PRIVACY = {
     <p>These requests carry no identifier of you or your device (the statistics only carry the random identifier of the day). Like any web request, they reach those servers from your IP address; their own privacy policies apply.</p>
   </li>
   <li><strong>Notifications (Mac):</strong> song banners are created on your Mac and are not sent anywhere.</li>
+  <li><strong>On Windows:</strong> the app sends no statistics. Your favorites, recent stations and settings stay on your PC and are deleted when you uninstall the app. Song notifications are created on your PC.</li>
   <li><strong>On this website:</strong> pages load their fonts from Google Fonts, the App Store badges from Apple and the stations’ logos from the stations’ own servers. In Chrome, station pages also load Google’s Cast library, which looks for Chromecasts on your network; when you cast, the Chromecast plays the stream itself.${amazon() ? ' Links to products on Amazon carry our Amazon Associates tag: if you buy after following one, Amazon pays us a commission. Amazon’s privacy policy applies on its site.' : ''}</li>
 </ul>
 <p>We don’t sell or share any data, and we don’t keep any data about you: the statistics above are anonymous counts.</p>
@@ -62,7 +63,7 @@ const PRIVACY = {
     meta: 'Skywave ne collecte aucune donnée personnelle : sans compte, sans publicité, sans pistage, seulement des statistiques anonymes.',
     updated: (d) => `Dernière mise à jour : ${d}`,
     body: () => html`
-<p class="doc-lead">Skywave (iPhone, CarPlay et Mac) ne collecte aucune donnée personnelle.</p>
+<p class="doc-lead">Skywave (iPhone, CarPlay, Mac et Windows) ne collecte aucune donnée personnelle.</p>
 <ul>
   <li><strong>Sans compte, sans publicité, sans pistage.</strong> L’app ne contient aucun outil publicitaire, et rien ne vous suit d’une app ou d’un site à l’autre.</li>
   <li><strong>Statistiques anonymes.</strong> Pour savoir quelles radios sont écoutées et quelles fonctions servent, l’app (iPhone, CarPlay et Mac) et ce site comptent quelques événements avec ${link(SCRUTER, 'Scruter')} (français, hébergé en France), sans cookie :
@@ -89,6 +90,7 @@ const PRIVACY = {
     <p>Ces requêtes ne contiennent aucun identifiant vous concernant (les statistiques ne portent que l’identifiant au hasard du jour). Comme toute requête web, elles parviennent à ces serveurs depuis votre adresse IP ; leurs propres politiques de confidentialité s’appliquent.</p>
   </li>
   <li><strong>Notifications (Mac) :</strong> les bannières des titres sont créées sur votre Mac et ne sont envoyées nulle part.</li>
+  <li><strong>Sur Windows :</strong> l’app n’envoie aucune statistique. Vos favoris, vos radios récentes et vos réglages restent sur votre PC et sont supprimés quand vous désinstallez l’app. Les notifications des titres sont créées sur votre PC.</li>
   <li><strong>Sur ce site :</strong> les pages chargent leurs polices depuis Google Fonts, les badges de l’App Store depuis Apple et les logos des radios depuis les serveurs des radios. Dans Chrome, les pages des radios chargent aussi la bibliothèque Cast de Google, qui cherche les Chromecast de votre réseau ; quand vous castez, c’est le Chromecast qui lit le flux.${amazon() ? ' Les liens vers des produits sur Amazon portent notre identifiant Partenaire Amazon : si vous achetez après en avoir suivi un, Amazon nous verse une commission. Sur son site, la politique de confidentialité d’Amazon s’applique.' : ''}</li>
 </ul>
 <p>Nous ne vendons ni ne partageons aucune donnée, et ne conservons aucune donnée vous concernant : les statistiques ci-dessus sont des comptages anonymes.</p>
@@ -99,7 +101,7 @@ const PRIVACY = {
     meta: 'Skywave erhebt keine personenbezogenen Daten: kein Konto, keine Werbung, kein Tracking, nur anonyme Statistiken.',
     updated: (d) => `Zuletzt aktualisiert: ${d}`,
     body: () => html`
-<p class="doc-lead">Skywave (iPhone, CarPlay und Mac) erhebt keine personenbezogenen Daten.</p>
+<p class="doc-lead">Skywave (iPhone, CarPlay, Mac und Windows) erhebt keine personenbezogenen Daten.</p>
 <ul>
   <li><strong>Kein Konto, keine Werbung, kein Tracking.</strong> Die App enthält keine Werbe-SDKs, und nichts verfolgt dich über andere Apps oder Websites.</li>
   <li><strong>Anonyme Statistiken.</strong> Um zu wissen, welche Sender gehört und welche Funktionen genutzt werden, zählen die App (iPhone, CarPlay und Mac) und diese Website einige Ereignisse mit ${link(SCRUTER, 'Scruter')} (französisch, in Frankreich gehostet), ohne Cookies:
@@ -126,6 +128,7 @@ const PRIVACY = {
     <p>Diese Anfragen enthalten keine Kennung von dir oder deinem Gerät (die Statistiken nur die zufällige Kennung des Tages). Wie jede Webanfrage erreichen sie diese Server von deiner IP-Adresse aus; es gelten deren eigene Datenschutzerklärungen.</p>
   </li>
   <li><strong>Mitteilungen (Mac):</strong> Song-Banner werden auf deinem Mac erstellt und nirgendwohin gesendet.</li>
+  <li><strong>Unter Windows:</strong> Die App sendet keine Statistiken. Deine Favoriten, zuletzt gehörten Sender und Einstellungen bleiben auf deinem PC und werden gelöscht, wenn du die App deinstallierst. Song-Benachrichtigungen werden auf deinem PC erstellt.</li>
   <li><strong>Auf dieser Website:</strong> Die Seiten laden ihre Schriften von Google Fonts, die App-Store-Badges von Apple und die Senderlogos von den Servern der Sender. In Chrome laden die Senderseiten außerdem Googles Cast-Bibliothek, die in deinem Netzwerk nach Chromecasts sucht; wenn du castest, spielt der Chromecast den Stream selbst ab.${amazon() ? ' Links zu Produkten bei Amazon enthalten unsere Amazon-Partner-ID: Kaufst du nach einem solchen Link, zahlt uns Amazon eine Provision. Auf Amazons Website gilt Amazons Datenschutzerklärung.' : ''}</li>
 </ul>
 <p>Wir verkaufen und teilen keine Daten und speichern keine Daten über dich: Die Statistiken oben sind anonyme Zählungen.</p>
@@ -136,7 +139,7 @@ const PRIVACY = {
     meta: 'Skywave no recopila datos personales: sin cuenta, sin anuncios, sin rastreo, solo estadísticas anónimas.',
     updated: (d) => `Última actualización: ${d}`,
     body: () => html`
-<p class="doc-lead">Skywave (iPhone, CarPlay y Mac) no recopila datos personales.</p>
+<p class="doc-lead">Skywave (iPhone, CarPlay, Mac y Windows) no recopila datos personales.</p>
 <ul>
   <li><strong>Sin cuenta, sin anuncios, sin rastreo.</strong> La app no contiene ningún SDK publicitario, y nada te sigue de una app o de un sitio web a otro.</li>
   <li><strong>Estadísticas anónimas.</strong> Para saber qué emisoras se escuchan y qué funciones se usan, la app (iPhone, CarPlay y Mac) y este sitio web cuentan algunos eventos con ${link(SCRUTER, 'Scruter')} (francés, alojado en Francia), sin cookies:
@@ -163,6 +166,7 @@ const PRIVACY = {
     <p>Estas solicitudes no llevan ningún identificador tuyo ni de tu dispositivo (las estadísticas solo llevan el identificador aleatorio del día). Como cualquier solicitud web, llegan a esos servidores desde tu dirección IP; se aplican sus propias políticas de privacidad.</p>
   </li>
   <li><strong>Notificaciones (Mac):</strong> los avisos de las canciones se crean en tu Mac y no se envían a ningún sitio.</li>
+  <li><strong>En Windows:</strong> la app no envía estadísticas. Tus favoritas, tus emisoras recientes y tus ajustes se quedan en tu PC y se borran al desinstalar la app. Los avisos de las canciones se crean en tu PC.</li>
   <li><strong>En este sitio web:</strong> las páginas cargan sus fuentes desde Google Fonts, las insignias del App Store desde Apple y los logotipos de las emisoras desde los servidores de las emisoras. En Chrome, las páginas de las emisoras cargan además la biblioteca Cast de Google, que busca dispositivos Chromecast en tu red; cuando transmites, es el Chromecast el que reproduce el stream.${amazon() ? ' Los enlaces a productos en Amazon llevan nuestro identificador de Afiliado de Amazon: si compras después de seguir uno, Amazon nos paga una comisión. En su sitio se aplica la política de privacidad de Amazon.' : ''}</li>
 </ul>
 <p>No vendemos ni compartimos ningún dato, y no guardamos ningún dato sobre ti: las estadísticas de arriba son recuentos anónimos.</p>
