@@ -110,6 +110,7 @@ const en = {
     privacy: 'It all happens at Google: we never receive or keep your address.',
   },
   macAppStore: 'Download on the Mac App Store',
+  microsoftStore: 'Get Skywave from the Microsoft Store',
   privacy: {
     title: 'No account. No ads. No tracking.',
     text: 'Your favorites stay on your devices and in your own iCloud. No account, no tracking: only anonymous listening statistics.',
@@ -280,6 +281,7 @@ const fr = {
     privacy: 'Tout se passe chez Google : nous ne recevons ni ne gardons votre adresse.',
   },
   macAppStore: 'Télécharger dans le Mac App Store',
+  microsoftStore: 'Télécharger Skywave dans le Microsoft Store',
   privacy: {
     title: 'Sans compte. Sans pub. Sans pistage.',
     text: 'Vos favoris restent sur vos appareils et dans votre propre iCloud. Sans compte, sans pistage : seulement des statistiques d’écoute anonymes.',
@@ -446,6 +448,7 @@ const de = {
     privacy: 'Alles läuft über Google: Wir erhalten und speichern deine Adresse nicht.',
   },
   macAppStore: 'Laden im Mac App Store',
+  microsoftStore: 'Skywave im Microsoft Store laden',
   privacy: {
     title: 'Kein Konto. Keine Werbung. Kein Tracking.',
     text: 'Deine Favoriten bleiben auf deinen Geräten und in deiner eigenen iCloud. Kein Konto, kein Tracking – nur anonyme Hörstatistiken.',
@@ -618,6 +621,7 @@ const es = {
     privacy: 'Todo pasa por Google: no recibimos ni guardamos tu dirección.',
   },
   macAppStore: 'Descárgalo en el Mac App Store',
+  microsoftStore: 'Descarga Skywave en Microsoft Store',
   privacy: {
     title: 'Sin cuenta. Sin anuncios. Sin rastreo.',
     text: 'Tus favoritas se quedan en tus dispositivos y en tu propio iCloud. Sin cuenta ni rastreo: solo estadísticas de escucha anónimas.',

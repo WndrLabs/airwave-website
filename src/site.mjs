@@ -21,6 +21,8 @@ export const SITE = {
   asset: (path) => `${SITE.base}${path}?v=${SITE.version}`,
   appId: '6822921195',
   appStore: 'https://apps.apple.com/app/id6822921195',
+  /** The Windows app. */
+  microsoftStore: 'https://apps.microsoft.com/detail/9mx5022thfwv',
   /** Opens the app on a station (the app's URL scheme, see app.config.ts). */
   appLink: (slug) => `skywave://radio/${slug}`,
   bundleId: 'com.wndrlabs.airwaves',

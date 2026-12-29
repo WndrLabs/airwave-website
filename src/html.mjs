@@ -54,31 +54,43 @@ const BADGE_REGION = { en: 'en-us', fr: 'fr-fr', de: 'de-de', es: 'es-mx' };
 /** Apple's "Download on the App Store" badge (its own artwork; text if it can't load). */
 export function appStoreBadge(lang, { height = 54, cls = '' } = {}) {
   const [small, big] = { en: ['Download on the', 'App Store'], fr: ['Télécharger dans', 'l’App Store'], de: ['Laden im', 'App Store'], es: ['Descárgalo en el', 'App Store'] }[lang];
-  return badge(SITE.appStore, 'download-on-the-app-store', T[lang].appStore, lang, height, small, big, cls);
+  return badge(SITE.appStore, appleArtwork('download-on-the-app-store', lang), T[lang].appStore, height, small, big, cls);
 }
 
 /** The same for the Mac App Store: the same listing (one purchase for iPhone and Mac), on its Mac page. */
 export function macAppStoreBadge(lang, { height = 54, cls = '' } = {}) {
   const [small, big] = { en: ['Download on the', 'Mac App Store'], fr: ['Télécharger dans le', 'Mac App Store'], de: ['Laden im', 'Mac App Store'], es: ['Descárgalo en el', 'Mac App Store'] }[lang];
-  return badge(`${SITE.appStore}?platform=mac`, 'download-on-the-mac-app-store', T[lang].macAppStore, lang, height, small, big, cls);
+  return badge(`${SITE.appStore}?platform=mac`, appleArtwork('download-on-the-mac-app-store', lang), T[lang].macAppStore, height, small, big, cls);
+}
+
+const WINDOWS_GLYPH = '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg>';
+
+/** Microsoft's own Microsoft Store badge, in the page's language (text if it can't load). */
+export function microsoftStoreBadge(lang, { height = 54, cls = '' } = {}) {
+  const [small, big] = { en: ['Get it from', 'Microsoft Store'], fr: ['Télécharger dans le', 'Microsoft Store'], de: ['Laden im', 'Microsoft Store'], es: ['Descárgalo en', 'Microsoft Store'] }[lang];
+  const artwork = `https://get.microsoft.com/images/${lang === 'en' ? 'en-us' : lang}%20dark.svg`;
+  return badge(SITE.microsoftStore, artwork, T[lang].microsoftStore, height, small, big, cls, WINDOWS_GLYPH);
 }
 
 /**
- * One badge, the visitor's: the App Store on a phone or tablet, the Mac App Store on a computer
- * (both lead to the same listing). Both are in the page; DEVICE_SCRIPT marks the device on <html>
- * before the page shows, and the CSS hides the other one. Without it, the App Store's.
+ * One badge, the visitor's: the App Store on a phone or tablet, the Microsoft Store on Windows, the
+ * Mac App Store on any other computer. All are in the page; DEVICE_SCRIPT marks the device on
+ * <html> before the page shows, and the CSS hides the others. Without it, the App Store's.
  */
 export function storeBadge(lang, { height = 54 } = {}) {
-  return appStoreBadge(lang, { height, cls: 'badge-ios' }) + macAppStoreBadge(lang, { height, cls: 'badge-mac' });
+  return appStoreBadge(lang, { height, cls: 'badge-ios' }) + macAppStoreBadge(lang, { height, cls: 'badge-mac' }) + microsoftStoreBadge(lang, { height, cls: 'badge-windows' });
 }
 
-/** In <head>: on-mobile (iPhone, iPad, which says it's a Mac but has touch, Android) or on-desktop. */
-const DEVICE_SCRIPT = `<script>document.documentElement.classList.add(/iPhone|iPad|iPod|Android|Mobi/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent))?'on-mobile':'on-desktop')</script>`;
+/** In <head>: on-mobile (iPhone, iPad, which says it's a Mac but has touch, Android) or on-desktop,
+    plus on-windows on a Windows PC. */
+const DEVICE_SCRIPT = `<script>document.documentElement.classList.add(/iPhone|iPad|iPod|Android|Mobi/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent))?'on-mobile':'on-desktop',/Windows NT/.test(navigator.userAgent)?'on-windows':'not-on-windows')</script>`;
 
-function badge(href, artwork, label, lang, height, small, big, cls = '') {
+const appleArtwork = (name, lang) => `https://toolbox.marketingtools.apple.com/api/v2/badges/${name}/black/${BADGE_REGION[lang]}`;
+
+function badge(href, artwork, label, height, small, big, cls = '', glyph = APPLE_GLYPH) {
   return html`<a class="badge${cls ? ` ${cls}` : ''}" href="${href}" aria-label="${esc(label)}" style="--h:${height}px">
-    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/${artwork}/black/${BADGE_REGION[lang]}" alt="" height="${height}" onerror="this.remove()">
-    <span class="badge-text" aria-hidden="true">${APPLE_GLYPH}<span><small>${small}</small>${big}</span></span>
+    <img src="${artwork}" alt="" height="${height}" onerror="this.remove()">
+    <span class="badge-text" aria-hidden="true">${glyph}<span><small>${small}</small>${big}</span></span>
   </a>`;
 }
 
@@ -175,7 +187,8 @@ export function nav(lang, { landing = false } = {}) {
     <a href="${anchor('stations')}">${t.nav.stations}</a>
     ${SITE.season ? `<a class="nav-xmas" href="${SITE.url(XMAS_PATHS[lang])}">🎄 ${t.nav.xmas}</a>` : ''}
   </nav>
-  <a class="nav-cta" href="${SITE.appStore}">${t.appStoreShort}</a>
+  <a class="nav-cta not-windows" href="${SITE.appStore}">${t.appStoreShort}</a>
+  <a class="nav-cta only-windows" href="${SITE.microsoftStore}">Microsoft Store</a>
 </header>`;
 }
 
@@ -206,7 +219,7 @@ function footer(lang, alternates, footnote = '') {
       )}
     </nav>
     <div class="footer-end">
-      <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc.${footnote ? ` ${esc(footnote)}` : ''}</p>
+      <p class="footer-note">© 2026 WndrLabs. ${t.footer.made} Apple, the Apple logo, CarPlay, iPhone and Mac are trademarks of Apple Inc. Microsoft, Windows and the Microsoft Store are trademarks of Microsoft.${footnote ? ` ${esc(footnote)}` : ''}</p>
       ${MACBASE_BADGE}
     </div>
   </div>

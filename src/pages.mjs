@@ -361,7 +361,7 @@ ${nav(lang)}
   <section class="player" id="player" style="--from:${from};--to:${to}"
     data-stream="${esc(station.url)}" data-hls="${station.hls ? 1 : 0}" data-name="${esc(station.name)}"
     data-key="${esc(linkKey(station.id))}" data-country="${esc(station.country)}" data-genre="${esc(station.genres[0] ?? 'none')}" data-codec="${esc(station.codec ?? '')}"
-    data-logo="${esc(station.logo ?? '')}" data-app="${esc(SITE.appLink(station.slug))}" data-store="${SITE.appStore}"
+    data-logo="${esc(station.logo ?? '')}" data-app="${esc(SITE.appLink(station.slug))}" data-store="${SITE.appStore}" data-store-windows="${SITE.microsoftStore}"
     data-t-play="${esc(s.play)}" data-t-pause="${esc(s.pause)}" data-t-loading="${esc(s.loading)}" data-t-live="${esc(s.live)}" data-t-on="${esc(s.castingTo('{device}'))}"${titles ? ` data-titles="${esc(titles)}" data-lang="${lang}"` : ''}>
     <div class="player-bg" aria-hidden="true">${station.logo ? `<img src="${esc(station.logo)}" alt="">` : ''}</div>
     <div class="player-card">

@@ -32,6 +32,9 @@ When someone opens a station link:
 - **Not installed**: the station's page, with a mini player, Apple's Smart App Banner and
   "Listen in Skywave", which opens the app (`skywave://radio/<slug>`) or else the App Store.
 
+On a Windows PC, the download badges, the menu bar's button and "Listen in Skywave" lead to the
+[Microsoft Store](https://apps.microsoft.com/detail/9mx5022thfwv) instead (`storeBadge` in `src/html.mjs`).
+
 ## Station pages
 
 - **Chromecast**: in Chrome on a computer or on Android, "Listen on Chromecast" shows when Google's

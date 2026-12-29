@@ -226,13 +226,14 @@
   }
 
   // "Listen in Skywave": on iPhone, the app's link; if the page is still showing a moment later,
-  // the app isn't installed, so the App Store. Elsewhere, the App Store (and the phone's camera
+  // the app isn't installed, so the App Store. On Windows, the Microsoft
+  // Store. Elsewhere, the App Store (and the phone's camera
   // or a link sent to oneself does the rest).
   const open = root.querySelector('.open-app');
   open.addEventListener('click', () => track('open_app'));
   const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   if (!iOS) {
-    open.href = d.store;
+    open.href = document.documentElement.classList.contains('on-windows') ? d.storeWindows : d.store;
     return;
   }
   open.addEventListener('click', (e) => {
