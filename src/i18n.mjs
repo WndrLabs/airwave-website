@@ -45,12 +45,12 @@ const en = {
   },
   xmasBanner: { title: 'Christmas radio is on', text: 'Carols, crooners and Christmas hits, live from around the world.', cta: 'Listen' },
   meta: {
-    title: 'Skywave Radio – Live radio for iPhone, CarPlay & Mac',
+    title: 'Skywave Radio – Live radio for iPhone, CarPlay, Mac & Windows',
     description:
-      '6,400+ official radio stations from 38 countries, the most listened first. Made for CarPlay, with a home screen widget and a Mac menu bar app. No account, no ads, no tracking.',
+      '6,400+ official radio stations from 38 countries, the most listened first. Made for CarPlay, with a home screen widget and apps for Mac and Windows. No account, no ads, no tracking.',
   },
   hero: {
-    kicker: 'Live radio for iPhone, CarPlay & Mac',
+    kicker: 'Live radio for iPhone, CarPlay, Mac & Windows',
     title: ['Every station.', 'One tap away.'],
     text: '6,400+ official radio streams from 38 countries, sorted by genre. In your pocket, on the road, in your menu bar.',
     free: 'Free · No account · No ads',
@@ -116,7 +116,7 @@ const en = {
     text: 'Your favorites stay on your devices and in your own iCloud. No account, no tracking: only anonymous listening statistics.',
   },
   countrySection: { title: 'Radio from 38 countries', text: 'Browse the stations of a country.' },
-  cta: { title: 'Tune in.', text: 'Skywave is free on the App Store, for iPhone and Mac.' },
+  cta: { title: 'Tune in.', text: 'Skywave is free, on iPhone, Mac and Windows.' },
   footer: { privacy: 'Privacy', support: 'Support', guides: 'Guides', made: 'Made with care by WndrLabs.' },
   /** Links to the guides (src/guides.mjs) from the landing page. */
   guideLinks: { carplay: 'The CarPlay guide', mac: 'The Mac menu bar guide', abroad: 'Radio from home while you’re abroad' },
@@ -124,7 +124,7 @@ const en = {
     title: (name) => `${name} – Listen live`,
     titleXmas: (name) => `${name} – Christmas radio, listen live free`,
     description: (name, country, genres) =>
-      `Listen to ${name} live, the official stream from ${country}${genres ? ` (${genres})` : ''}. Free on iPhone, CarPlay and Mac with Skywave.`,
+      `Listen to ${name} live, the official stream from ${country}${genres ? ` (${genres})` : ''}. Free on iPhone, CarPlay, Mac and Windows with Skywave.`,
     live: 'Live',
     play: 'Play',
     pause: 'Pause',
@@ -138,7 +138,7 @@ const en = {
     getApp: 'Get Skywave, free',
     website: 'Station website',
     about: (name, country) =>
-      `${name} is a radio station from ${the(country)}. Listen live for free in Skywave, on iPhone, in your car with CarPlay and on your Mac. The stream comes from the broadcaster itself.`,
+      `${name} is a radio station from ${the(country)}. Listen live for free in Skywave, on iPhone, in your car with CarPlay, and on your Mac or Windows PC. The stream comes from the broadcaster itself.`,
     more: (genre, country) => `More ${genre} in ${the(country)}`,
     moreCountry: (country) => `More stations in ${the(country)}`,
     allIn: (country) => `All stations in ${the(country)}`,
@@ -169,10 +169,10 @@ const en = {
   country: {
     title: (country) => `${country} radio stations – Listen live`,
     description: (country, n) =>
-      `${n} official radio stations from ${the(country)}, sorted by genre. Listen live for free with Skywave on iPhone, CarPlay and Mac.`,
+      `${n} official radio stations from ${the(country)}, sorted by genre. Listen live for free with Skywave on iPhone, CarPlay, Mac and Windows.`,
     heading: (country) => `Radio in ${the(country)}`,
     intro: (country, n, top) =>
-      `Listen live to ${n} radio stations from ${the(country)}, free: ${top} and many more, sorted by genre. Every stream comes from the broadcaster itself and is checked every week. In Skywave, they play on iPhone, in the car with CarPlay and on Mac.`,
+      `Listen live to ${n} radio stations from ${the(country)}, free: ${top} and many more, sorted by genre. Every stream comes from the broadcaster itself and is checked every week. In Skywave, they play on iPhone, in the car with CarPlay, on Mac and on Windows.`,
     count: (n) => `${n} stations`,
   },
   /** A country's genre (/radios/france/jazz/): `g` is the genre as said before "radio". */
@@ -184,10 +184,10 @@ const en = {
     },
     title: (g, code) => `${cap(g)} radio in ${enPlace(code)} – Listen live`,
     description: (g, code, n) =>
-      `${n} ${g} radio stations from ${enPlace(code)}, live and free, the most listened first. Listen here, or with Skywave on iPhone, CarPlay and Mac.`,
+      `${n} ${g} radio stations from ${enPlace(code)}, live and free, the most listened first. Listen here, or with Skywave on iPhone, CarPlay, Mac and Windows.`,
     heading: (g, code) => `${cap(g)} radio in ${enPlace(code)}`,
     intro: (g, code, n, top) =>
-      `Listen live to ${n} ${g} radio stations from ${enPlace(code)}, free: ${top} and more, the most listened first. Tap one to listen right here, or take them everywhere with Skywave on iPhone, in the car with CarPlay and on Mac.`,
+      `Listen live to ${n} ${g} radio stations from ${enPlace(code)}, free: ${top} and more, the most listened first. Tap one to listen right here, or take them everywhere with Skywave on iPhone, in the car with CarPlay, on Mac and on Windows.`,
     otherGenres: (code) => `More radio in ${enPlace(code)}`,
     elsewhere: (g) => `${cap(g)} radio in other countries`,
     seeAll: (g, n) => `All ${n} ${g} stations`,
@@ -216,12 +216,12 @@ const fr = {
   },
   xmasBanner: { title: 'Les radios de Noël sont là', text: 'Chants de Noël, crooners et tubes de fêtes, en direct du monde entier.', cta: 'Écouter' },
   meta: {
-    title: 'Skywave Radio – Écouter la radio en direct sur iPhone, CarPlay et Mac',
+    title: 'Skywave Radio – Écouter la radio en direct sur iPhone, CarPlay, Mac et Windows',
     description:
-      'Plus de 6 400 radios officielles dans 38 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et une app dans la barre des menus du Mac. Sans compte, sans pub, sans pistage.',
+      'Plus de 6 400 radios officielles dans 38 pays, les plus écoutées d’abord. Pensée pour CarPlay, avec un widget et des apps pour Mac et Windows. Sans compte, sans pub, sans pistage.',
   },
   hero: {
-    kicker: 'La radio en direct sur iPhone, CarPlay et Mac',
+    kicker: 'La radio en direct sur iPhone, CarPlay, Mac et Windows',
     title: ['Toutes les radios.', 'En un geste.'],
     text: 'Plus de 6 400 flux officiels dans 38 pays, rangés par genre. Dans la poche, sur la route, dans la barre des menus.',
     free: 'Gratuit · Sans compte · Sans pub',
@@ -287,14 +287,14 @@ const fr = {
     text: 'Vos favoris restent sur vos appareils et dans votre propre iCloud. Sans compte, sans pistage : seulement des statistiques d’écoute anonymes.',
   },
   countrySection: { title: 'La radio de 38 pays', text: 'Parcourez les radios d’un pays.' },
-  cta: { title: 'À l’écoute.', text: 'Skywave est gratuite sur l’App Store, pour iPhone et Mac.' },
+  cta: { title: 'À l’écoute.', text: 'Skywave est gratuite, sur iPhone, Mac et Windows.' },
   footer: { privacy: 'Confidentialité', support: 'Assistance', guides: 'Guides', made: 'Fait avec soin par WndrLabs.' },
   guideLinks: { carplay: 'Le guide CarPlay', mac: 'Le guide de la barre des menus', abroad: 'Écouter la radio française à l’étranger' },
   station: {
     title: (name) => `${name} – Écouter en direct`,
     titleXmas: (name) => `${name} – Radio de Noël en direct et gratuite`,
     description: (name, country, genres) =>
-      `Écoutez ${name} en direct, le flux officiel (${country}${genres ? `, ${genres}` : ''}). Gratuit sur iPhone, CarPlay et Mac avec Skywave.`,
+      `Écoutez ${name} en direct, le flux officiel (${country}${genres ? `, ${genres}` : ''}). Gratuit sur iPhone, CarPlay, Mac et Windows avec Skywave.`,
     live: 'En direct',
     play: 'Écouter',
     pause: 'Pause',
@@ -308,7 +308,7 @@ const fr = {
     getApp: 'Obtenir Skywave, gratuit',
     website: 'Site de la radio',
     about: (name, country) =>
-      `${name} est une radio (${country}). Écoutez‑la gratuitement en direct dans Skywave, sur iPhone, en voiture avec CarPlay et sur Mac. Le flux vient du diffuseur lui‑même.`,
+      `${name} est une radio (${country}). Écoutez‑la gratuitement en direct dans Skywave, sur iPhone, en voiture avec CarPlay, sur Mac et sur Windows. Le flux vient du diffuseur lui‑même.`,
     more: (genre, country) => `Plus de ${genre} · ${country}`,
     moreCountry: (country) => `Autres radios · ${country}`,
     allIn: (country) => `Toutes les radios · ${country}`,
@@ -335,10 +335,10 @@ const fr = {
   country: {
     title: (country) => `Radios ${country} – Écouter en direct`,
     description: (country, n) =>
-      `${n} radios officielles (${country}), rangées par genre. Écoutez‑les gratuitement en direct avec Skywave sur iPhone, CarPlay et Mac.`,
+      `${n} radios officielles (${country}), rangées par genre. Écoutez‑les gratuitement en direct avec Skywave sur iPhone, CarPlay, Mac et Windows.`,
     heading: (country) => `Radios · ${country}`,
     intro: (country, n, top) =>
-      `Écoutez gratuitement ${n} radios en direct (${country}) : ${top} et bien d’autres, rangées par genre. Chaque flux vient du diffuseur lui‑même et il est vérifié chaque semaine. Dans Skywave, elles s’écoutent sur iPhone, en voiture avec CarPlay et sur Mac.`,
+      `Écoutez gratuitement ${n} radios en direct (${country}) : ${top} et bien d’autres, rangées par genre. Chaque flux vient du diffuseur lui‑même et il est vérifié chaque semaine. Dans Skywave, elles s’écoutent sur iPhone, en voiture avec CarPlay, sur Mac et sur Windows.`,
     count: (n) => `${n} radios`,
   },
   /** A country's genre (/radios/france/jazz/): `g` is the genre as said after « Radios ». */
@@ -351,10 +351,10 @@ const fr = {
     },
     title: (g, code) => `Radios ${g} ${frIn(code)} – Écouter en direct`,
     description: (g, code, n) =>
-      `${n} radios ${g} ${frIn(code)}, en direct et gratuites, les plus écoutées d’abord. Écoutez‑les ici ou avec Skywave sur iPhone, CarPlay et Mac.`,
+      `${n} radios ${g} ${frIn(code)}, en direct et gratuites, les plus écoutées d’abord. Écoutez‑les ici ou avec Skywave sur iPhone, CarPlay, Mac et Windows.`,
     heading: (g, code) => `Radios ${g} ${frIn(code)}`,
     intro: (g, code, n, top) =>
-      `Écoutez gratuitement ${n} radios ${g} en direct ${frIn(code)} : ${top} et d’autres, les plus écoutées d’abord. Touchez une radio pour l’écouter ici, ou emportez‑les partout avec Skywave sur iPhone, en voiture avec CarPlay et sur Mac.`,
+      `Écoutez gratuitement ${n} radios ${g} en direct ${frIn(code)} : ${top} et d’autres, les plus écoutées d’abord. Touchez une radio pour l’écouter ici, ou emportez‑les partout avec Skywave sur iPhone, en voiture avec CarPlay, sur Mac et sur Windows.`,
     otherGenres: (code) => `Autres radios ${frIn(code)}`,
     elsewhere: (g) => `Radios ${g} dans d’autres pays`,
     seeAll: (g, n) => `Les ${n} radios ${g}`,
@@ -383,12 +383,12 @@ const de = {
   },
   xmasBanner: { title: 'Weihnachtsradio ist da', text: 'Weihnachtslieder, Crooner und Hits zum Fest – live aus aller Welt.', cta: 'Reinhören' },
   meta: {
-    title: 'Skywave Radio – Radio live hören auf iPhone, CarPlay & Mac',
+    title: 'Skywave Radio – Radio live hören auf iPhone, CarPlay, Mac & Windows',
     description:
-      'Über 6.400 offizielle Radiosender aus 38 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und einer Mac-App in der Menüleiste. Kein Konto, keine Werbung, kein Tracking.',
+      'Über 6.400 offizielle Radiosender aus 38 Ländern, die beliebtesten zuerst. Gemacht für CarPlay, mit Widget und Apps für Mac und Windows. Kein Konto, keine Werbung, kein Tracking.',
   },
   hero: {
-    kicker: 'Live-Radio für iPhone, CarPlay & Mac',
+    kicker: 'Live-Radio für iPhone, CarPlay, Mac & Windows',
     title: ['Alle Sender.', 'Ein Tipp.'],
     text: 'Über 6.400 offizielle Streams aus 38 Ländern, nach Genre sortiert. In der Tasche, im Auto, in der Menüleiste.',
     free: 'Kostenlos · Kein Konto · Keine Werbung',
@@ -454,14 +454,14 @@ const de = {
     text: 'Deine Favoriten bleiben auf deinen Geräten und in deiner eigenen iCloud. Kein Konto, kein Tracking – nur anonyme Hörstatistiken.',
   },
   countrySection: { title: 'Radio aus 38 Ländern', text: 'Entdecke die Sender eines Landes.' },
-  cta: { title: 'Einschalten.', text: 'Skywave ist kostenlos im App Store, für iPhone und Mac.' },
+  cta: { title: 'Einschalten.', text: 'Skywave ist kostenlos, für iPhone, Mac und Windows.' },
   footer: { privacy: 'Datenschutz', support: 'Hilfe', guides: 'Ratgeber', made: 'Mit Sorgfalt gemacht von WndrLabs.' },
   guideLinks: { carplay: 'Der CarPlay-Ratgeber', mac: 'Der Ratgeber zur Menüleiste', abroad: 'Deutsches Radio im Ausland hören' },
   station: {
     title: (name) => `${name} – Live hören`,
     titleXmas: (name) => `${name} – Weihnachtsradio kostenlos live hören`,
     description: (name, country, genres) =>
-      `Höre ${name} live, der offizielle Stream (${country}${genres ? `, ${genres}` : ''}). Kostenlos auf iPhone, CarPlay und Mac mit Skywave.`,
+      `Höre ${name} live, der offizielle Stream (${country}${genres ? `, ${genres}` : ''}). Kostenlos auf iPhone, CarPlay, Mac und Windows mit Skywave.`,
     live: 'Live',
     play: 'Abspielen',
     pause: 'Pause',
@@ -475,7 +475,7 @@ const de = {
     getApp: 'Skywave laden, kostenlos',
     website: 'Website des Senders',
     about: (name, country) =>
-      `${name} ist ein Radiosender (${country}). Höre ihn kostenlos live in Skywave – auf dem iPhone, im Auto mit CarPlay und auf dem Mac. Der Stream kommt direkt vom Sender.`,
+      `${name} ist ein Radiosender (${country}). Höre ihn kostenlos live in Skywave – auf dem iPhone, im Auto mit CarPlay, auf dem Mac und unter Windows. Der Stream kommt direkt vom Sender.`,
     more: (genre, country) => `Mehr ${genre} · ${country}`,
     moreCountry: (country) => `Weitere Sender · ${country}`,
     allIn: (country) => `Alle Sender · ${country}`,
@@ -502,10 +502,10 @@ const de = {
   country: {
     title: (country) => `Radiosender ${country} – Live hören`,
     description: (country, n) =>
-      `${n} offizielle Radiosender (${country}), nach Genre sortiert. Kostenlos live hören mit Skywave auf iPhone, CarPlay und Mac.`,
+      `${n} offizielle Radiosender (${country}), nach Genre sortiert. Kostenlos live hören mit Skywave auf iPhone, CarPlay, Mac und Windows.`,
     heading: (country) => `Radio · ${country}`,
     intro: (country, n, top) =>
-      `Höre ${n} Radiosender (${country}) kostenlos live: ${top} und viele mehr, nach Genre sortiert. Jeder Stream kommt direkt vom Sender und wird jede Woche geprüft. In Skywave laufen sie auf dem iPhone, im Auto mit CarPlay und auf dem Mac.`,
+      `Höre ${n} Radiosender (${country}) kostenlos live: ${top} und viele mehr, nach Genre sortiert. Jeder Stream kommt direkt vom Sender und wird jede Woche geprüft. In Skywave laufen sie auf dem iPhone, im Auto mit CarPlay, auf dem Mac und unter Windows.`,
     count: (n) => `${n} Sender`,
   },
   /** A country's genre (/radios/germany/jazz/): `g` is the genre's radio, "Jazz-Radio". */
@@ -518,10 +518,10 @@ const de = {
     },
     title: (g, code) => `${g} ${deAus(code)} – live hören`,
     description: (g, code, n) =>
-      `${g} ${deAus(code)}: ${n} Sender live und kostenlos, die beliebtesten zuerst. Hier reinhören oder mit Skywave auf iPhone, CarPlay und Mac.`,
+      `${g} ${deAus(code)}: ${n} Sender live und kostenlos, die beliebtesten zuerst. Hier reinhören oder mit Skywave auf iPhone, CarPlay, Mac und Windows.`,
     heading: (g, code) => `${g} ${deAus(code)}`,
     intro: (g, code, n, top) =>
-      `Höre ${n} Sender kostenlos live: ${top} und weitere, die beliebtesten zuerst. Tippe auf einen Sender, um ihn hier zu hören, oder nimm sie mit Skywave überallhin mit – auf dem iPhone, im Auto mit CarPlay und auf dem Mac.`,
+      `Höre ${n} Sender kostenlos live: ${top} und weitere, die beliebtesten zuerst. Tippe auf einen Sender, um ihn hier zu hören, oder nimm sie mit Skywave überallhin mit – auf dem iPhone, im Auto mit CarPlay, auf dem Mac und unter Windows.`,
     otherGenres: (code) => `Mehr Radio ${deIn(code)}`,
     elsewhere: (g) => `${g} aus anderen Ländern`,
     seeAll: (g, n) => `Alle ${n} Sender: ${g}`,
@@ -556,12 +556,12 @@ const es = {
   },
   xmasBanner: { title: 'Llega la radio de Navidad', text: 'Villancicos, crooners y éxitos navideños, en vivo desde todo el mundo.', cta: 'Escuchar' },
   meta: {
-    title: 'Skywave Radio – Radio en vivo en iPhone, CarPlay y Mac',
+    title: 'Skywave Radio – Radio en vivo en iPhone, CarPlay, Mac y Windows',
     description:
-      'Más de 6400 emisoras oficiales de 38 países, las más escuchadas primero. Pensada para CarPlay, con widget y una app en la barra de menús del Mac. Sin cuenta, sin anuncios, sin rastreo.',
+      'Más de 6400 emisoras oficiales de 38 países, las más escuchadas primero. Pensada para CarPlay, con widget y apps para Mac y Windows. Sin cuenta, sin anuncios, sin rastreo.',
   },
   hero: {
-    kicker: 'Radio en vivo en iPhone, CarPlay y Mac',
+    kicker: 'Radio en vivo en iPhone, CarPlay, Mac y Windows',
     title: ['Todas las emisoras.', 'A un toque.'],
     text: 'Más de 6400 streams oficiales de 38 países, ordenados por género. En el bolsillo, en la carretera y en la barra de menús.',
     free: 'Gratis · Sin cuenta · Sin anuncios',
@@ -627,14 +627,14 @@ const es = {
     text: 'Tus favoritas se quedan en tus dispositivos y en tu propio iCloud. Sin cuenta ni rastreo: solo estadísticas de escucha anónimas.',
   },
   countrySection: { title: 'Radio de 38 países', text: 'Explora las emisoras de un país.' },
-  cta: { title: 'Sintoniza.', text: 'Skywave es gratis en el App Store, para iPhone y Mac.' },
+  cta: { title: 'Sintoniza.', text: 'Skywave es gratis, en iPhone, Mac y Windows.' },
   footer: { privacy: 'Privacidad', support: 'Soporte', guides: 'Guías', made: 'Hecho con cariño por WndrLabs.' },
   guideLinks: { carplay: 'La guía de CarPlay', mac: 'La guía de la barra de menús', abroad: 'Escuchar la radio desde el extranjero' },
   station: {
     title: (name, country) => `${name} – Escuchar ${vivo(country)}`,
     titleXmas: (name) => `${name} – Radio de Navidad en vivo y gratis`,
     description: (name, country, genres) =>
-      `Escucha ${name} ${vivo(country)}, el stream oficial (${country}${genres ? `, ${genres}` : ''}). Gratis en iPhone, CarPlay y Mac con Skywave.`,
+      `Escucha ${name} ${vivo(country)}, el stream oficial (${country}${genres ? `, ${genres}` : ''}). Gratis en iPhone, CarPlay, Mac y Windows con Skywave.`,
     live: 'En vivo',
     play: 'Escuchar',
     pause: 'Pausa',
@@ -648,7 +648,7 @@ const es = {
     getApp: 'Descarga Skywave gratis',
     website: 'Web de la emisora',
     about: (name, country) =>
-      `${name} es una emisora de radio de ${country}. Escúchala ${vivo(country)} y gratis en Skywave: en el iPhone, en el coche con CarPlay y en el Mac. El stream viene de la propia emisora.`,
+      `${name} es una emisora de radio de ${country}. Escúchala ${vivo(country)} y gratis en Skywave: en el iPhone, en el coche con CarPlay, en el Mac y en Windows. El stream viene de la propia emisora.`,
     more: (genre, country) => `Más ${genre} · ${country}`,
     moreCountry: (country) => `Más emisoras de ${country}`,
     allIn: (country) => `Todas las emisoras de ${country}`,
@@ -675,10 +675,10 @@ const es = {
   country: {
     title: (country) => `Emisoras de radio de ${country} – Escuchar ${vivo(country)}`,
     description: (country, n) =>
-      `${n} emisoras de radio oficiales de ${country}, ordenadas por género. Escúchalas ${vivo(country)} y gratis con Skywave en iPhone, CarPlay y Mac.`,
+      `${n} emisoras de radio oficiales de ${country}, ordenadas por género. Escúchalas ${vivo(country)} y gratis con Skywave en iPhone, CarPlay, Mac y Windows.`,
     heading: (country) => `Radio de ${country}`,
     intro: (country, n, top) =>
-      `Escucha ${vivo(country)} y gratis ${n} emisoras de radio de ${country}: ${top} y muchas más, ordenadas por género. Cada stream viene de la propia emisora y se revisa cada semana. En Skywave suenan en el iPhone, en el coche con CarPlay y en el Mac.`,
+      `Escucha ${vivo(country)} y gratis ${n} emisoras de radio de ${country}: ${top} y muchas más, ordenadas por género. Cada stream viene de la propia emisora y se revisa cada semana. En Skywave suenan en el iPhone, en el coche con CarPlay, en el Mac y en Windows.`,
     count: (n) => `${n} emisoras`,
   },
   /** A country's genre (/radios/mexico/rock/): `g` is the genre as said after « Emisoras de ». */
@@ -691,10 +691,10 @@ const es = {
     },
     title: (g, code) => `Emisoras de ${g} ${esDe(code)} – Escuchar ${vivo(NAMES.es.countries[code])}`,
     description: (g, code, n) =>
-      `${n} emisoras de ${g} ${esDe(code)}, ${vivo(NAMES.es.countries[code])} y gratis, las más escuchadas primero. Escúchalas aquí o con Skywave en iPhone, CarPlay y Mac.`,
+      `${n} emisoras de ${g} ${esDe(code)}, ${vivo(NAMES.es.countries[code])} y gratis, las más escuchadas primero. Escúchalas aquí o con Skywave en iPhone, CarPlay, Mac y Windows.`,
     heading: (g, code) => `Emisoras de ${g} ${esDe(code)}`,
     intro: (g, code, n, top) =>
-      `Escucha ${vivo(NAMES.es.countries[code])} y gratis ${n} emisoras de ${g} ${esDe(code)}: ${top} y más, las más escuchadas primero. Toca una para escucharla aquí, o llévalas a todas partes con Skywave en el iPhone, en el coche con CarPlay y en el Mac.`,
+      `Escucha ${vivo(NAMES.es.countries[code])} y gratis ${n} emisoras de ${g} ${esDe(code)}: ${top} y más, las más escuchadas primero. Toca una para escucharla aquí, o llévalas a todas partes con Skywave en el iPhone, en el coche con CarPlay, en el Mac y en Windows.`,
     otherGenres: (code) => `Más radio ${esDe(code)}`,
     elsewhere: (g) => `Emisoras de ${g} de otros países`,
     seeAll: (g, n) => `Las ${n} emisoras de ${g}`,

@@ -183,7 +183,7 @@ const SUPPORT = {
     title: 'Support',
     meta: 'Need help with Skywave, found a bug, or a station is missing or doesn’t play? Tell us.',
     body: () => html`
-<p class="doc-lead">Skywave plays 4,000 official live radio stations from 38 countries, on iPhone, CarPlay and Mac.</p>
+<p class="doc-lead">Skywave plays more than 6,400 official live radio stations from 38 countries, on iPhone, CarPlay, Mac and Windows.</p>
 <p><strong>Need help, found a bug, or a station is missing or doesn’t play?</strong> ${link(NEW_ISSUE, 'Open an issue')} and tell us the station name and country, your device and what happens.</p>
 <p>The station list is refreshed every week; a station that stops working is usually fixed on the next update.</p>
 <p>Privacy: Skywave collects no personal data. See the ${link(SITE.url(PRIVACY_PATHS.en), 'privacy policy')}.</p>`,
@@ -192,7 +192,7 @@ const SUPPORT = {
     title: 'Assistance',
     meta: 'Besoin d’aide avec Skywave, un bug, une radio absente ou qui ne joue pas ? Dites‑le‑nous.',
     body: () => html`
-<p class="doc-lead">Skywave diffuse 4 000 radios officielles en direct de 38 pays, sur iPhone, CarPlay et Mac.</p>
+<p class="doc-lead">Skywave diffuse plus de 6 400 radios officielles en direct de 38 pays, sur iPhone, CarPlay, Mac et Windows.</p>
 <p><strong>Besoin d’aide, un bug, une radio absente ou qui ne joue pas ?</strong> ${link(NEW_ISSUE, 'Ouvrez un ticket')} en précisant le nom de la radio et son pays, votre appareil et ce qui se passe.</p>
 <p>La liste des radios est mise à jour chaque semaine : une radio qui ne fonctionne plus est en général corrigée à la mise à jour suivante.</p>
 <p>Confidentialité : Skywave ne collecte aucune donnée personnelle. Voir la ${link(SITE.url(PRIVACY_PATHS.fr), 'politique de confidentialité')}.</p>`,
@@ -201,7 +201,7 @@ const SUPPORT = {
     title: 'Hilfe',
     meta: 'Brauchst du Hilfe mit Skywave, hast du einen Fehler gefunden, oder fehlt ein Sender oder spielt nicht? Sag es uns.',
     body: () => html`
-<p class="doc-lead">Skywave spielt 4.000 offizielle Live-Radiosender aus 38 Ländern, auf iPhone, CarPlay und Mac.</p>
+<p class="doc-lead">Skywave spielt über 6.400 offizielle Live-Radiosender aus 38 Ländern, auf iPhone, CarPlay, Mac und Windows.</p>
 <p><strong>Brauchst du Hilfe, hast du einen Fehler gefunden, oder fehlt ein Sender oder spielt nicht?</strong> ${link(NEW_ISSUE, 'Eröffne ein Issue')} und nenne uns den Namen und das Land des Senders, dein Gerät und was passiert.</p>
 <p>Die Senderliste wird jede Woche aktualisiert; ein Sender, der nicht mehr funktioniert, ist meist mit dem nächsten Update wieder da.</p>
 <p>Datenschutz: Skywave erhebt keine personenbezogenen Daten. Siehe die ${link(SITE.url(PRIVACY_PATHS.de), 'Datenschutzerklärung')}.</p>`,
@@ -210,7 +210,7 @@ const SUPPORT = {
     title: 'Soporte',
     meta: '¿Necesitas ayuda con Skywave, encontraste un error, o falta una emisora o no suena? Cuéntanoslo.',
     body: () => html`
-<p class="doc-lead">Skywave reproduce más de 6400 emisoras oficiales en vivo de 38 países, en iPhone, CarPlay y Mac.</p>
+<p class="doc-lead">Skywave reproduce más de 6400 emisoras oficiales en vivo de 38 países, en iPhone, CarPlay, Mac y Windows.</p>
 <p><strong>¿Necesitas ayuda, encontraste un error, o falta una emisora o no suena?</strong> ${link(NEW_ISSUE, 'Abre una incidencia')} y cuéntanos el nombre y el país de la emisora, tu dispositivo y qué ocurre.</p>
 <p>La lista de emisoras se actualiza cada semana: una emisora que deja de funcionar suele quedar corregida en la siguiente actualización.</p>
 <p>Privacidad: Skywave no recopila datos personales. Consulta la ${link(SITE.url(PRIVACY_PATHS.es), 'política de privacidad')}.</p>`,

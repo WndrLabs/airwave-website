@@ -68,11 +68,11 @@ const GUIDES = {
     }),
     abroad: ({ n, a }) => ({
       title: 'Listen to radio from home while you’re abroad',
-      meta: `Living or traveling abroad? Listen live to ${n('US')} US and ${n('GB')} UK stations, and those of Canada, Australia and South Africa, on iPhone, Mac and CarPlay.`,
+      meta: `Living or traveling abroad? Listen live to ${n('US')} US and ${n('GB')} UK stations, and those of Canada, Australia and South Africa, on iPhone, CarPlay, Mac and Windows.`,
       lead: `Radio stations stream their programs on the internet, and most can be heard anywhere in the world. Skywave gathers their official streams: ${n('US')} from the United States, ${n('GB')} from the UK, ${n('CA')} from Canada, ${n('AU')} from Australia and ${n('ZA')} from South Africa, the most listened first.`,
       sections: [
         { h2: 'Step by step', ol: [
-          'Install Skywave on your iPhone or Mac: it’s free.',
+          'Install Skywave on your iPhone, Mac or Windows PC: it’s free.',
           'In Genres, choose the country you miss.',
           'Pick a genre, or search for a station by name.',
         ] },
@@ -139,11 +139,11 @@ const GUIDES = {
     }),
     abroad: ({ n, a }) => ({
       title: 'Écouter la radio française à l’étranger',
-      meta: `Expatrié ou en voyage ? Écoutez en direct ${n('FR')} radios françaises, et celles de Belgique, de Suisse et du Canada, sur iPhone, Mac et CarPlay, avec leurs flux officiels.`,
+      meta: `Expatrié ou en voyage ? Écoutez en direct ${n('FR')} radios françaises, et celles de Belgique, de Suisse et du Canada, sur iPhone, CarPlay, Mac et Windows, avec leurs flux officiels.`,
       lead: `Les radios françaises diffusent leurs programmes sur Internet, et la plupart s’écoutent partout dans le monde. Skywave rassemble leurs flux officiels : ${n('FR')} radios françaises, les plus écoutées d’abord, des grandes radios nationales aux radios locales.`,
       sections: [
         { h2: 'Comment faire', ol: [
-          'Installez Skywave sur votre iPhone ou votre Mac : elle est gratuite.',
+          'Installez Skywave sur votre iPhone, votre Mac ou votre PC Windows : elle est gratuite.',
           'Dans Genres, choisissez la France comme pays.',
           'Choisissez un genre, ou cherchez une radio par son nom.',
         ] },
@@ -210,11 +210,11 @@ const GUIDES = {
     }),
     abroad: ({ n, a }) => ({
       title: 'Deutsches Radio im Ausland hören',
-      meta: `Im Ausland unterwegs oder ausgewandert? Höre ${n('DE')} deutsche Sender live, dazu Österreich und die Schweiz, auf iPhone, Mac und mit CarPlay – über ihre offiziellen Streams.`,
+      meta: `Im Ausland unterwegs oder ausgewandert? Höre ${n('DE')} deutsche Sender live, dazu Österreich und die Schweiz, auf iPhone, Mac, Windows und mit CarPlay – über ihre offiziellen Streams.`,
       lead: `Radiosender streamen ihr Programm im Internet, und die meisten sind überall auf der Welt zu hören. Skywave bündelt ihre offiziellen Streams: ${n('DE')} Sender aus Deutschland, die meistgehörten zuerst, dazu ${n('AT')} aus Österreich und ${n('CH')} aus der Schweiz.`,
       sections: [
         { h2: 'So geht’s', ol: [
-          'Installiere Skywave auf deinem iPhone oder Mac: kostenlos.',
+          'Installiere Skywave auf deinem iPhone, Mac oder Windows-PC: kostenlos.',
           'Wähle unter Genres Deutschland als Land.',
           'Wähle ein Genre, oder suche einen Sender nach seinem Namen.',
         ] },
@@ -281,11 +281,11 @@ const GUIDES = {
     }),
     abroad: ({ n, a }) => ({
       title: 'Escuchar la radio de México y España desde el extranjero',
-      meta: `¿Vives o viajas fuera? Escucha en vivo ${n('MX')} emisoras de México y ${n('ES')} de España en iPhone, Mac y CarPlay, con sus streams oficiales.`,
+      meta: `¿Vives o viajas fuera? Escucha en vivo ${n('MX')} emisoras de México y ${n('ES')} de España en iPhone, CarPlay, Mac y Windows, con sus streams oficiales.`,
       lead: `Las emisoras transmiten su programación por Internet, y la mayoría se puede escuchar en cualquier parte del mundo. Skywave reúne sus streams oficiales: ${n('MX')} emisoras de México y ${n('ES')} de España, las más escuchadas primero.`,
       sections: [
         { h2: 'Paso a paso', ol: [
-          'Instala Skywave en tu iPhone o tu Mac: es gratis.',
+          'Instala Skywave en tu iPhone, tu Mac o tu PC con Windows: es gratis.',
           'En Géneros, elige el país que extrañas.',
           'Elige un género, o busca una emisora por su nombre.',
         ] },

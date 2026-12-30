@@ -264,11 +264,11 @@ ${nav(lang, { landing: true })}
         '@type': 'MobileApplication',
         name: 'Skywave',
         alternateName: 'Skywave Radio',
-        // One App Store record for both apps (universal purchase): iPhone with CarPlay, and Mac.
-        operatingSystem: 'iOS, macOS',
+        // One App Store record for iPhone (with CarPlay) and Mac; Windows is on the Microsoft Store.
+        operatingSystem: 'iOS, macOS, Windows',
         applicationCategory: 'MusicApplication',
         description: t.meta.description,
-        downloadUrl: SITE.appStore,
+        downloadUrl: [SITE.appStore, SITE.microsoftStore],
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       },
     ],

@@ -36,7 +36,7 @@ const XMAS = {
   en: {
     title: (y) => `Christmas Radio ${y} – Listen live to Christmas music, free`,
     description: (n) =>
-      `${n} Christmas radio stations live, free: Christmas hits, carols, crooners and classics, 24/7. On iPhone, in the car with CarPlay and on Mac with Skywave.`,
+      `${n} Christmas radio stations live, free: Christmas hits, carols, crooners and classics, 24/7. On iPhone, in the car with CarPlay, on Mac and Windows with Skywave.`,
     kicker: 'Christmas radio',
     h1: ['Christmas radio,', 'live and free.'],
     lead: (n, c) =>
@@ -65,7 +65,7 @@ const XMAS = {
   fr: {
     title: (y) => `Radio de Noël ${y} – Écouter de la musique de Noël en direct, gratuit`,
     description: (n) =>
-      `${n} radios de Noël en direct et gratuites : tubes de Noël, chants, crooners et classiques, 24 h/24. Sur iPhone, en voiture avec CarPlay et sur Mac avec Skywave.`,
+      `${n} radios de Noël en direct et gratuites : tubes de Noël, chants, crooners et classiques, 24 h/24. Sur iPhone, en voiture avec CarPlay, sur Mac et Windows avec Skywave.`,
     kicker: 'Radios de Noël',
     h1: ['La radio de Noël,', 'en direct et gratuite.'],
     lead: (n, c) =>
@@ -94,7 +94,7 @@ const XMAS = {
   de: {
     title: (y) => `Weihnachtsradio ${y} – Weihnachtsmusik kostenlos live hören`,
     description: (n) =>
-      `${n} Weihnachtsradios live und kostenlos: Weihnachtshits, Weihnachtslieder, Crooner und Klassiker, rund um die Uhr. Auf dem iPhone, im Auto mit CarPlay und auf dem Mac mit Skywave.`,
+      `${n} Weihnachtsradios live und kostenlos: Weihnachtshits, Weihnachtslieder, Crooner und Klassiker, rund um die Uhr. Auf dem iPhone, im Auto mit CarPlay, auf dem Mac und unter Windows mit Skywave.`,
     kicker: 'Weihnachtsradio',
     h1: ['Weihnachtsradio,', 'live und kostenlos.'],
     lead: (n, c) =>
@@ -123,7 +123,7 @@ const XMAS = {
   es: {
     title: (y) => `Radio de Navidad ${y} – Escuchar música navideña en vivo, gratis`,
     description: (n) =>
-      `${n} emisoras de radio de Navidad en vivo y gratis: éxitos navideños, villancicos, crooners y clásicos, las 24 horas. En el iPhone, en el coche con CarPlay y en el Mac con Skywave.`,
+      `${n} emisoras de radio de Navidad en vivo y gratis: éxitos navideños, villancicos, crooners y clásicos, las 24 horas. En el iPhone, en el coche con CarPlay, en el Mac y en Windows con Skywave.`,
     kicker: 'Radio de Navidad',
     h1: ['Radio de Navidad,', 'en vivo y gratis.'],
     lead: (n, c) =>
